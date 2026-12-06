@@ -335,7 +335,7 @@ with a chain from 1884:
    minimal Mapuche.
 2. Replace the occupation decision with the phased frontier (§5.1).
 3. Parliaments, factions and malón (§4).
-4. Pampas tags (SGR, RNK, MZN) and Argentina's conquest rework.
+4. Pampas tags (SGR, RNK, MZN) and Argentina's conquest rework — **implemented (0.6.0)**.
 5. Patagonian question (§6) and Tacna–Arica (§7).
 6. Map split of Temuco (phase 2).
 

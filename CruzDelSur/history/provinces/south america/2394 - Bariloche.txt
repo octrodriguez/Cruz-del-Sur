@@ -1,4 +1,7 @@
+owner = MZN
+controller = MZN
+add_core = MZN
 add_core = PTG
 trade_goods = wool
 terrain = steppe
-life_rating = 15
+life_rating = 20

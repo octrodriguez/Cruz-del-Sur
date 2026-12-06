@@ -1,2 +1,5 @@
+owner = RNK
+controller = RNK
+add_core = RNK
 trade_goods = wool
-life_rating = 15
+life_rating = 20

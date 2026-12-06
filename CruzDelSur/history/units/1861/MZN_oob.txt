@@ -1,0 +1,22 @@
+leader = {
+    name = "Sayhueque"
+    type = land
+    date = 1800.1.1
+    personality = careful
+    background = diplomat
+}
+
+army = {
+    name = "Lanceros of País de las Manzanas"
+    location = 2394
+    regiment = {
+        name = "1st Manzanero Lancers"
+        type = cavalry
+        home = 2394
+    }
+    regiment = {
+        name = "2nd Manzanero Lancers"
+        type = cavalry
+        home = 2391
+    }
+}

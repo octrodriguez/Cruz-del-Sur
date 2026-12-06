@@ -2918,3 +2918,29 @@ cds_orelie_kingdom = {
     icon = 3
 }
 
+#### Cruz del Sur - Pampas
+cds_succession_crisis = {
+    land_organisation = -0.1
+    global_pop_militancy_modifier = 0.01
+    icon = 3
+}
+
+cds_frontier_trench = {
+    land_organisation = 0.05
+    supply_consumption = -0.05
+    icon = 3
+}
+
+cds_pampas_latifundia = {
+    farm_rgo_size = 0.2
+    immigrant_attract = -0.1
+    pop_militancy_modifier = 0.01
+    icon = 3
+}
+
+cds_pampas_colonies = {
+    immigrant_attract = 0.25
+    farm_rgo_eff = 0.1
+    icon = 3
+}
+

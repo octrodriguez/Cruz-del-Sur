@@ -1044,3 +1044,24 @@ NGL = {
     color2= { 240 240 240 }
     color3= { 30 30 30 }
 }
+
+# Salinas Grandes
+SGR = {
+    color1= { 240 236 220 }
+    color2= { 38 74 140 }
+    color3= { 30 30 30 }
+}
+
+# Mamül Mapu
+RNK = {
+    color1= { 150 34 40 }
+    color2= { 245 245 245 }
+    color3= { 30 30 30 }
+}
+
+# País de las Manzanas
+MZN = {
+    color1= { 40 110 60 }
+    color2= { 245 245 245 }
+    color3= { 30 30 30 }
+}

@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.6.0 — Pampas nations and the desert campaign
+
+- New playable unciv tags: **`SGR` Salinas Grandes** (Calfucurá; Trenque
+  Lauquen, Curacó), **`RNK` Mamül Mapu / Ranqueles** (Painé, Mariano Rosas in
+  1861; Telén, Renancó), **`MZN` País de las Manzanas** (Chocorí, Sayhueque in
+  1861; Bariloche, Neuquén). Renancó stays Ranquel in 1861.
+- Pampas parliament (peace and rations, cattle to Chile — bonus if Ngulumapu
+  exists — or war), malón decision (gives Argentina a CB), Calfucurá's great
+  malón (1870–73), his death (1873), Mansilla at Leuvucó (1869–72).
+- Argentina: Zanja de Alsina (1870+) and Campaign of the Desert (1878, or 1875
+  with the trench) with the annexation CB `cds_desert_campaign`; post-conquest
+  choice between latifundia and immigrant colonies.
+- HPMP's `conquest_of_the_desert` decision renamed "Frontier Forts" (it now only
+  claims genuinely empty land).
+
 ## 0.5.0 — Ngulumapu: parliaments, factions and war
 
 - **Koyagtun** (decision + event menu, 3-year cooldown): seek peace (can ask

@@ -1,0 +1,22 @@
+leader = {
+    name = "Mariano Rosas"
+    type = land
+    date = 1800.1.1
+    personality = openminded
+    background = diplomat
+}
+
+army = {
+    name = "Lanceros of Mamül Mapu"
+    location = 2393
+    regiment = {
+        name = "1st Ranquel Lancers"
+        type = cavalry
+        home = 2393
+    }
+    regiment = {
+        name = "2nd Ranquel Lancers"
+        type = cavalry
+        home = 2382
+    }
+}

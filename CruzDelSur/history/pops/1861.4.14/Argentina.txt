@@ -146,23 +146,10 @@
 #Under loose authority of Argentina 1836
 #Trenque Lanquen (12000/9000 POPS)
 2353 = {
-    clergymen = {
-        culture = platinean
-        religion = catholic
-        size = 25
-    }
-
-
-    farmers = {
-        culture = platinean
-        religion = catholic
-        size = 900
-    }
-
     aristocrats = {
         culture = mapuche
         religion = animist
-        size = 25
+        size = 100
     }
 
     clergymen = {
@@ -171,12 +158,24 @@
         size = 50
     }
 
+    soldiers = {
+        culture = mapuche
+        religion = animist
+        size = 1500
+    }
 
     farmers = {
         culture = mapuche
         religion = animist
-        size = 1800
+        size = 3000
     }
+
+    farmers = {
+        culture = platinean
+        religion = catholic
+        size = 300
+    }
+
 }
 #Bahia Blanca (24000/6000 POPS)
 2354 = {
@@ -1316,24 +1315,6 @@
 #Under the loose rule of Argentina 1836
 #Renanco (20000/5000 POPS)
 2382 = {
-    clergymen = {
-        culture = platinean
-        religion = catholic
-        size = 50
-    }
-
-    soldiers = {
-        culture = platinean
-        religion = catholic
-        size = 125
-    }
-
-    farmers = {
-        culture = platinean
-        religion = catholic
-        size = 1825
-    }
-
     aristocrats = {
         culture = mapuche
         religion = animist
@@ -1343,20 +1324,27 @@
     clergymen = {
         culture = mapuche
         religion = animist
-        size = 75
+        size = 40
     }
 
     soldiers = {
         culture = mapuche
         religion = animist
-        size = 175
+        size = 1000
     }
 
     farmers = {
         culture = mapuche
         religion = animist
-        size = 2700
+        size = 2400
     }
+
+    farmers = {
+        culture = platinean
+        religion = catholic
+        size = 600
+    }
+
 }
 #Mercedes (8000/2000 POPS)
 2384 = {
@@ -1608,47 +1596,36 @@
 #Under the loose rule of Argentina 1836
 #Neuquen (12000/3000 POPS)
 2391 = {
-    clergymen = {
-        culture = platinean
-        religion = catholic
-        size = 25
-    }
-
-    soldiers = {
-        culture = platinean
-        religion = catholic
-        size = 75
-    }
-
-    farmers = {
-        culture = platinean
-        religion = catholic
-        size = 900
-    }
-
     aristocrats = {
         culture = mapuche
         religion = animist
-        size = 25
+        size = 60
     }
 
     clergymen = {
         culture = mapuche
         religion = animist
-        size = 50
+        size = 40
     }
 
     soldiers = {
         culture = mapuche
         religion = animist
-        size = 125
+        size = 1100
     }
 
     farmers = {
         culture = mapuche
         religion = animist
-        size = 1800
+        size = 2300
     }
+
+    farmers = {
+        culture = south_andean
+        religion = catholic
+        size = 150
+    }
+
 }
 #Rio Negro-La Pampa Region (52000)
 #Under the loose rule of Argentina 1836
@@ -1683,96 +1660,87 @@
     aristocrats = {
         culture = mapuche
         religion = animist
-        size = 50
+        size = 80
     }
 
     clergymen = {
         culture = mapuche
         religion = animist
-        size = 75
+        size = 50
     }
 
     soldiers = {
         culture = mapuche
         religion = animist
-        size = 175
+        size = 1300
     }
 
     farmers = {
         culture = mapuche
         religion = animist
-        size = 2700
+        size = 2500
     }
+
 }
 #Bariloche (16000/4000 POPS)
 2394 = {
-    clergymen = {
-        culture = platinean
-        religion = catholic
-        size = 25
-    }
-
-    soldiers = {
-        culture = platinean
-        religion = catholic
-        size = 75
-    }
-
-    farmers = {
-        culture = platinean
-        religion = catholic
-        size = 900
-    }
-
     aristocrats = {
         culture = mapuche
         religion = animist
-        size = 75
+        size = 70
     }
 
     clergymen = {
         culture = mapuche
         religion = animist
-        size = 50
+        size = 40
     }
 
     soldiers = {
         culture = mapuche
         religion = animist
-        size = 250
+        size = 1200
     }
 
     farmers = {
         culture = mapuche
         religion = animist
-        size = 3675
+        size = 3000
     }
+
+    farmers = {
+        culture = tehuelche
+        religion = animist
+        size = 500
+    }
+
 }
 #Curaco (12000/3000 POPS)
 2395 = {
     aristocrats = {
         culture = mapuche
         religion = animist
-        size = 50
+        size = 60
     }
 
     clergymen = {
         culture = mapuche
         religion = animist
-        size = 75
+        size = 40
     }
 
     soldiers = {
         culture = mapuche
         religion = animist
-        size = 175
+        size = 1100
     }
 
     farmers = {
         culture = mapuche
         religion = animist
-        size = 2700
+        size = 2500
     }
+
 }
 #Patagonia Region (20000)
 #Under the loose rule of Argentina 1836

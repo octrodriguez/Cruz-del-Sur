@@ -1,0 +1,22 @@
+leader = {
+    name = "Calfucurá"
+    type = land
+    date = 1800.1.1
+    personality = cautious
+    background = expert_raider
+}
+
+army = {
+    name = "Lanceros of Salinas Grandes"
+    location = 2353
+    regiment = {
+        name = "1st Salinero Lancers"
+        type = cavalry
+        home = 2353
+    }
+    regiment = {
+        name = "2nd Salinero Lancers"
+        type = cavalry
+        home = 2395
+    }
+}

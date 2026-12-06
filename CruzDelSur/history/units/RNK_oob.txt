@@ -1,0 +1,22 @@
+leader = {
+    name = "Painé"
+    type = land
+    date = 1800.1.1
+    personality = defiant
+    background = expert_raider
+}
+
+army = {
+    name = "Lanceros of Mamül Mapu"
+    location = 2393
+    regiment = {
+        name = "1st Ranquel Lancers"
+        type = cavalry
+        home = 2393
+    }
+    regiment = {
+        name = "2nd Ranquel Lancers"
+        type = cavalry
+        home = 2382
+    }
+}
