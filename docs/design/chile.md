@@ -78,7 +78,7 @@ backbone of the mechanic, not an invention:
   Chile Exploration Company (Chuquicamata, operating from 18 May 1915), both
   bringing low-grade ore and open-pit techniques.
 
-### 1.3 Mechanic
+### 1.3 Mechanic — implemented (0.8.0, `tools/gen_fomento.py`)
 
 One hub decision opens an event menu (same pattern as the setup wizard, to keep
 the decision panel clean). Four channels:
