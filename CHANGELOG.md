@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.8.1 — Performance
+## 0.8.1 — Performance and save analyser
+
+- `tools/analyze_saves.py`: per-country statistics and charts from save games.
 
 - `tools/optimize_triggers.py`: in 913 periodic (MTTH) event triggers across
   121 files, cheap conditions (tag, flags, year, owns, region, simple tag ORs...)

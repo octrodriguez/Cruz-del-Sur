@@ -45,6 +45,10 @@ After updating, delete the map and gfx cache in
 
 - `tools/apply_tapihue_guard.py` re-inserts the Tapihue guard into
   `common/cb_types.txt` (idempotent); run it after merging upstream HPMP changes.
+- `tools/analyze_saves.py` reads your save games and writes `stats/stats.csv`
+  plus charts (money, techs, literacy, population...) per country over time.
+  Run `python tools/analyze_saves.py --tags CHL,ARG,PEU` (charts need
+  `pip install matplotlib`).
 - `tools/optimize_triggers.py` moves cheap conditions to the front of event
   triggers (performance; idempotent, run after upstream merges).
 - `tools/gen_fomento.py` regenerates the Ministerio de Fomento (edit `FLAVOUR`
