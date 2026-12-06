@@ -2,7 +2,9 @@
 
 Status: **draft / brainstorm** · Scope: Chile 1836–1936 (HoD 3.04, base HPMP)
 
-This document collects the design for Chilean content in Cruz del Sur. It is
+This document collects the design for Chilean content in Cruz del Sur.
+Araucanía, Patagonia, the Chile–Argentina boundary question and Tacna–Arica
+are developed in [`patagonia.md`](patagonia.md). It is
 organised in *passes*: diagnosis, the technology-transfer mechanic, the national
 project, period-by-period content, gameplay adjustments, resources,
 implementation patterns and balance testing. Historical facts were checked
@@ -162,6 +164,7 @@ A chain of **historical crossroads** whose consequences are delayed:
   22 May 1843 and took possession on 21 Sep 1843 — the French *Phaéton*
   arrived a day or two later. Fuerte Bulnes was built that autumn. If Chile
   does not act before ~1844, France (or later Argentina) may claim it.
+  Feeds the Patagonian claim score (see `patagonia.md` §6).
 - **German colonisation (law of 18 Nov 1845).** Philippi's first families
   (1846–50), Pérez Rosales as colonisation agent from 1850, ~700 Germans
   1852–60, Llanquihue colonised 1852–75. Choose zones (Valdivia, Llanquihue,
@@ -217,7 +220,9 @@ A chain of **historical crossroads** whose consequences are delayed:
   4. *Occupation and La Breña resistance* (1881–83): rebels in the Peruvian
      highlands; occupation has a cost.
   5. *Treaty of Ancón* (20 Oct 1883), truce with Bolivia (1884), peace (1904).
-     Tacna–Arica plebiscite dispute until 1929.
+     Tacna–Arica plebiscite dispute until 1929 (full chain in `patagonia.md` §7).
+  6. *Argentine pressure (1879–81):* cede Patagonia (1881 treaty) or refuse
+     and risk Argentina joining the war (`patagonia.md` §6.1).
 - **Nitrate era.** The state left nitrate production to private firms and taxed
   exports. North secured a large share of the industry cheaply from Peruvian
   bonds during the war. Mechanic: player sets an **export duty level**
@@ -326,6 +331,7 @@ breaks balance.
 2. **Save analyser** — measure (1) before going further.
 3. **Nitrate crossroads** (§2) with the expanded War of the Pacific.
 4. Period content, starting with 1836–1850.
+5. Mapuche nation and frontier rework — see `patagonia.md` §8.
 
 ---
 
