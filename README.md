@@ -15,6 +15,8 @@ A personal mod for **Victoria II: Heart of Darkness (3.04)**, built on top of
 
 ## Changes from HPMP
 
+- Game options are configured through events at the start of the game instead
+  of a long list of decisions.
 - Removed the factory-slavery option: slaves can no longer work in factories.
 - Removed the GFM unit models submod.
 
@@ -40,6 +42,9 @@ After updating, delete the map and gfx cache in
 - Game files must be saved as **Windows-1252 (ANSI)**, not UTF-8.
 - Check `Documents\Paradox Interactive\Victoria II\CruzDelSur\logs\error.log`
   after every test launch.
+
+- `tools/gen_setup_events.py` regenerates the setup events from the option
+  decisions. Do not edit `events/CDS_GameSetup.txt` by hand.
 
 ## Credits
 
