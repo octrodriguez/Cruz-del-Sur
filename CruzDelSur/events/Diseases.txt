@@ -204,8 +204,8 @@ country_event = {
     picture = "disease"
 
     trigger = {
-        NOT = { poor_strata_life_needs = 0.9 }
         NOT = { has_country_modifier = pandemic_influenza }
+        NOT = { poor_strata_life_needs = 0.9 }
         total_pops = 50000
         any_owned_province = {
             NOT = { terrain = arctic }
@@ -448,6 +448,10 @@ province_event = {
     id = 10240
 
     trigger = {
+        NOT = {
+            has_province_modifier = cholera_epidemic_small
+            has_province_modifier = cholera_epidemic_big
+        }
         NOT = { AND = { continent = oceania owner = { civilized = no } } }
         NOT = { terrain = arctic }
         NOT = { terrain = desert }
@@ -457,10 +461,6 @@ province_event = {
                 has_province_modifier = cholera_epidemic_small
                 has_province_modifier = cholera_epidemic_big
             }
-        }
-        NOT = {
-            has_province_modifier = cholera_epidemic_small
-            has_province_modifier = cholera_epidemic_big
         }
     }
 

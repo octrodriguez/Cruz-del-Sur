@@ -21,10 +21,10 @@ country_event = {
     trigger = {
         tag = USA
         war = no
-        NOT = { government = democracy }
         NOT = { has_global_flag = disunited_states }
         NOT = { has_country_modifier = begin_disunited_states }
         has_global_flag = american_civil_war_has_happened
+        NOT = { government = democracy }
     }
 
     mean_time_to_happen = {
@@ -94,12 +94,14 @@ province_event = {
     desc = "EVTDESC95261"
 
     trigger = {
+        NOT = { has_province_modifier = sons_of_liberty }
+        is_core = USA
+        is_colonial = no
         owner = {
             tag = USA
             has_global_flag = disunited_states
             has_country_modifier = begin_disunited_states
         }
-        NOT = { has_province_modifier = sons_of_liberty }
         OR = {
             average_consciousness = 7
             average_militancy = 4
@@ -122,8 +124,6 @@ province_event = {
                 }
             }
         }
-        is_core = USA
-        is_colonial = no
     }
 
     mean_time_to_happen = {
@@ -419,9 +419,9 @@ province_event = {
     desc = "EVTDESC95266"
 
     trigger = {
-        owned_by = USA
         is_core = FSA
         is_colonial = no
+        owned_by = USA
         state_scope = {
             NOT = {
                 any_owned_province = { is_capital = yes }
@@ -686,9 +686,9 @@ province_event = {
     desc = "EVTDESC95268"
 
     trigger = {
-        owned_by = USA
         is_core = CSA
         is_colonial = no
+        owned_by = USA
         state_scope = {
             NOT = {
                 any_owned_province = { is_capital = yes }
@@ -945,9 +945,9 @@ province_event = {
     desc = "EVTDESC95270"
 
     trigger = {
-        owned_by = USA
         is_core = UOR
         is_colonial = no
+        owned_by = USA
         OR = {
             AND = {
                 controlled_by = REB
@@ -1197,9 +1197,9 @@ province_event = {
     desc = "EVTDESC95272"
 
     trigger = {
-        owned_by = USA
         is_core = UNB
         is_colonial = no
+        owned_by = USA
         OR = {
             AND = {
                 controlled_by = REB
@@ -1449,9 +1449,9 @@ province_event = {
     desc = "EVTDESC95274"
 
     trigger = {
-        owned_by = USA
         is_core = UIL
         is_colonial = no
+        owned_by = USA
         OR = {
             AND = {
                 controlled_by = REB
@@ -1701,9 +1701,9 @@ province_event = {
     desc = "EVTDESC95276"
 
     trigger = {
-        owned_by = USA
         is_core = DAK
         is_colonial = no
+        owned_by = USA
         OR = {
             AND = {
                 controlled_by = REB
@@ -2438,16 +2438,16 @@ country_event = {
 
     trigger = {
         tag = USA
-        3 = {
-            owned_by = THIS
-            is_colonial = no
-        }
         NOT = { owns = 6 }
         NOT = { owns = 13 }
         NOT = { owns = 18 }
         NOT = { owns = 78 }
         NOT = { owns = 81 }
         NOT = { owns = 84 }
+        3 = {
+            owned_by = THIS
+            is_colonial = no
+        }
         NOT = {
             LSK = { exists = yes }
             has_country_flag = LSK_created
@@ -2550,15 +2550,15 @@ country_event = {
 
     trigger = {
         tag = USA
-        658 = {
-            owned_by = THIS
-            is_colonial = no
-        }
         NOT = { owns = 1 }
         NOT = { owns = 13 }
         NOT = { owns = 78 }
         NOT = { owns = 81 }
         NOT = { owns = 84 }
+        658 = {
+            owned_by = THIS
+            is_colonial = no
+        }
         NOT = {
             HAW = { exists = yes }
             has_country_flag = HAW_created

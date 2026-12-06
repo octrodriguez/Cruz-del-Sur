@@ -6,13 +6,13 @@ country_event = {
 	picture = "slaves_freed"
 	
 	trigger = {
+		war = no
+		year = 1850
 		slavery = yes_slavery
 		truce_with = ENG
 		ENG = { is_greater_power = yes }
 		is_disarmed = yes
-		war = no
 		has_recently_lost_war = yes
-		year = 1850
 	}
 	
 	mean_time_to_happen = {
@@ -60,8 +60,8 @@ country_event = {
 	picture = "slaves_freed"
 	
 	trigger = {
-		is_disarmed = yes
 			OR = { has_country_flag = enslaving_minorities has_country_flag = enslaving_political_prisoners has_country_flag = enslaving_the_poor }
+		is_disarmed = yes
 		}
 	
 	mean_time_to_happen = {
@@ -90,6 +90,7 @@ country_event = {
 	picture = "slaves_freed"
 	
 	trigger = {
+		OR = { has_country_flag = enslaving_minorities has_country_flag = enslaving_political_prisoners }
 		OR = {
 		government = hms_government
 		government = democracy
@@ -99,7 +100,6 @@ country_event = {
 		primary_culture = dixie
 		primary_culture = boer
 		}
-		OR = { has_country_flag = enslaving_minorities has_country_flag = enslaving_political_prisoners }
 		}
 	
 	mean_time_to_happen = {
@@ -162,11 +162,11 @@ country_event = {
 	picture = "slaves_traded"
 	
 	trigger = {
+		NOT = { has_country_modifier = slave_trade }
 		OR = {
 			has_country_flag = slave_trade_leader
 			has_country_flag = slave_trader
 		}
-		NOT = { has_country_modifier = slave_trade }
 		money = 11000
 	}
 
@@ -243,13 +243,13 @@ country_event = {
 	picture = "slaves_freed"
 	
 	trigger = {
+		NOT = {
+			has_country_flag = slave_trade_leader
+		}
 		slavery = no_slavery
 		OR = {
 			has_country_modifier = mass_labour
 			has_country_modifier = atlantic_slave_trade
-		}
-		NOT = {
-			has_country_flag = slave_trade_leader
 		}
 	}
 	mean_time_to_happen = {
@@ -279,9 +279,9 @@ country_event = {
 	picture = "slaves_freed"
 	
 	trigger = {
-		slavery = no_slavery
 		has_country_flag = slave_trade_leader
 		has_country_modifier = atlantic_slave_trade
+		slavery = no_slavery
 	}
 	mean_time_to_happen = {
 		months = 1
@@ -310,8 +310,9 @@ country_event = {
 	major = yes
 	
 	trigger = {
-		slavery = yes_slavery
 		civilized = yes
+		NOT = { has_country_flag = slavery_still_stands }
+		slavery = yes_slavery
 		OR = {
 		has_pop_type = slaves
 		NOT = { 			
@@ -330,7 +331,6 @@ country_event = {
 		year = 1890
 			}
 		}
-		NOT = { has_country_flag = slavery_still_stands }
 	}
 	mean_time_to_happen = {
 		months = 12
@@ -550,6 +550,10 @@ province_event = {
 	desc = "EVTDESC187913"
 	
 	trigger = {
+		is_capital = no
+		NOT = {
+			has_province_modifier = quilombo_presence
+		}
 		owner = {
 			is_culture_group = latin_american_cultures
 			capital_scope = {
@@ -560,8 +564,7 @@ province_event = {
 			}
 			number_of_states = 2
 			slavery = yes_slavery
-		}
-		is_capital = no 
+		} 
 		OR = {
 			terrain = hills
 			terrain = mountain
@@ -569,9 +572,6 @@ province_event = {
 			terrain = marsh
 			terrain = desert
 			terrain = jungle
-		}
-		NOT = {
-			has_province_modifier = quilombo_presence
 		}
 	}
 	mean_time_to_happen = {
@@ -626,6 +626,7 @@ province_event = {
 	desc = "A Quilombo, a settlement made up of ex-slaves in $PROVINCENAME$ has been found!"
 	
 	trigger = {
+		has_province_modifier = quilombo_presence
 		owner = {
 			is_culture_group = latin_american_cultures
 			capital_scope = {
@@ -636,7 +637,6 @@ province_event = {
 			}
 			slavery = yes_slavery
 		}
-		has_province_modifier = quilombo_presence
 		country_units_in_province = THIS
 	}
 	mean_time_to_happen = {
@@ -900,6 +900,10 @@ province_event = {
 	desc = "EVTDESC187926"
 	
 	trigger = {
+		is_colonial = no
+		NOT = {
+			has_province_modifier = progressive_society_csa
+		}
 		owner = {
 			slavery = yes_slavery
 			civilized = yes
@@ -907,11 +911,7 @@ province_event = {
 			semi_automatization = 1
 		}
 		has_pop_type = capitalists
-		is_colonial = no
 		average_consciousness = 4
-		NOT = {
-			has_province_modifier = progressive_society_csa
-		}
 	}
 	
 	mean_time_to_happen = {
@@ -948,6 +948,10 @@ province_event = {
 	desc = "EVTDESC187935"
 	
 	trigger = {
+		is_colonial = no
+		NOT = {
+			has_province_modifier = immigrant_workers_csa
+		}
 		owner = {
 			civilized = yes
 			slavery = yes_slavery
@@ -956,10 +960,6 @@ province_event = {
 		has_pop_type = capitalists
 		has_pop_type = slaves
 		has_pop_type = craftsmen
-		is_colonial = no
-		NOT = {
-			has_province_modifier = immigrant_workers_csa
-		}
 	}
 	
 	mean_time_to_happen = {

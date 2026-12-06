@@ -100,9 +100,9 @@ country_event = {
     picture = "Thermopylae"
 
     trigger = {
-        any_owned_province = { is_coastal = yes }
         civilized = no
         has_country_modifier = uncivilized_isolationism
+        any_owned_province = { is_coastal = yes }
         any_owned_province = {
             port = yes
             NOT = {
@@ -920,13 +920,13 @@ country_event = {
     picture = "bazaar"
 
     trigger = {
+        civilized = no
+        has_country_modifier = western_influences
         any_owned_province = {
             port = yes
             NOT = { has_province_modifier = foreign_trading_post }
             NOT = { has_province_modifier = boxer_presence }
         }
-        civilized = no
-        has_country_modifier = western_influences
     }
 
     mean_time_to_happen = {
@@ -1294,14 +1294,14 @@ province_event = {
 
     trigger = {
         port = yes
+        NOT = { has_province_modifier = local_opium_habit }
+        NOT = { has_province_modifier = boxer_presence }
         owner = {
             civilized = no
         }
         any_neighbor_province = {
             has_province_modifier = local_opium_habit
         }
-        NOT = { has_province_modifier = local_opium_habit }
-        NOT = { has_province_modifier = boxer_presence }
     }
 
     mean_time_to_happen = {
@@ -1390,6 +1390,8 @@ province_event = {
     desc = "EVTDESC13060"
 
     trigger = {
+        NOT = { has_province_modifier = local_opium_habit }
+        NOT = { has_province_modifier = boxer_presence }
         NOT = { port = yes }
         owner = {
             civilized = no
@@ -1398,8 +1400,6 @@ province_event = {
         any_neighbor_province = {
             has_province_modifier = local_opium_habit
         }
-        NOT = { has_province_modifier = local_opium_habit }
-        NOT = { has_province_modifier = boxer_presence }
     }
 
     mean_time_to_happen = {
@@ -1501,6 +1501,8 @@ province_event = {
     desc = "EVTDESC13061"
 
     trigger = {
+        NOT = { has_province_modifier = local_opium_habit }
+        NOT = { has_province_modifier = boxer_presence }
         NOT = { port = yes }
         owner = {
             civilized = no
@@ -1509,8 +1511,6 @@ province_event = {
         any_neighbor_province = {
             has_province_modifier = local_opium_habit
         }
-        NOT = { has_province_modifier = local_opium_habit }
-        NOT = { has_province_modifier = boxer_presence }
     }
 
     mean_time_to_happen = {
@@ -1713,8 +1713,8 @@ country_event = {
     picture = "explorers"
 
     trigger = {
-        any_owned_province = { has_province_modifier = foreign_trading_post }
         NOT = { has_country_modifier = sayings_of_the_dutch }
+        any_owned_province = { has_province_modifier = foreign_trading_post }
     }
 
     mean_time_to_happen = {
@@ -1759,12 +1759,12 @@ country_event = {
     picture = "Outside_influences"
 
     trigger = {
+        government = absolute_monarchy
+        civilized = no
         any_owned_province = {
             has_pop_type = aristocrats
             has_province_modifier = western_presence
         }
-        government = absolute_monarchy
-        civilized = no
     }
 
     mean_time_to_happen = {
@@ -2060,6 +2060,7 @@ country_event = {
 
     trigger = {
         has_country_flag = princes_recieve_foreign_education
+        NOT = { has_country_flag = educated_princes_refused }
         OR = {
             government = hms_government
             government = prussian_constitutionalism
@@ -2069,7 +2070,6 @@ country_event = {
             slavery = yes_slavery
             slavery = freedom_of_womb
         }
-        NOT = { has_country_flag = educated_princes_refused }
     }
 
     mean_time_to_happen = {
@@ -2342,6 +2342,7 @@ country_event = {
     picture = "arrested"
 
     trigger = {
+        is_vassal = no
         any_owned_province = {
             OR = {
                 has_province_modifier = western_presence
@@ -2351,7 +2352,6 @@ country_event = {
             NOT = { has_province_modifier = extraterritoriality_granted }
             port = yes
         }
-        is_vassal = no
     }
 
     mean_time_to_happen = {
@@ -2625,9 +2625,9 @@ country_event = {
     trigger = {
         civilized = no
         war = no
-        part_of_sphere = no
         has_country_modifier = western_influences
         has_country_modifier = legation_quarter
+        part_of_sphere = no
     }
 
     mean_time_to_happen = {
@@ -2842,14 +2842,14 @@ country_event = {
     picture = "Military_reform"
 
     trigger = {
+        civilized = no
+        is_vassal = no
         OR = {
             has_country_modifier = uncivilized_isolationism
             has_country_modifier = trade_restrictions
         }
-        civilized = no
         part_of_sphere = yes
         sphere_owner = { NOT = { truce_with = THIS } }
-        is_vassal = no
         NOT = {
             has_country_modifier = rangaku
             tag = QNG
@@ -3185,13 +3185,13 @@ country_event = {
     picture = "cairo"
 
     trigger = {
+        NOT = { has_country_modifier = legation_quarter }
+        has_country_modifier = western_influences
+        is_vassal = no
         any_owned_province = {
             is_capital = yes
             NOT = { has_province_modifier = boxer_presence }
         }
-        NOT = { has_country_modifier = legation_quarter }
-        has_country_modifier = western_influences
-        is_vassal = no
     }
 
     mean_time_to_happen = {
@@ -3487,12 +3487,12 @@ country_event = {
         civilized = no
         is_vassal = no
         war = no
+        has_country_modifier = trade_restrictions
         any_owned_province = {
             port = yes
             NOT = { has_province_modifier = local_opium_habit }
             NOT = { has_province_modifier = boxer_presence }
         }
-        has_country_modifier = trade_restrictions
     }
 
     mean_time_to_happen = {
@@ -3806,8 +3806,8 @@ country_event = {
     picture = "Rebellion"
 
     trigger = {
-        vassal_of = ENG
         ai = yes
+        vassal_of = ENG
         NOT = {
             tag = PAK
             tag = HND
@@ -4220,6 +4220,9 @@ province_event = {
     desc = "EVTDESC90954"
 
     trigger = {
+        port = yes
+        NOT = { has_province_modifier = treaty_port }
+        is_core = CHI
         OR = {
             province_id = 1498
             AND = {
@@ -4232,9 +4235,6 @@ province_event = {
                 NOT = { 1496 = { trade_goods = precious_goods } }
             }
         }
-        port = yes
-        NOT = { has_province_modifier = treaty_port }
-        is_core = CHI
         owner = {
             civilized = yes
             NOT = { is_culture_group = east_asian }
@@ -4261,11 +4261,6 @@ province_event = {
     desc = "EVTDESC90955"
 
     trigger = {
-        owner = { capital_scope = { continent = asia } }
-        OR = {
-            owner = { is_culture_group = east_asian }
-            owner = { is_culture_group = far_east_asian }
-        }
         trade_goods = precious_goods
         OR = {
             province_id = 1498
@@ -4274,6 +4269,11 @@ province_event = {
             province_id = 1569
             province_id = 2632
             province_id = 1538
+        }
+        owner = { capital_scope = { continent = asia } }
+        OR = {
+            owner = { is_culture_group = east_asian }
+            owner = { is_culture_group = far_east_asian }
         }
     }
 
@@ -4367,6 +4367,8 @@ province_event = {
     desc = "EVTDESC90954"
 
     trigger = {
+        port = yes
+        NOT = { has_province_modifier = treaty_port }
         OR = {
             AND = {
                 is_core = CHI
@@ -4378,8 +4380,6 @@ province_event = {
             AND = { province_id = 1569 total_pops = 30000 }
             AND = { province_id = 1566 total_pops = 30000 }
         }
-        port = yes
-        NOT = { has_province_modifier = treaty_port }
         owner = {
             civilized = yes
             NOT = { is_culture_group = east_asian }
@@ -4406,14 +4406,14 @@ country_event = {
 
     trigger = {
         has_global_flag = berlin_conference
+        owns = 1910
         nationalism_n_imperialism = 1
         capital_scope = { continent = europe }
         OR = {
             is_greater_power = yes
             is_secondary_power = yes
         }
-        ASH = { exists = yes ai = yes neighbour = THIS }
-        owns = 1910 #Kumasi
+        ASH = { exists = yes ai = yes neighbour = THIS } #Kumasi
     }
 
     fire_only_once = yes

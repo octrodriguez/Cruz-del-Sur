@@ -192,12 +192,12 @@ country_event = {
 
     trigger = {
         tag = ENG
+        exists = EIC
+        NOT = { has_global_flag = EIC_independence }
         OR = {
             NOT = { is_our_vassal = EIC }
             NOT = { is_sphere_leader_of = EIC }
         }
-        exists = EIC
-        NOT = { has_global_flag = EIC_independence }
     }
 
     fire_only_once = yes
@@ -970,15 +970,16 @@ country_event = {
     news_desc_short = "EVTDESC36939_NEWS_SHORT"
 
     trigger = {
+        has_global_flag = eic_spawned
+        owns = 1251
+        #Calcutta
+        year = 1853
+        NOT = { year = 1857 }
         OR = {
             tag = ENG
             tag = ENL
             tag = EIC
         }
-        has_global_flag = eic_spawned
-        owns = 1251 #Calcutta
-        year = 1853
-        NOT = { year = 1857 }
         MUG = {
             OR = {
                 exists = no
@@ -1067,9 +1068,9 @@ country_event = {
     trigger = {
         tag = ENG
         is_greater_power = yes
-        nationalism_n_imperialism = 1
         NOT = { has_global_flag = berlin_conference }
         has_global_flag = eic_spawned
+        nationalism_n_imperialism = 1
         BUR = {
             war = no
             civilized = no
@@ -1145,15 +1146,15 @@ country_event = {
     picture = "Rebellion"
 
     trigger = {
-        OR = {
-            vassal_of = EIC
-            vassal_of = ENG
-        }
         ai = yes
         civilized = no
         NOT = { tag = PAK }
         NOT = { has_country_flag = no_british_doctrine }
         has_global_flag = eic_spawned
+        OR = {
+            vassal_of = EIC
+            vassal_of = ENG
+        }
         OR = {
             EIC = { ideological_thought = 1 exists = yes }
             ENG = { ideological_thought = 1 exists = yes }

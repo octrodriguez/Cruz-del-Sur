@@ -9,12 +9,12 @@ country_event = {
         tag = USA
         year = 1850
         NOT = { has_global_flag = american_civil_war_has_happened }
+        has_country_flag = john_browns_raid
+        has_country_flag = dred_scott_decision
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
         }
-        has_country_flag = john_browns_raid
-        has_country_flag = dred_scott_decision
         OR = {
             upper_house = {
                 ideology = liberal
@@ -162,15 +162,15 @@ country_event = {
 
     trigger = {
         tag = USA
+        has_country_flag = civil_war_soon
+        NOT = { has_global_flag = american_civil_war_has_happened }
         NOT = { war_with = CSA }
         NOT = { truce_with = CSA }
         CSA = { exists = yes }
-        has_country_flag = civil_war_soon
         OR = {
             CSA = { NOT = { has_country_modifier = preparing_for_war } }
             NOT = { is_our_vassal = CSA }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     immediate = {
@@ -220,11 +220,11 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -281,12 +281,12 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_country_flag = john_browns_raid }
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
         }
-        NOT = { has_country_flag = john_browns_raid }
-        NOT = { has_global_flag = american_civil_war_has_happened }
         any_state = {
             is_slave = no
             average_consciousness = 6
@@ -345,12 +345,12 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_country_flag = dred_scott_decision }
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
         }
-        NOT = { has_country_flag = dred_scott_decision }
-        NOT = { has_global_flag = american_civil_war_has_happened }
         any_state = {
             is_slave = yes
             average_consciousness = 5
@@ -416,6 +416,7 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -426,7 +427,6 @@ country_event = {
             NOT = { any_owned_province = { has_province_modifier = southern_pride } }
             any_owned_province = { any_pop = { has_pop_culture = dixie } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -591,6 +591,7 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -601,7 +602,6 @@ country_event = {
             NOT = { any_owned_province = { has_province_modifier = southern_manorialism } }
             any_owned_province = { any_pop = { has_pop_culture = dixie } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -824,6 +824,7 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -834,7 +835,6 @@ country_event = {
             NOT = { any_owned_province = { has_province_modifier = wish_I_was_dixie } }
             any_owned_province = { any_pop = { has_pop_culture = dixie } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -1013,6 +1013,7 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -1023,7 +1024,6 @@ country_event = {
             NOT = { any_owned_province = { has_province_modifier = yankee_doodle } }
             any_owned_province = { any_pop = { has_pop_culture = yankee } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -1297,6 +1297,7 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -1307,7 +1308,6 @@ country_event = {
             NOT = { any_owned_province = { has_province_modifier = fire_eaters } }
             any_owned_province = { any_pop = { has_pop_culture = dixie } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -1462,6 +1462,7 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -1471,7 +1472,6 @@ country_event = {
             is_colonial = no
             NOT = { any_owned_province = { has_province_modifier = drinking_gourd } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -1635,6 +1635,7 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -1644,7 +1645,6 @@ country_event = {
             NOT = { any_owned_province = { has_province_modifier = knights_of_the_golden_circle } }
             any_owned_province = { any_neighbor_province = { state_scope = { is_slave = yes } } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -1819,6 +1819,7 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -1828,7 +1829,6 @@ country_event = {
             NOT = { any_owned_province = { has_province_modifier = american_anti_slavery_society } }
             any_owned_province = { any_neighbor_province = { state_scope = { is_slave = no } } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -2087,6 +2087,7 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -2096,7 +2097,6 @@ country_event = {
             is_colonial = no
             NOT = { any_owned_province = { has_province_modifier = slave_market } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -2259,6 +2259,7 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -2268,7 +2269,6 @@ country_event = {
             is_colonial = no
             NOT = { any_owned_province = { has_province_modifier = abolitionist_pamphlets } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -2555,6 +2555,9 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
+        NOT = { has_country_flag = fugitive_slave_act_enacted }
+        NOT = { has_country_modifier = fugitive_slave }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -2565,9 +2568,6 @@ country_event = {
             NOT = { any_owned_province = { has_province_modifier = fugitive_slave } }
             any_owned_province = { any_neighbor_province = { state_scope = { is_slave = yes } } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
-        NOT = { has_country_flag = fugitive_slave_act_enacted }
-        NOT = { has_country_modifier = fugitive_slave }
     }
 
     mean_time_to_happen = {
@@ -2681,6 +2681,8 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
+        NOT = { has_country_modifier = underground_railroad_shutdown }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
@@ -2690,8 +2692,6 @@ country_event = {
             is_slave = yes
             NOT = { any_owned_province = { has_province_modifier = underground_railroad } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
-        NOT = { has_country_modifier = underground_railroad_shutdown }
     }
 
     mean_time_to_happen = {
@@ -2815,15 +2815,15 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = {
+            has_global_flag = american_civil_war_has_happened
+            has_country_modifier = copperhead_democrats_national
+        }
         slavery = yes_slavery
         any_state = {
             is_colonial = no
             is_slave = no
             NOT = { any_owned_province = { has_province_modifier = copperhead_democrats } }
-        }
-        NOT = {
-            has_global_flag = american_civil_war_has_happened
-            has_country_modifier = copperhead_democrats_national
         }
     }
 
@@ -2968,9 +2968,9 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         slavery = yes_slavery
         any_state = { is_slave = yes }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -3028,9 +3028,9 @@ country_event = {
 
     trigger = {
         tag = USA
+        NOT = { has_global_flag = american_civil_war_has_happened }
         slavery = yes_slavery
         any_state = { is_slave = yes }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -3093,18 +3093,18 @@ country_event = {
 
     trigger = {
         tag = USA
-        slavery = yes_slavery
         has_country_flag = kansas_nebraska_act_acting
+        NOT = {
+            has_global_flag = american_civil_war_has_happened
+            has_country_modifier = free_staters_national
+        }
+        slavery = yes_slavery
         any_state = {
             is_colonial = yes
             any_owned_province = { continent = north_america }
             NOT = { any_owned_province = { has_province_modifier = free_staters } }
             any_owned_province = { any_neighbor_province = { state_scope = { OR = { is_slave = no is_colonial = yes } } } }
             any_owned_province = { any_pop = { has_pop_culture = yankee } }
-        }
-        NOT = {
-            has_global_flag = american_civil_war_has_happened
-            has_country_modifier = free_staters_national
         }
     }
 
@@ -3217,16 +3217,16 @@ country_event = {
 
     trigger = {
         tag = USA
-        slavery = yes_slavery
         has_country_flag = kansas_nebraska_act_acting
         NOT = { has_country_flag = bleeding_kansas }
+        NOT = { has_global_flag = american_civil_war_has_happened }
+        slavery = yes_slavery
         any_state = {
             is_colonial = yes
             any_owned_province = { continent = north_america }
             NOT = { any_owned_province = { has_province_modifier = border_ruffians } }
             any_owned_province = { any_neighbor_province = { state_scope = { OR = { is_slave = no is_colonial = yes } } } }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     allow_multiple_instances = no
@@ -3334,6 +3334,7 @@ province_event = {
     desc = "EVTDESC16200"
 
     trigger = {
+        NOT = { has_global_flag = american_civil_war_has_happened }
         owner = {
             tag = USA
             slavery = yes_slavery
@@ -3348,7 +3349,6 @@ province_event = {
                 any_neighbor_province = { state_scope = { any_owned_province = { has_province_modifier = border_ruffians } } }
             }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
         owner = { NOT = { has_country_flag = bleeding_kansas } }
     }
 
@@ -3419,12 +3419,12 @@ province_event = {
     desc = "EVTDESC16210"
 
     trigger = {
+        has_province_modifier = bleeding_state
+        NOT = { has_global_flag = american_civil_war_has_happened }
         owner = {
             tag = USA
             slavery = yes_slavery
         }
-        has_province_modifier = bleeding_state
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     fire_only_once = yes
@@ -3462,6 +3462,7 @@ province_event = {
     desc = "EVTDESC16220"
 
     trigger = {
+        NOT = { has_global_flag = american_civil_war_has_happened }
         owner = {
             tag = USA
             slavery = yes_slavery
@@ -3471,7 +3472,6 @@ province_event = {
             is_slave = no
             any_owned_province = { has_province_modifier = bleeding_state }
         }
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     fire_only_once = yes
@@ -3520,12 +3520,12 @@ province_event = {
     desc = "EVTDESC16230"
 
     trigger = {
+        has_province_modifier = bleeding_state
+        NOT = { has_global_flag = american_civil_war_has_happened }
         owner = {
             tag = USA
             slavery = yes_slavery
         }
-        has_province_modifier = bleeding_state
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     fire_only_once = yes
@@ -3576,12 +3576,12 @@ province_event = {
     desc = "EVTDESC16240"
 
     trigger = {
+        has_province_modifier = bleeding_state
+        NOT = { has_global_flag = american_civil_war_has_happened }
         owner = {
             tag = USA
             slavery = yes_slavery
         }
-        has_province_modifier = bleeding_state
-        NOT = { has_global_flag = american_civil_war_has_happened }
     }
 
     fire_only_once = yes
@@ -3706,9 +3706,9 @@ country_event = {
 
     trigger = {
         tag = USA
-        slavery = yes_slavery
         year = 1852
         NOT = { has_global_flag = american_civil_war_has_happened }
+        slavery = yes_slavery
     }
 
     fire_only_once = yes
@@ -3760,12 +3760,12 @@ country_event = {
     trigger = {
         tag = USA
         year = 1841
+        NOT = {
+            has_global_flag = american_civil_war_has_happened
+        }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
-        }
-        NOT = {
-            has_global_flag = american_civil_war_has_happened
         }
     }
 
@@ -3884,11 +3884,11 @@ country_event = {
         tag = USA
         has_global_flag = american_civil_war_has_happened
         has_country_flag = has_used_radical_reconstruction
-        NOT = { exists = CSA }
-        slavery = no_slavery
         owns = 60
         owns = 195
         owns = 139
+        NOT = { exists = CSA }
+        slavery = no_slavery
     }
 
     fire_only_once = yes
@@ -3924,8 +3924,8 @@ country_event = {
     trigger = {
         has_country_flag = custers_expedition_sent
         owns = 122
-        122 = { trade_goods = precious_metal }
         NOT = { has_country_flag = sioux_wars }
+        122 = { trade_goods = precious_metal }
     }
 
     mean_time_to_happen = {
@@ -4124,8 +4124,8 @@ country_event = {
 
      trigger = {
         tag = USA
-        NOT = { CSA = { all_core = { has_province_modifier = reconstruction } } }
         has_country_flag = has_used_radical_reconstruction
+        NOT = { CSA = { all_core = { has_province_modifier = reconstruction } } }
     }
 
     mean_time_to_happen = {

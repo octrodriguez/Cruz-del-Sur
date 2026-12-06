@@ -7,12 +7,12 @@ country_event = {
 
     trigger = {
         tag = BAV
+        year = 1864
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
         }
-        year = 1864
     }
 
     mean_time_to_happen = { months = 12 }

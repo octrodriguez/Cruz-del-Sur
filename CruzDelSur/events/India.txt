@@ -166,12 +166,12 @@ country_event = {
     picture = "sepoy"
 
     trigger = {
+        is_vassal = yes
+        war = no
         OR = {
             is_culture_group = south_asian
             is_culture_group = indo_iranian
         }
-        is_vassal = yes
-        war = no
         OR = {
             any_greater_power = {
                 is_our_vassal = THIS
@@ -261,6 +261,13 @@ country_event = {
     picture = "national_congress"
 
     trigger = {
+        NOT = {
+            tag = PAK
+            tag = HND
+            tag = MUG
+        }
+        is_vassal = no
+        NOT = { has_global_flag = indian_call_to_union }
         OR = {
             is_culture_group = south_asian
             any_owned_province = {
@@ -268,14 +275,7 @@ country_event = {
                 any_pop = { is_culture_group = south_asian }
             }
         }
-        NOT = {
-            tag = PAK
-            tag = HND
-            tag = MUG
-        }
-        is_vassal = no
         revolution_n_counterrevolution = 1
-        NOT = { has_global_flag = indian_call_to_union }
     }
 
     fire_only_once = yes
@@ -470,9 +470,9 @@ country_event = {
     trigger = {
         tag = PNJ
         has_country_flag = singh
+        NOT = { has_country_flag = ranjit_singh_dead }
         NOT = { has_leader = "Ranjit Singh" }
         NOT = { truce_with = ENG }
-        NOT = { has_country_flag = ranjit_singh_dead }
 
     }
 
@@ -576,12 +576,12 @@ country_event = {
     trigger = {
         war = no
         owns = 1236
+        year = 1862
         MUG = { exists = no }
         OR = {
             has_country_flag = sepoy_rebellion
             any_neighbor_country = { has_country_flag = sepoy_rebellion }
         }
-        year = 1862
     }
 
     fire_only_once = yes
@@ -606,6 +606,7 @@ province_event = {
     trigger = {
         year = 1867
         trade_goods = coffee
+        NOT = { year = 1910 }
         OR = {
             province_id = 1321
             province_id = 1322
@@ -615,7 +616,6 @@ province_event = {
             province_id = 1414
             province_id = 1455
         }
-        NOT = { year = 1910 }
     }
 
     mean_time_to_happen = {
@@ -663,13 +663,13 @@ province_event = {
     desc = "EVTDESC97121"
 
     trigger = {
-        owner = { has_country_flag = sepoy_rebellion }
         is_core = HND
+        NOT = { year = 1880 }
+        is_colonial = yes
+        owner = { has_country_flag = sepoy_rebellion }
         any_pop = { is_primary_culture = yes }
         controlled_by_rebels = yes
         average_militancy = 2
-        NOT = { year = 1880 }
-        is_colonial = yes
         owner = {
             NOT = { is_culture_group = indo_iranian }
             NOT = { is_culture_group = south_asian }
@@ -709,6 +709,13 @@ country_event = {
 
     trigger = {
         war = no
+        NOT = {
+            has_country_flag = happy_as_vassal
+            tag = SAF
+            tag = HND
+            tag = AFG
+            tag = PAK
+        }
         OR = {
             AND = {
                 is_vassal = yes
@@ -734,13 +741,6 @@ country_event = {
                 primary_culture = boer
                 overlord = { NOT = { owns = 2087 } }
             }
-        }
-        NOT = {
-            has_country_flag = happy_as_vassal
-            tag = SAF
-            tag = HND
-            tag = AFG
-            tag = PAK
         }
     }
 

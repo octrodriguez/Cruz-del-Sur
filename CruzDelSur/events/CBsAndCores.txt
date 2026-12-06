@@ -12,6 +12,7 @@ country_event = {
     trigger = {
         war = no
         is_greater_power = yes
+        NOT = { has_global_flag = berlin_conference }
         steamers = 1
         any_greater_power = {
             num_of_ports = 5
@@ -29,7 +30,6 @@ country_event = {
         }
         any_owned_province = { port = yes }
         press_rights = free_press
-        NOT = { has_global_flag = berlin_conference }
     }
 
     mean_time_to_happen = {
@@ -523,8 +523,8 @@ country_event = {
     picture = "Thermopylae"
 
     trigger = {
-        num_of_ports = 1
         NOT = { has_country_modifier = neutrality_modifier }
+        num_of_ports = 1
         economic_policy = laissez_faire
         OR = {
             war_policy = jingoism
@@ -641,9 +641,9 @@ country_event = {
 
     trigger = {
         civilized = no
-        colonial_nation = no
         is_vassal = no
         NOT = { has_global_flag = berlin_conference }
+        colonial_nation = no
         any_neighbor_country = {
             is_vassal = no
             colonial_nation = yes
@@ -1061,9 +1061,9 @@ province_event = {
             has_province_modifier = integration_refusal
             has_province_modifier = nationalist_agitation
         }
+        is_colonial = no
         controlled_by = THIS
         owned_by = THIS
-        is_colonial = no
         is_overseas = no
         OR = {
             is_primary_culture = yes
@@ -1224,10 +1224,10 @@ province_event = {
 
     trigger = {
         has_province_modifier = core_integration
+        is_core = THIS
         owner = {
             NOT = { has_country_modifier = interment_camps }
         }
-        is_core = THIS
     }
 
     mean_time_to_happen = {
@@ -1259,9 +1259,9 @@ province_event = {
             is_core = THIS
             has_province_modifier = nationalist_agitation
         }
+        is_colonial = no
         controlled_by = THIS
         owned_by = THIS
-        is_colonial = no
         OR = {
             is_primary_culture = yes
             is_accepted_culture = yes
@@ -1324,6 +1324,12 @@ province_event = {
 
     trigger = {
         is_core = THIS
+        NOT = {
+            has_province_modifier = integration_refusal
+            has_province_modifier = national_assimilation
+            has_province_modifier = nationalist_agitation
+        }
+        is_colonial = no
         is_overseas = no
         any_core = {
             exists = yes
@@ -1341,18 +1347,12 @@ province_event = {
                 }
             }
         }
-        NOT = {
-            has_province_modifier = integration_refusal
-            has_province_modifier = national_assimilation
-            has_province_modifier = nationalist_agitation
-        }
         OR = {
             is_primary_culture = yes
             is_accepted_culture = yes
         }
         controlled_by = THIS
         owned_by = THIS
-        is_colonial = no
         owner = {
             war = no
             is_substate = no
@@ -1539,8 +1539,8 @@ country_event = {
     picture = "deliberation"
 
     trigger = {
-        citizens_rights = all_voting_pops
         war = no
+        citizens_rights = all_voting_pops
         any_owned_province = { has_province_modifier = national_assimilation }
     }
 
@@ -1648,16 +1648,16 @@ province_event = {
 
     trigger = {
         is_core = THIS
+        has_province_modifier = national_assimilation
+        NOT = { has_province_modifier = national_assimilation_rejection }
+        is_colonial = no
         any_core = {
             exists = yes
             NOT = { tag = THIS }
             NOT = { is_cultural_union = THIS }
         }
-        has_province_modifier = national_assimilation
-        NOT = { has_province_modifier = national_assimilation_rejection }
         controlled_by = THIS
         owned_by = THIS
-        is_colonial = no
         owner = {
             civilized = yes
             war = no
@@ -1956,19 +1956,19 @@ province_event = {
 
     trigger = {
         is_core = THIS
-        any_core = {
-            exists = yes
-            NOT = { tag = THIS }
-            NOT = { is_cultural_union = THIS }
-        }
         has_province_modifier = national_assimilation
         NOT = {
             has_province_modifier = national_assimilation_acceptance
             has_province_modifier = nationalist_agitation
         }
+        is_colonial = no
+        any_core = {
+            exists = yes
+            NOT = { tag = THIS }
+            NOT = { is_cultural_union = THIS }
+        }
         controlled_by = THIS
         owned_by = THIS
-        is_colonial = no
         owner = {
             civilized = yes
             war = no
@@ -2056,6 +2056,9 @@ province_event = {
 
     trigger = {
         is_core = THIS
+        has_province_modifier = national_assimilation_acceptance
+        NOT = { has_province_modifier = nationalist_agitation }
+        is_colonial = no
         any_core = {
             exists = yes
             NOT = { tag = THIS }
@@ -2068,11 +2071,8 @@ province_event = {
             is_primary_culture = yes
             is_accepted_culture = yes
         }
-        has_province_modifier = national_assimilation_acceptance
-        NOT = { has_province_modifier = nationalist_agitation }
         controlled_by = THIS
         owned_by = THIS
-        is_colonial = no
         owner = {
             civilized = yes
             war = no

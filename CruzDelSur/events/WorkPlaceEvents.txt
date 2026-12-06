@@ -67,12 +67,12 @@ country_event = {
     picture = "Mining"
 
     trigger = {
+        civilized = yes
         any_owned_province = {
             produces = coal
             is_colonial = no
         }
         plurality = 30
-        civilized = yes
         OR = {
             government = hms_government
             government = prussian_constitutionalism
@@ -121,9 +121,9 @@ country_event = {
     picture = "Childlabor"
 
     trigger = {
+        civilized = yes
         press_rights = free_press
         child_labor = child_labor_legal
-        civilized = yes
         any_owned_province = {
             trade_goods = coal
             is_colonial = no
@@ -160,10 +160,10 @@ country_event = {
     picture = "Factoryattack"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         ammunition = 50
         economic_policy = laissez_faire
         any_state = { has_building = ammunition_factory }
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -236,10 +236,10 @@ country_event = {
     picture = "tea_weighing_station"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         produces = tea
         #state_scope = { has_pop_type = bureaucrats }
         tea = 40
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -297,11 +297,11 @@ country_event = {
 
     trigger = {
         war = yes
+        NOT = { has_global_flag = workplace_events_disabled }
         any_owned_province = {
             has_building = canned_food_factory
             NOT = { unemployment_by_type = { type = craftsmen value = 0.05 } }
         }
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -339,12 +339,12 @@ country_event = {
     picture = "old_canned_food"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         any_owned_province = {
             has_building = canned_food_factory
             NOT = { unemployment_by_type = { type = craftsmen value = 0.05 } }
         }
         canned_food = 15
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -382,9 +382,9 @@ country_event = {
     picture = "cattle_picture"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         produces = cattle
         cattle = 10
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -422,12 +422,12 @@ country_event = {
     picture = "silk_fields"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         any_owned_province = {
             trade_goods = silk
             NOT = { has_province_modifier = silk_famine }
         }
         silk = 10
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -485,10 +485,10 @@ country_event = {
     picture = "silk_fields"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         any_owned_province = {
             has_province_modifier = silk_famine
         }
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -545,10 +545,10 @@ country_event = {
     picture = "cotton_fields"
 
     trigger = {
-        produces = cotton
         civilized = yes
-        cotton = 10
         NOT = { has_global_flag = workplace_events_disabled }
+        produces = cotton
+        cotton = 10
     }
 
     mean_time_to_happen = {
@@ -664,8 +664,8 @@ country_event = {
     picture = "Elderly"
 
     trigger = {
-        produces = wool
         NOT = { has_global_flag = workplace_events_disabled }
+        produces = wool
     }
 
     mean_time_to_happen = {
@@ -706,12 +706,12 @@ country_event = {
 
     trigger = {
         civilized = yes
+        NOT = { has_country_modifier = naval_school }
+        NOT = { has_global_flag = workplace_events_disabled }
         any_owned_province = {
             has_building = clipper_shipyard
             NOT = { unemployment_by_type = { type = craftsmen value = 0.05 } }
         }
-        NOT = { has_country_modifier = naval_school }
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -750,9 +750,9 @@ country_event = {
     picture = "sinkingship"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         any_owned_province = { has_building = steamer_shipyard }
         steamer_convoy = 5
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -789,11 +789,11 @@ country_event = {
     picture = "iron"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         any_owned_province = {
             has_building = cement_factory
         }
         has_pop_type = capitalists
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -886,9 +886,9 @@ country_event = {
     picture = "pumpjack"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         any_state = { has_building = fuel_refinery }
         fuel = 30
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -1023,12 +1023,12 @@ country_event = {
     picture = "Thermopylae"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         num_of_ports = 10
         any_owned_province = {
             trade_goods = fish
             NOT = { unemployment_by_type = { type = farmers value = 0.05 } }
         }
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -1065,8 +1065,8 @@ country_event = {
     picture = "tea_plantation"
 
     trigger = {
-        produces = tea
         NOT = { has_global_flag = workplace_events_disabled }
+        produces = tea
     }
 
     mean_time_to_happen = {
@@ -1119,10 +1119,10 @@ country_event = {
     picture = "Solvay"
 
     trigger = {
-        radio = 5
         war = yes
-        any_state = { has_building = radio_factory }
         NOT = { has_global_flag = workplace_events_disabled }
+        radio = 5
+        any_state = { has_building = radio_factory }
     }
 
     mean_time_to_happen = {
@@ -1171,6 +1171,7 @@ country_event = {
     picture = "Prohibition"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         any_owned_province = {
             OR = {
                 has_building = winery
@@ -1178,7 +1179,6 @@ country_event = {
             }
             NOT = { unemployment_by_type = { type = craftsmen value = 0.05 } }
         }
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -1221,8 +1221,8 @@ province_event = {
     desc = "EVTDESC12250"
 
     trigger = {
-        state_scope = { has_building = explosives_factory }
         is_capital = no
+        state_scope = { has_building = explosives_factory }
         owner = {
             NOT = {
                 safety_regulations = acceptable_safety
@@ -1272,9 +1272,9 @@ country_event = {
     picture = "Pushkin"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         any_state = { has_building = luxury_furniture_factory }
         luxury_furniture = 10
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -1316,9 +1316,9 @@ country_event = {
     picture = "SaxeCoburgGotha"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         any_state = { has_building = luxury_clothes_factory }
         luxury_clothes = 30
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {
@@ -1351,9 +1351,9 @@ country_event = {
     picture = "SaxeCoburgGotha"
 
     trigger = {
+        NOT = { has_global_flag = workplace_events_disabled }
         any_state = { has_building = regular_clothes_factory }
         regular_clothes = 30
-        NOT = { has_global_flag = workplace_events_disabled }
     }
 
     mean_time_to_happen = {

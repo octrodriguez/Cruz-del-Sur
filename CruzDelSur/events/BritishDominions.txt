@@ -926,9 +926,10 @@ country_event = {
     trigger = {
         war = no
         is_vassal = yes
-        is_substate = no
         civilized = yes
         ai = no
+        NOT = { has_country_flag = no_more_asking_for_cores }
+        is_substate = no
         overlord = {
             war = no
             civilized = yes
@@ -938,7 +939,6 @@ country_event = {
                 is_core = THIS
             }
         }
-        NOT = { has_country_flag = no_more_asking_for_cores }
     }
 
     mean_time_to_happen = {
@@ -1043,11 +1043,11 @@ country_event = {
     picture = "Southpole3"
 
     trigger = {
+        war = no
         OR = {
             tag = CAN
             tag = ENG
         }
-        war = no
         money = 1100
         OR = {
             revolution_n_counterrevolution = 1
@@ -1316,9 +1316,9 @@ country_event = {
 
     trigger = {
         war = no
+        year = 1880
         CAN = { war = no }
         is_our_vassal = CAN
-        year = 1880
         NOT = { capital_scope = { continent = north_america } }
         any_owned_province = {
             region = USA_1
@@ -1438,12 +1438,12 @@ country_event = {
     major = yes
 
     trigger = {
+        war = no
+        year = 1924
         OR = {
             tag = ENG
             tag = ENL
         }
-        war = no
-        year = 1924
         any_owned_province = { is_core = RHO }
     }
 

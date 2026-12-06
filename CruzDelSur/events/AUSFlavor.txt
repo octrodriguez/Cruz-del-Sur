@@ -3,11 +3,11 @@ country_event = {
     id = 31501
 
     trigger = {
+        year = 1836
         OR = {
             tag = AUS
             tag = KUK
         }
-        year = 1836
     }
 
     fire_only_once = yes
@@ -45,18 +45,18 @@ country_event = {
     news_desc_short = "EVTDESC31502_NEWS_SHORT"
 
     trigger = {
+        year = 1842
+        NOT = {
+            year = 1845
+        }
         OR = {
             tag = AUS
             tag = KUK
         }
-        year = 1842
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
-        }
-        NOT = {
-            year = 1845
         }
     }
 
@@ -129,11 +129,11 @@ country_event = {
     id = 31503
 
     trigger = {
+        year = 1842
         OR = {
             tag = AUS
             tag = KUK
         }
-        year = 1842
         NOT = {
             exists = HUN
             year = 1848
@@ -191,11 +191,11 @@ country_event = {
     news_desc_short = "EVTDESC31504_NEWS_SHORT"
 
     trigger = {
+        year = 1843
         OR = {
             tag = AUS
             tag = KUK
         }
-        year = 1843
         OR = {
             ruling_party_ideology = reactionary
             ruling_party_ideology = conservative
@@ -275,19 +275,19 @@ country_event = {
     news_desc_short = "EVTDESC31505_NEWS_SHORT"
 
     trigger = {
+        year = 1897
+        NOT = {
+            year = 1900
+        }
         OR = {
             tag = AUS
             tag = KUK
         }
-        year = 1897
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
             }
-        NOT = {
-            year = 1900
-        }
     }
 
     fire_only_once = yes
@@ -333,15 +333,16 @@ country_event = {
     id = 31506
 
     trigger = {
+        year = 1911
+        #has the expressionism tech
+        NOT = {
+            year = 1914
+        }
         OR = {
             tag = AUS
             tag = KUK
         }
-        year = 1911
-        expressionism = 1 #has the expressionism tech
-        NOT = {
-            year = 1914
-        }
+        expressionism = 1
     }
 
     fire_only_once = yes
@@ -376,11 +377,11 @@ country_event = {
     id = 31507 #see 35400 for LOM parallel event
 
     trigger = {
+        year = 1842
         OR = {
             tag = AUS
             tag = KUK
         }
-        year = 1842
         NOT = {    exists = LOM }
     }
 
@@ -426,12 +427,12 @@ country_event = {
 
     id = 31508 # Committee for Polish Independance
     trigger = {
+        year = 1846
         OR = {
             owns = 699 # Posen
             owns = 706 # Warsaw
             owns = 714 # Tarnow
         }
-        year = 1846
         NOT = {
             has_country_flag = committee_polish_independence
             year = 1850
@@ -591,11 +592,11 @@ country_event = {
     picture = "revolution"
 
     trigger = {
+        year = 1849
         OR = {
             tag = AUS
             tag = KUK
         }
-        year = 1849
         NOT = {
             exists = BOH
             exists = CZH
@@ -651,6 +652,8 @@ country_event = {
 
     trigger = {
         year = 1914
+        war = no
+        exists = SER
         OR = {
             tag = AUS
             tag = KUK
@@ -660,7 +663,6 @@ country_event = {
             government = hms_government
             government = prussian_constitutionalism
         }
-        war = no
         is_disarmed = no
         OR = {
             is_greater_power = yes
@@ -668,7 +670,6 @@ country_event = {
             in_sphere = NGF
             in_sphere = PRU
         }
-        exists = SER
         SER = {
             is_disarmed = no
             neighbour = THIS
@@ -1039,19 +1040,19 @@ country_event = {
     picture = "krakow_uprising"
 
     trigger = {
-        KRA = { war = no exists = yes }
         has_global_flag = krakow_succeeded
         exists = yes
-        NOT = { any_owned_province = { has_province_modifier = polish_spirit } }
         NOT = { year = 1870 }
-        any_owned_province = { any_core = { primary_culture = polish } }
-        NOT = { exists = POL }
         OR = {
             tag = RUS
             tag = PRU
             tag = AUS
             tag = KUK
         }
+        KRA = { war = no exists = yes }
+        NOT = { any_owned_province = { has_province_modifier = polish_spirit } }
+        any_owned_province = { any_core = { primary_culture = polish } }
+        NOT = { exists = POL }
     }
 
     mean_time_to_happen = { months = 24 }
@@ -1327,13 +1328,13 @@ country_event = {
     picture = "Franz_Joseph_I_coronation"
 
     trigger = {
+        year = 1849
         OR = { tag = AUS tag = KUK }
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
         }
-        year = 1849
     }
 
     mean_time_to_happen = { days = 1 }
@@ -1355,10 +1356,10 @@ country_event = {
     picture = "Franz_Joseph_I_Death"
 
     trigger = {
-        OR = { tag = AUS tag = KUK }
         has_country_flag = coronation_of_franz_joseph_i
 		has_country_modifier = franz_joseph_i 
         year = 1916
+        OR = { tag = AUS tag = KUK }
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
@@ -1385,9 +1386,9 @@ country_event = {
     picture = "Franz_Joseph_I_abdication"
 
     trigger = {
-        OR = { tag = AUS tag = KUK }
         has_country_flag = coronation_of_franz_joseph_i
-		has_country_modifier = franz_joseph_i 
+		has_country_modifier = franz_joseph_i
+        OR = { tag = AUS tag = KUK } 
         NOT = { 
 			OR = {
 				government = absolute_monarchy

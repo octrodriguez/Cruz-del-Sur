@@ -95,9 +95,9 @@ country_event = {
     trigger = {
         tag = USA
         government = democracy
-        invention = double_standard
         year = 1895
         NOT = { year = 1898 }
+        invention = double_standard
     }
 
     fire_only_once = yes
@@ -995,9 +995,9 @@ country_event = {
 
     trigger = {
         tag = USA
-        any_state = { moralism = 5 }
         year = 1838
         NOT = { year = 1900 }
+        any_state = { moralism = 5 }
     }
 
     fire_only_once = no
@@ -1114,11 +1114,11 @@ country_event = {
     trigger = {
         tag = USA
         year = 1841
+        owns = 91
+        owns = 92
         81 = { empty = yes }
         82 = { empty = yes }
         83 = { empty = yes }
-        owns = 91
-        owns = 92
     }
 
     fire_only_once = yes
@@ -2298,8 +2298,8 @@ province_event = {
     desc = "EVTDESC16460"
 
     trigger = {
-        NOT = { continent = africa }
         is_core = THIS
+        NOT = { continent = africa }
         any_pop = { is_culture_group = african_diaspora_cultures }
         owner = { has_country_modifier = forceful_back_to_africa }
     }

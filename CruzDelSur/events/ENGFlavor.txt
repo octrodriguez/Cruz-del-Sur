@@ -11,17 +11,17 @@ country_event = {
 
 
     trigger = {
+        year = 1837
+        NOT = { year = 1860 }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1837
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
         }
-        NOT = { year = 1860 }
     }
 
     major = yes
@@ -49,15 +49,15 @@ country_event = {
     id = 36900
 
     trigger = {
+        year = 1836
+        NOT = {
+            year = 1839
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1836
         public_meetings = yes_meeting
-        NOT = {
-            year = 1839
-        }
     }
 
     fire_only_once = yes
@@ -99,15 +99,16 @@ country_event = {
     news_desc_short = "EVTDESC36901_NEWS_SHORT"
 
     trigger = {
+        year = 1837
+        #has this tech
+        NOT = {
+            year = 1840
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1837
-        realism = 1 #has this tech
-        NOT = {
-            year = 1840
-        }
+        realism = 1
     }
 
     fire_only_once = yes
@@ -156,11 +157,11 @@ country_event = {
     id = 36902
 
     trigger = {
+        year = 1840
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1840
         NOT = {
             year = 1843
             work_hours = no_work_hour_limit
@@ -211,19 +212,19 @@ country_event = {
     news_desc_short = "EVTDESC36903_NEWS_SHORT"
 
     trigger = {
+        year = 1839
+        NOT = {
+            year = 1842
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1839
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
             }
-        NOT = {
-            year = 1842
-        }
     }
 
     fire_only_once = yes
@@ -258,15 +259,15 @@ country_event = {
     id = 36904
 
     trigger = {
+        year = 1840
+        NOT = {
+            year = 1845
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1840
         press_rights = free_press
-        NOT = {
-            year = 1845
-        }
     }
 
     fire_only_once = yes
@@ -312,15 +313,15 @@ country_event = {
     id = 36905
 
     trigger = {
+        year = 1843
+        NOT = {
+            year = 1849
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1843
         public_meetings = yes_meeting
-        NOT = {
-            year = 1849
-        }
     }
 
     fire_only_once = yes
@@ -360,15 +361,15 @@ country_event = {
     id = 36907
 
     trigger = {
+        year = 1846
+        NOT = {
+            year = 1850
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1846
         press_rights = free_press
-        NOT = {
-            year = 1850
-        }
     }
 
     fire_only_once = yes
@@ -417,15 +418,15 @@ country_event = {
     id = 36908
 
     trigger = {
+        year = 1849
+        NOT = {
+            year = 1854
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1849
         early_railroad = 1
-        NOT = {
-            year = 1854
-        }
     }
 
     fire_only_once = yes
@@ -502,16 +503,16 @@ country_event = {
     id = 36910
 
     trigger = {
+        year = 1884
+        NOT = {
+            year = 1888
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1884
         press_rights = free_press
         realism = 1
-        NOT = {
-            year = 1888
-        }
     }
 
     fire_only_once = yes
@@ -548,11 +549,11 @@ country_event = {
     news_desc_short = "EVTDESC36911_NEWS_SHORT"
 
     trigger = {
+        year = 1892
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1892
         press_rights = free_press
         realism = 1
         nationalism_n_imperialism = 1
@@ -596,16 +597,16 @@ country_event = {
     news_desc_short = "EVTDESC36912_NEWS_SHORT"
 
     trigger = {
+        year = 1917
+        NOT = {
+            year = 1925
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1917
         press_rights = free_press
         expressionism = 1
-        NOT = {
-            year = 1925
-        }
     }
 
     fire_only_once = yes
@@ -641,12 +642,12 @@ country_event = {
     id = 36913
 
     trigger = {
+        year = 1850
+        exists = USA
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1850
-        exists = USA
         NOT = {
             year = 1855
             war_with = USA
@@ -686,13 +687,13 @@ country_event = {
     picture = "ssgreatbritan"
 
     trigger = {
+        year = 1842
+        NOT = { year = 1860 }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1842
         invention = steamer_transports
-        NOT = { year = 1860 }
     }
 
     fire_only_once = yes
@@ -726,18 +727,18 @@ country_event = {
     id = 36915
 
     trigger = {
+        year = 1896
+        NOT = {
+            year = 1900
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1896
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
-        }
-        NOT = {
-            year = 1900
         }
     }
 
@@ -776,15 +777,16 @@ country_event = {
     id = 36917
 
     trigger = {
+        year = 1856
+        #allows public meetings
+        NOT = {
+            year = 1859
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1856
-        public_meetings = yes_meeting #allows public meetings
-        NOT = {
-            year = 1859
-        }
+        public_meetings = yes_meeting
     }
 
     fire_only_once = yes
@@ -817,15 +819,16 @@ country_event = {
     id = 36918
 
     trigger = {
+        year = 1856
+        #allows public meetings
+        NOT = {
+            year = 1859
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1856
-        public_meetings = yes_meeting #allows public meetings
-        NOT = {
-            year = 1859
-        }
+        public_meetings = yes_meeting
     }
 
     fire_only_once = yes
@@ -876,16 +879,16 @@ country_event = {
     news_desc_short = "EVTDESC36919_NEWS_SHORT"
 
     trigger = {
-        OR = {
-            tag = ENG
-            tag = ENL
-        }
         war = yes
-        medicine = 1
         year = 1851
         NOT = {
             year = 1858
         }
+        OR = {
+            tag = ENG
+            tag = ENL
+        }
+        medicine = 1
     }
 
     fire_only_once = yes
@@ -920,15 +923,15 @@ country_event = {
     id = 36921
 
     trigger = {
+        year = 1901
+        NOT = {
+            year = 1906
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1901
         ruling_party_ideology = conservative
-        NOT = {
-            year = 1906
-        }
     }
 
     fire_only_once = yes
@@ -985,14 +988,17 @@ country_event = {
     news_desc_short = "EVTDESC36922_NEWS_SHORT"
 
     trigger = {
+        year = 1881
+        owns = 2468
+        #Sydney
+        owns = 2476
+        #Melbourne
+        owns = 2491
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1881
-        owns = 2468 #Sydney
-        owns = 2476 #Melbourne
-        owns = 2491 #Adelaide
+        #Adelaide
         NOT = {
             exists = AST
             year = 1886
@@ -1040,15 +1046,15 @@ country_event = {
     news_desc_short = "EVTDESC36923_NEWS_SHORT"
 
     trigger = {
+        year = 1858
+        NOT = {
+            year = 1862
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
         functionalism = 1
-        year = 1858
-        NOT = {
-            year = 1862
-        }
     }
 
     fire_only_once = yes
@@ -1093,15 +1099,16 @@ country_event = {
     id = 36924
 
     trigger = {
+        year = 1876
+        #allows public meetings
+        NOT = {
+            year = 1880
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1876
-        public_meetings = yes_meeting #allows public meetings
-        NOT = {
-            year = 1880
-        }
+        public_meetings = yes_meeting
     }
 
     fire_only_once = yes
@@ -1139,15 +1146,15 @@ country_event = {
     news_desc_short = "EVTDESC36925_NEWS_SHORT"
 
     trigger = {
+        year = 1887
+        NOT = {
+            year = 1890
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1887
         experimental_psychology = 1
-        NOT = {
-            year = 1890
-        }
     }
 
     fire_only_once = yes
@@ -1195,15 +1202,15 @@ country_event = {
     id = 36926
 
     trigger = {
+        year = 1853
+        NOT = {
+            year = 1856
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1853
         public_meetings = yes_meeting
-        NOT = {
-            year = 1856
-        }
     }
 
     fire_only_once = yes
@@ -1238,13 +1245,13 @@ country_event = {
     id = 36927
 
     trigger = {
-        OR = {
-            tag = ENG
-            tag = ENL
-        }
         year = 1864
         NOT = {
             year = 1867
+        }
+        OR = {
+            tag = ENG
+            tag = ENL
         }
     }
 
@@ -1280,13 +1287,13 @@ country_event = {
     id = 36928
 
     trigger = {
-        OR = {
-            tag = ENG
-            tag = ENL
-        }
         year = 1867
         NOT = {
             year = 1870
+        }
+        OR = {
+            tag = ENG
+            tag = ENL
         }
     }
 
@@ -1326,13 +1333,13 @@ country_event = {
     news_desc_short = "EVTDESC36929_NEWS_SHORT"
 
     trigger = {
+        year = 1879
+        owns = 270
+        owns = 269
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1879
-        owns = 270
-        owns = 269
         NOT = {
             exists = SCO
             year = 1882
@@ -1371,11 +1378,11 @@ country_event = {
     id = 36930
 
     trigger = {
+        year = 1865
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1865
         NOT = {
             OR = {
             war_with = CHI
@@ -1416,15 +1423,15 @@ country_event = {
     id = 36932
 
     trigger = {
+        year = 1897
+        NOT = {
+            year = 1905
+        }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1897
         expressionism = 1
-        NOT = {
-            year = 1905
-        }
     }
 
     fire_only_once = yes
@@ -1459,13 +1466,13 @@ country_event = {
     id = 36933
 
     trigger = {
-        OR = {
-            tag = ENG
-            tag = ENL
-        }
         year = 1867
         NOT = {
             year = 1870
+        }
+        OR = {
+            tag = ENG
+            tag = ENL
         }
     }
 
@@ -1503,16 +1510,19 @@ country_event = {
     id = 36935 #parallel to AST43800, ENG more often than not will own AST directly at this point, so needs own event.
 
     trigger = {
+        year = 1844
+        owns = 2468
+        #Sydney
+        owns = 2476
+        #Melbourne
+        owns = 2491
+        #Adelaide
+        NOT = {
+            year = 1849
+        }
         OR = {
             tag = ENG
             tag = ENL
-        }
-        year = 1844
-        owns = 2468 #Sydney
-        owns = 2476 #Melbourne
-        owns = 2491 #Adelaide
-        NOT = {
-            year = 1849
         }
     }
 
@@ -1553,16 +1563,19 @@ country_event = {
     id = 36936 #parallel to AST43801, ENG more often than not will own AST directly at this point, so needs own event.
 
     trigger = {
+        year = 1859
+        owns = 2468
+        #Sydney
+        owns = 2476
+        #Melbourne
+        owns = 2491
+        #Adelaide
+        NOT = {
+            year = 1864
+        }
         OR = {
             tag = AST
             tag = ENG
-        }
-        year = 1859
-        owns = 2468 #Sydney
-        owns = 2476 #Melbourne
-        owns = 2491 #Adelaide
-        NOT = {
-            year = 1864
         }
     }
 
@@ -1605,12 +1618,16 @@ country_event = {
     id = 36937 #sets up COB35000
 
     trigger = {
+        year = 1836
+        exists = COB
+        NOT = {
+            year = 1936
+            has_global_flag = ENGRoyalHouseAnglified
+            }
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1836
-        exists = COB
         OR = {
             war_with = GER
             war_with = PRU
@@ -1619,10 +1636,6 @@ country_event = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
-            }
-        NOT = {
-            year = 1936
-            has_global_flag = ENGRoyalHouseAnglified
             }
         }
 
@@ -1716,14 +1729,15 @@ country_event = {
     news_desc_short = "EVTDESC36939_NEWS_SHORT"
 
     trigger = {
+        NOT = { has_global_flag = eic_spawned }
+        owns = 1251
+        #Calcutta
+        year = 1853
+        NOT = { year = 1857 }
         OR = {
             tag = ENG
             tag = ENL
         }
-        NOT = { has_global_flag = eic_spawned }
-        owns = 1251 #Calcutta
-        year = 1853
-        NOT = { year = 1857 }
         MUG = {
             OR = {
                 exists = no
@@ -1909,14 +1923,14 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
-        2509 = {
-            owned_by = THIS
-            is_colonial = yes
-        }
         war = no
         owns = 2510
         owns = 2511
         owns = 2512
+        2509 = {
+            owned_by = THIS
+            is_colonial = yes
+        }
         NZL = {
             exists = no
         }
@@ -1953,13 +1967,13 @@ country_event = {
     picture = "administration"
 
     trigger = {
+        owns = 1908
+        year = 1850
         OR = {
             tag = ENG
             tag = ENL
         }
         ASH = { owns = 1907 }
-        owns = 1908
-        year = 1850
         relation = { who = DEN value = 0 }
         NOT = {
             has_country_flag = sale_of_danish_gold_coast
@@ -2052,9 +2066,9 @@ country_event = {
     trigger = {
         tag = ENG
         is_greater_power = yes
-        nationalism_n_imperialism = 1
         NOT = { has_global_flag = berlin_conference }
         NOT = { has_global_flag = eic_spawned }
+        nationalism_n_imperialism = 1
         BUR = {
             war = no
             civilized = no
@@ -2373,11 +2387,11 @@ country_event = {
     trigger = {
         tag = ENG
         war = no
-        slavery = no_slavery
         is_greater_power = yes
-        nationalism_n_imperialism = 1
         year = 1860
         NOT = { has_country_flag = lagos_slave_trade }
+        slavery = no_slavery
+        nationalism_n_imperialism = 1
         1923 = {
             owner = {
                 war = no
@@ -2686,13 +2700,13 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
+        owns = 300
+        NOT = { has_country_modifier = bigben_construction }
+        has_country_flag = big_ben_construction
         OR = {
             tag = ENG
             tag = ENL
         }
-        owns = 300
-        NOT = { has_country_modifier = bigben_construction }
-        has_country_flag = big_ben_construction
     }
 
     mean_time_to_happen = { days = 5 }
@@ -2743,6 +2757,9 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
+        tag = ENG
+        has_global_flag = berlin_conference
+        owns = 2087
         OR = {
             AND = {
                 2068 = { empty = yes }
@@ -2755,10 +2772,7 @@ country_event = {
                 2635 = { owned_by = ENG }
             }
         }
-        tag = ENG
         2070 = { any_neighbor_province = { owned_by = THIS } }
-        has_global_flag = berlin_conference
-        owns = 2087
     }
 
     mean_time_to_happen = { months = 4 }
@@ -2980,6 +2994,9 @@ country_event = {
     trigger = {
         is_greater_power = yes
         civilized = yes
+        year = 1849
+        owns = 1252
+        NOT = { year = 1870 }
         SIK = {
             ai = yes
             exists = yes
@@ -2990,9 +3007,6 @@ country_event = {
             }
             is_vassal = no
         }
-        year = 1849
-        owns = 1252
-        NOT = { year = 1870 }
     }
 
     fire_only_once = yes
@@ -3231,8 +3245,8 @@ country_event = {
     trigger = {
         owns = 2478
         year = 1850
-        2478 = { NOT = { trade_goods = precious_metal } }
         NOT = { year = 1890 }
+        2478 = { NOT = { trade_goods = precious_metal } }
     }
 
     mean_time_to_happen = { months = 24 }
@@ -3488,13 +3502,14 @@ country_event = {
     news_desc_short = "EVTDESC110078_NEWS_SHORT"
 
     trigger = {
+        owns = 300
+        #London
+        year = 1888
+        NOT = { year = 1890 }
         OR = {
             tag = ENG
             tag = ENL
         }
-        owns = 300 #London
-        year = 1888
-        NOT = { year = 1890 }
         NOT = { crime_fighting = 0.75 }
     }
 
@@ -3523,6 +3538,12 @@ country_event = {
     picture = "ENG_from_hell"
 
     trigger = {
+        owns = 300
+        NOT = { year = 1890 }
+        has_country_flag = from_hell
+        has_country_flag = elementary_my_dear_watson
+        #Scotland Yard
+        has_country_modifier = the_yard
         OR = {
             tag = ENG
             tag = ENL
@@ -3530,12 +3551,8 @@ country_event = {
         300 = {
             has_province_modifier = serial_killer
         }
-        owns = 300 #London
+        #London
         crime_fighting = 0.95
-        NOT = { year = 1890 }
-        has_country_flag = from_hell
-        has_country_flag = elementary_my_dear_watson #Scotland Yard
-        has_country_modifier = the_yard
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism

@@ -11,6 +11,9 @@ province_event = {
     desc = "EVTDESC98800"
 
     trigger = {
+        NOT = {
+            is_core = NGR
+        }
         OR = {
             region = FRA_1923
             region = FRA_1930
@@ -35,9 +38,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = NGR
         }
     }
 
@@ -67,6 +67,9 @@ province_event = {
 
     trigger = {
         region = SOK_1934
+        NOT = {
+            is_core = NGR
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -85,9 +88,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = NGR
         }
     }
 
@@ -118,6 +118,9 @@ province_event = {
 
     trigger = {
         region = SOK_1945
+        NOT = {
+            is_core = NGR
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -136,9 +139,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = NGR
         }
     }
 
@@ -293,6 +293,9 @@ province_event = {
 
     trigger = {
         region = FRA_1914
+        NOT = {
+            is_core = TOG
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -311,9 +314,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = TOG
         }
     }
 
@@ -343,6 +343,9 @@ province_event = {
 
     trigger = {
         region = FRA_1788
+        NOT = {
+            is_core = GMB
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -361,9 +364,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = GMB
         }
     }
 
@@ -395,6 +395,9 @@ province_event = {
 
     trigger = {
         region = FRA_1892
+        NOT = {
+            is_core = IVC
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -413,9 +416,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = IVC
         }
     }
 
@@ -445,6 +445,9 @@ province_event = {
 
     trigger = {
         region = FRA_1893
+        NOT = {
+            is_core = IVC
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -463,9 +466,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = IVC
         }
     }
 
@@ -498,6 +498,9 @@ province_event = {
 
     trigger = {
         region = FRA_1884
+        NOT = {
+            is_core = SLE
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -516,9 +519,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = SLE
         }
     }
 
@@ -668,6 +668,9 @@ province_event = {
 
     trigger = {
         region = FRA_1878
+        NOT = {
+            is_core = GNE
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -686,9 +689,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = GNE
         }
     }
 
@@ -718,6 +718,9 @@ province_event = {
 
     trigger = {
         region = FRA_1883
+        NOT = {
+            is_core = GNE
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -736,9 +739,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = GNE
         }
     }
 
@@ -896,6 +896,9 @@ province_event = {
 
     trigger = {
         region = FRA_1783
+        NOT = {
+            is_core = SNG
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -914,9 +917,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = SNG
         }
     }
 
@@ -1003,6 +1003,9 @@ province_event = {
     desc = "EVTDESC98825"
 
     trigger = {
+        NOT = {
+            is_core = NIG
+        }
         OR = {
             region = FRA_1808
             region = FRA_1813
@@ -1025,9 +1028,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = NIG
         }
     }
 
@@ -1182,6 +1182,9 @@ province_event = {
 
     trigger = {
         region = ENG_1818
+        NOT = {
+            is_core = CHD
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -1200,9 +1203,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = CHD
         }
     }
 
@@ -1231,6 +1231,9 @@ province_event = {
 
     trigger = {
         region = ENG_1825
+        NOT = {
+            is_core = CHD
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -1249,9 +1252,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = CHD
         }
     }
 
@@ -1533,6 +1533,9 @@ province_event = {
 
     trigger = {
         region = SOK_1963
+        NOT = {
+            is_core = CMR
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -1551,9 +1554,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = CMR
         }
     }
 
@@ -1585,6 +1585,9 @@ province_event = {
     desc = "EVTDESC98837"
 
     trigger = {
+        NOT = {
+            is_core = GAB
+        }
         OR = {
             region = FRA_1972
             region = SPA_1955
@@ -1607,9 +1610,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = GAB
         }
     }
 
@@ -1929,6 +1929,9 @@ province_event = {
 
     trigger = {
         region = BEL_1977
+        NOT = {
+            is_core = CNG
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -1947,9 +1950,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = CNG
         }
     }
 
@@ -1980,6 +1980,9 @@ province_event = {
 
     trigger = {
         region = BEL_1984
+        NOT = {
+            is_core = CNG
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -1998,9 +2001,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = CNG
         }
     }
 
@@ -2030,6 +2030,9 @@ province_event = {
     desc = "EVTDESC98845"
 
     trigger = {
+        NOT = {
+            is_core = CNG
+        }
         OR = {
             region = POR_2006
             region = BEL_1987
@@ -2052,9 +2055,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = CNG
         }
     }
 
@@ -2087,6 +2087,9 @@ province_event = {
 
     trigger = {
         region = FRA_1965
+        NOT = {
+            is_core = CAR
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -2105,9 +2108,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = CAR
         }
     }
 
@@ -2431,6 +2431,9 @@ province_event = {
     desc = "EVTDESC98858"
 
     trigger = {
+        NOT = {
+            is_core = SUD
+        }
         OR = {
             region = EGY_1838 #was EGY_1842 darfur
             region = ENG_1844
@@ -2453,9 +2456,6 @@ province_event = {
             SUD = {
                 vassal_of = THIS
             }
-        }
-        NOT = {
-            is_core = SUD
         }
     }
 
@@ -2486,6 +2486,9 @@ province_event = {
     desc = "EVTDESC98860"
 
     trigger = {
+        NOT = {
+            is_core = ZAM
+        }
         OR = {
             region = ENG_2014
             region = ENG_2016
@@ -2508,9 +2511,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = ZAM
         }
     }
 
@@ -2658,6 +2658,9 @@ province_event = {
 
     trigger = {
         region = ENG_2024
+        NOT = {
+            is_core = KNY
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -2676,9 +2679,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = KNY
         }
     }
 
@@ -2708,6 +2708,9 @@ province_event = {
 
     trigger = {
         region = ENG_2026
+        NOT = {
+            is_core = KNY
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -2726,9 +2729,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = KNY
         }
     }
 
@@ -2760,6 +2760,9 @@ province_event = {
 
     trigger = {
         region = ENG_2044
+        NOT = {
+            is_core = TNZ
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -2778,9 +2781,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = TNZ
         }
     }
 
@@ -2809,6 +2809,9 @@ province_event = {
 
     trigger = {
         region = ENG_2039
+        NOT = {
+            is_core = TNZ
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -2827,9 +2830,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = TNZ
         }
     }
 
@@ -2860,6 +2860,9 @@ province_event = {
 
     trigger = {
         region = ENG_2036
+        NOT = {
+            is_core = TNZ
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -2878,9 +2881,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = TNZ
         }
     }
 
@@ -2974,6 +2974,9 @@ province_event = {
 
     trigger = {
         region = FRA_1803
+        NOT = {
+            is_core = MLI
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -2992,9 +2995,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = MLI
         }
     }
 
@@ -3024,6 +3024,9 @@ province_event = {
 
     trigger = {
         region = FRA_1798
+        NOT = {
+            is_core = MLI
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -3042,9 +3045,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = MLI
         }
     }
 
@@ -3075,6 +3075,9 @@ province_event = {
 
     trigger = {
         region = FRA_1801
+        NOT = {
+            is_core = MLI
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -3093,9 +3096,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = MLI
         }
     }
 
@@ -3236,6 +3236,9 @@ province_event = {
     desc = "EVTDESC98880"
 
     trigger = {
+        NOT = {
+            is_core = LBY
+        }
         OR = {
             region = TRI_1731
             region = TRI_1735
@@ -3258,9 +3261,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = LBY
         }
     }
 
@@ -3408,6 +3408,9 @@ province_event = {
     desc = "EVTDESC98884"
 
     trigger = {
+        NOT = {
+            is_core = ANG
+        }
         OR = {
             region = POR_2003
             region = POR_2006
@@ -3431,9 +3434,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = ANG
         }
     }
 
@@ -3463,6 +3463,9 @@ province_event = {
     desc = "EVTDESC98885"
 
     trigger = {
+        NOT = {
+            is_core = MOZ
+        }
         OR = {
             region = POR_2049
             region = POR_2053
@@ -3487,9 +3490,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = MOZ
         }
     }
 
@@ -3636,6 +3636,9 @@ province_event = {
 
     trigger = {
         region = MOR_1696
+        NOT = {
+            is_core = MOR
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -3656,9 +3659,6 @@ province_event = {
             MOR = {
                 vassal_of = THIS
             }
-        }
-        NOT = {
-            is_core = MOR
         }
     }
 
@@ -3754,6 +3754,9 @@ province_event = {
 
     trigger = {
         region = FRA_1901
+        NOT = {
+            is_core = MOS
+        }
         owned_by = THIS
         controlled_by = THIS
         any_neighbor_province = {
@@ -3772,9 +3775,6 @@ province_event = {
             MOS = {
                 vassal_of = THIS
             }
-        }
-        NOT = {
-            is_core = MOS
         }
     }
 
@@ -3979,6 +3979,9 @@ province_event = {
     desc = "EVTDESC98900"
 
     trigger = {
+        NOT = {
+            is_core = SAF
+        }
         OR = {
             region = ENG_2087
             region = ENG_2092
@@ -4007,9 +4010,6 @@ province_event = {
                 vassal_of = THIS
                 is_culture_group = THIS
             }
-        }
-        NOT = {
-            is_core = SAF
         }
     }
 
@@ -4041,6 +4041,12 @@ province_event = {
     desc = "EVTDESC98905"
 
     trigger = {
+        NOT = {
+            is_core = RPL
+            is_core = CAN
+            is_core = COL
+            is_core = QUE
+        }
         OR = {
             #region = ENG_6
             region = ENG_9
@@ -4065,12 +4071,6 @@ province_event = {
         OR = {
             RPL = { exists = no }
             RPL = { vassal_of = THIS }
-        }
-        NOT = {
-            is_core = RPL
-            is_core = CAN
-            is_core = COL
-            is_core = QUE
         }
     }
 

@@ -11,6 +11,7 @@ province_event = {
     desc = "EVTDESC80120"
 
     trigger = {
+        NOT = { has_province_modifier = anti_manchu_sentiment }
         OR = {
             owned_by = QNG
             owner = { substate_of = QNG }
@@ -19,7 +20,6 @@ province_event = {
             controlled_by = QNG
             controller = { substate_of = QNG }
         }
-        NOT = { has_province_modifier = anti_manchu_sentiment }
         QNG = {
             has_global_flag = hong
             has_country_flag = mandate
@@ -107,6 +107,7 @@ country_event = {
 
     trigger = {
         tag = QNG
+        NOT = { has_global_flag = panthay_rebellion }
         YNN = {
             substate_of = THIS
             NOT = { num_of_revolts = 1 }
@@ -124,7 +125,6 @@ country_event = {
             has_global_flag = taiping_has_happened
             year = 1857
         }
-        NOT = { has_global_flag = panthay_rebellion }
     }
 
     mean_time_to_happen = {
@@ -246,6 +246,7 @@ country_event = {
 
     trigger = {
         tag = QNG
+        NOT = { has_global_flag = dungan_rebellion }
         XIN = {
             substate_of = THIS
             NOT = { num_of_revolts = 1 }
@@ -263,7 +264,6 @@ country_event = {
             has_global_flag = taiping_has_happened
             year = 1860
         }
-        NOT = { has_global_flag = dungan_rebellion }
     }
 
     mean_time_to_happen = {
@@ -427,6 +427,7 @@ country_event = {
     picture = "dungan_rebellion_qinghai"
 
     trigger = {
+        has_global_flag = dungan_rebellion
         OR = {
             tag = QNG
             tag = TPG
@@ -443,7 +444,6 @@ country_event = {
             1557 = { average_militancy = 4 }
             XBI = { civilization_progress = 0.4     }
         }
-        has_global_flag = dungan_rebellion
     }
 
     mean_time_to_happen = { months = 20 }

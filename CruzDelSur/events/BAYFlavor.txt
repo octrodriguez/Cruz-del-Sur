@@ -9,11 +9,12 @@ country_event = {
     trigger = {
         tag = BAV
         year = 1841
-        classicism_n_early_romanticism = 1 #has the romanticism tech
+        #has the romanticism tech
         NOT = {
             year = 1844
             has_country_flag = Walhalla
             }
+        classicism_n_early_romanticism = 1
         }
 
     mean_time_to_happen =  {
@@ -106,13 +107,14 @@ country_event = {
     trigger = {
         tag = BAV
         year = 1852
-        realism = 1 #has the realism tech
+        NOT = {
+            year = 1855
+        }
+        realism = 1
+        #has the realism tech
         OR = {
             government = absolute_monarchy
             government = hms_government
-        }
-        NOT = {
-            year = 1855
         }
     }
 
@@ -213,13 +215,15 @@ country_event = {
     trigger = {
         tag = BAV
         year = 1875
-        nationalism_n_imperialism = 1 #has the nationalism tech
+        #has the nationalism tech
         has_country_flag = swan_king
-        owns = 598 #Bayreuth
+        owns = 598
+        #Bayreuth
         NOT = {
             year = 1885
             has_global_flag = RichardWagner
         }
+        nationalism_n_imperialism = 1
     }
 
     mean_time_to_happen =  {

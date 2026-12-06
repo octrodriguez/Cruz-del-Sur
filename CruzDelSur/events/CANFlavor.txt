@@ -17,17 +17,17 @@ country_event = {
     picture = "rebellion"
 
     trigger = {
+        owns = 57
+        year = 1837
         OR = {
             tag = ENG
             tag = ENL
         }
-        owns = 57
         NOT = {
             exists = CAN
             has_country_flag = rebellion_1837_begun
             has_country_flag = lord_durhams_report
         }
-        year = 1837
     }
 
     mean_time_to_happen = {
@@ -84,13 +84,13 @@ country_event = {
     picture = "deliberation"
 
     trigger = {
+        owns = 57
+        owns = 65
+        has_country_flag = rebellion_1837_begun
         OR = {
             tag = ENG
             tag = ENL
         }
-        owns = 57
-        owns = 65
-        has_country_flag = rebellion_1837_begun
         OR = {
             government = democracy
             government = hms_government
@@ -206,15 +206,15 @@ country_event = {
     picture = "confederation"
 
     trigger = {
+        owns = 57
+        owns = 71
+        year = 1860
         OR = {
             tag = ENG
             tag = ENL
         }
-        owns = 57
-        owns = 71
         65 = { is_core = CAN }
         nationalism_n_imperialism = 1
-        year = 1860
         NOT = {
             exists = CAN
             exists = QUE
@@ -318,12 +318,12 @@ country_event = {
     picture = "confederation"
 
     trigger = {
+        war = no
+        year = 1867
         OR = {
             tag = ENG
             tag = ENL
         }
-        war = no
-        year = 1867
         any_owned_province = { is_core = CAN }
         NOT = { exists = CAN }
         is_possible_vassal = CAN
@@ -532,11 +532,11 @@ country_event = {
     major = yes
 
     trigger = {
+        war = no
         OR = {
             tag = ENG
             tag = ENL
         }
-        war = no
         OR = {
             exists = CAN
             AND = {
@@ -754,11 +754,11 @@ country_event = {
     major = yes
 
     trigger = {
+        war = no
         OR = {
             tag = ENG
             tag = ENL
         }
-        war = no
         OR = {
             exists = CAN
             AND = {
@@ -968,12 +968,12 @@ country_event = {
     major = yes
 
     trigger = {
+        war = no
+        has_country_flag = british_columbia_organized
         OR = {
             tag = ENG
             tag = ENL
         }
-        war = no
-        has_country_flag = british_columbia_organized
         OR = {
             CAN = { has_country_flag = refused_ruperts_land }
             CAN = { has_country_flag = refused_columbia }
@@ -1188,11 +1188,12 @@ country_event = {
     picture = "deliberation"
 
     trigger = {
+        war = no
+        NOT = { has_country_flag = refused_ruperts_land }
         OR = {
             tag = ENG
             tag = ENL
         }
-        war = no
         OR = {
             government = hms_government
             government = democracy
@@ -1214,7 +1215,6 @@ country_event = {
                 vassal_of = THIS
             }
         }
-        NOT = { has_country_flag = refused_ruperts_land }
         CAN = {
             war = no
             exists = yes
@@ -1586,6 +1586,8 @@ country_event = {
 
     trigger = {
         war = no
+        has_country_flag = british_columbia_organized
+        NOT = { has_country_flag = british_columbia_confederation }
         OR = {
             tag = ENG
             tag = ENL
@@ -1594,7 +1596,6 @@ country_event = {
             government = hms_government
             government = democracy
         }
-        has_country_flag = british_columbia_organized
         any_owned_province = {
             is_core = COL
             any_neighbor_province = { owned_by = CAN }
@@ -1614,7 +1615,6 @@ country_event = {
                 }
             }
         }
-        NOT = { has_country_flag = british_columbia_confederation }
     }
 
     mean_time_to_happen = {
@@ -1865,9 +1865,14 @@ country_event = {
     trigger = {
         tag = CAN
         year = 1884
-        owns = 57 #Ottawa ON
+        owns = 57
+        #Ottawa ON
         has_country_flag = RielRebellion
         NOT = { has_country_flag = RielRebellionIgnored }
+        NOT = {
+            year = 1888
+            has_country_flag = NorthwestRebellion
+        }
         OR = {
             owns = 30 #Saskatchewan
             owns = 34
@@ -1875,10 +1880,6 @@ country_event = {
             owns = 39
             owns = 40
             owns = 41
-        }
-        NOT = {
-            year = 1888
-            has_country_flag = NorthwestRebellion
         }
     }
 
@@ -1939,11 +1940,11 @@ country_event = {
         tag = CAN
         owns = 36
         owns = 30
-        revolution_n_counterrevolution = 1
         OR = {
             has_country_flag = RielRebellionIgnored
             has_country_flag = NorthwestRebellion
         }
+        revolution_n_counterrevolution = 1
         NOT = {
             has_country_flag = metis_pacification
             any_owned_province = {

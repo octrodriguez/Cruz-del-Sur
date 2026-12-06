@@ -235,14 +235,15 @@ country_event = {
     trigger = {
         tag = DEN
         year = 1848
-        owns = 2223 #St Thomas, Virgin Islands
-        OR = {
-        slavery = yes_slavery
-        slavery = freedom_of_womb
-        }
+        owns = 2223
         NOT = {
             year = 1852
             has_country_flag = WestIndiesRevolt
+        }
+        #St Thomas, Virgin Islands
+        OR = {
+        slavery = yes_slavery
+        slavery = freedom_of_womb
         }
     }
 
@@ -300,14 +301,15 @@ country_event = {
     trigger = {
         tag = DEN
         year = 1885
-        capital = 372 #copenhagen
-        OR = {
-            neighbour = GER
-            neighbour = PRU
-            }
+        capital = 372
         NOT = {
             year = 1890
             has_country_flag = CopenhagenFort
+            }
+        #copenhagen
+        OR = {
+            neighbour = GER
+            neighbour = PRU
             }
         }
 
@@ -381,11 +383,11 @@ country_event = {
     trigger = {
         tag = DEN
         year = 1896
-        neighbour = GER
         NOT = {
             year = 1901
             has_country_flag = SchlewsigDENesGermanized
             }
+        neighbour = GER
         }
 
     mean_time_to_happen =  {
@@ -500,13 +502,13 @@ country_event = {
         tag = DEN
         year = 1908
         war = no
-        OR = {
-            government = hms_government
-            government = democracy
-            }
         NOT = {
             year = 1912
             has_country_flag = AlberiniAffair
+            }
+        OR = {
+            government = hms_government
+            government = democracy
             }
         }
 
@@ -656,14 +658,15 @@ country_event = {
     trigger = {
         tag = DEN
         year = 1884
-        capital = 372 #copenhagen
+        capital = 372
+        NOT = {
+            year = 1888
+        }
+        #copenhagen
         OR = {
             government = hms_government
             government = prussian_constitutionalism
             government = absolute_monarchy
-        }
-        NOT = {
-            year = 1888
         }
     }
 
@@ -708,15 +711,17 @@ country_event = {
     trigger = {
         tag = DEN
         year = 1891
-        capital = 372 #copenhagen
-        impressionism = 1 #has impressionism tech
+        capital = 372
+        NOT = {
+            year = 1895
+        }
+        #copenhagen
+        impressionism = 1
+        #has impressionism tech
         OR = {
             government = hms_government
             government = prussian_constitutionalism
             government = absolute_monarchy
-        }
-        NOT = {
-            year = 1895
         }
     }
 
@@ -756,12 +761,12 @@ country_event = {
     trigger = {
         tag = DEN
         year = 1884
-        ruling_party_ideology = conservative
         government = hms_government
         NOT = {
             year = 1888
             has_country_flag = EstrupAssassination
             }
+        ruling_party_ideology = conservative
         }
 
     mean_time_to_happen =  {
@@ -816,10 +821,10 @@ country_event = {
     trigger = {
         tag = DEN
         year = 1840
-        invention = proto_existentialism
         NOT = {
             year = 1880
         }
+        invention = proto_existentialism
     }
 
     fire_only_once = yes
@@ -965,13 +970,13 @@ country_event = {
     trigger = {
         tag = DEN
         year = 1870
+        NOT = {
+            year = 1875
+        }
         public_meetings = yes_meeting
         OR = {
             government = hms_government
             government = democracy
-        }
-        NOT = {
-            year = 1875
         }
     }
 
@@ -1138,9 +1143,9 @@ country_event = { #Faroese Nationalism - Christmas Meeting
 
     trigger = {
         owns = 253
-        253 = { is_colonial = yes }
         year = 1888
         month = 11
+        253 = { is_colonial = yes }
         NOT = { month = 12 }
     }
 

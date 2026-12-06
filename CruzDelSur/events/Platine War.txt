@@ -485,6 +485,7 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
+        has_global_flag = entre_rios_rebellion
         OR = {
             AND = {
                 tag = ARC
@@ -500,7 +501,6 @@ country_event = {
                 ENT = { ai = yes }
             }
         }
-        has_global_flag = entre_rios_rebellion
         NOT = { ENT = { national_provinces_occupied = 0.01 } }
         OR = {
             NOT = { 2348 = { controlled_by = ARC } }
@@ -648,12 +648,12 @@ country_event = {
         owns = 2356
         owns = 2360
         war = no
-        ENT = { exists = no }
-        CRT = { exists = no }
         has_global_flag = entre_rios_rebellion
         NOT = { has_country_flag = rosas_victory_new_regime }
         NOT = { has_country_flag = entre_rios_has_happened }
         NOT = { has_country_flag = urquiza_victorious  }
+        ENT = { exists = no }
+        CRT = { exists = no }
     }
 
     mean_time_to_happen = { days = 1 }
@@ -723,11 +723,11 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
+        has_country_flag = rosas_victory_new_regime
         OR = {
             tag = ARC
             tag = ARG
         }
-        has_country_flag = rosas_victory_new_regime
     }
 
     mean_time_to_happen = { days = 5 }
@@ -1087,10 +1087,10 @@ country_event = {
 
     trigger = {
         tag = ARC
+        owns = 2348
         ENT = { exists = no }
         CRT = { exists = no }
         SBA = { exists = no }
-        owns = 2348
         OR = {
             AND = {
                 NOT = { has_country_flag = rosas_victory_new_regime }
@@ -1264,12 +1264,12 @@ country_event = {
     trigger = {
         tag = ARC
         ai = no
+        year = 1853
         SBA = {
             ai = yes
             is_vassal = no
             total_amount_of_divisions = 1
             }
-        year = 1853
         war_with = ARC
         OR = {
         NOT = { total_amount_of_divisions = 1 }
@@ -1309,13 +1309,13 @@ country_event = {
     trigger = {
         tag = ARC
         ai = yes
+        year = 1853
         SBA = {
             ai = yes
             is_vassal = no
             total_amount_of_divisions = 1
             war_with = ARC
         }
-        year = 1853
         OR = {
             NOT = { total_amount_of_divisions = 1 }
             ARC = {
@@ -1455,16 +1455,16 @@ country_event = {
 
     trigger = {
         year = 1885
+        exists = yes
+        is_greater_power = no
+        is_vassal = no
+        ai = yes
         OR = {
             tag = SBA
             tag = ENT
             tag = CRT
         }
-        exists = yes
-        is_greater_power = no
-        is_vassal = no
         part_of_sphere = no
-        ai = yes
         OR = {
             ARC = {  nationalism_n_imperialism = 1 ai = yes exists = yes }
             ARG = {  nationalism_n_imperialism = 1 ai = yes exists = yes }

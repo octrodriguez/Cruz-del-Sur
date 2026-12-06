@@ -4438,6 +4438,7 @@ country_event = {
         ai = yes
         war = no
         is_greater_power = no
+        NOT = { has_country_flag = called_for_help }
         OR = {
             part_of_sphere = yes
             is_vassal = yes
@@ -4449,7 +4450,6 @@ country_event = {
                 controlled_by_rebels = yes
             }
         }
-        NOT = { has_country_flag = called_for_help }
     }
 
     mean_time_to_happen = {
@@ -4507,6 +4507,7 @@ country_event = {
 
     trigger = {
         ai = yes
+        has_country_flag = called_for_help
         NOT = { revolt_percentage = 0.50 }
         NOT = {
             any_owned_province = {
@@ -4514,7 +4515,6 @@ country_event = {
                 controlled_by_rebels = yes
             }
         }
-        has_country_flag = called_for_help
     }
 
     mean_time_to_happen = {

@@ -7,6 +7,11 @@ country_event = {
 
     trigger = {
         civilized = yes
+        NOT = { tag = UBD }
+        year = 1840
+        NOT = {
+            has_global_flag = liberal_revolution_should_now_fire
+        }
         capital_scope = { continent = europe }
         OR = {
             overlord = { has_country_flag = liberal_revolution_in_progress }
@@ -16,7 +21,6 @@ country_event = {
                 cultural_union = { exists = no }
             }
         }
-        NOT = { tag = UBD }
         OR = {
             tag = AUS
             tag = NEH
@@ -29,7 +33,6 @@ country_event = {
             primary_culture = south_italian
             literacy = 0.3
         }
-        year = 1840
         NOT = {
             OR = {
                 has_country_flag = liberal_revolution_in_progress
@@ -40,9 +43,6 @@ country_event = {
             vote_franschise = universal_weighted_voting
             vote_franschise = universal_voting
             government = democracy
-        }
-        NOT = {
-            has_global_flag = liberal_revolution_should_now_fire
         }
     }
 
@@ -158,6 +158,7 @@ country_event = {
 
     trigger = {
         has_country_flag = liberal_revolution_in_progress
+        year = 1847
         OR = {
             liberal = 15
             average_militancy = 2
@@ -168,7 +169,6 @@ country_event = {
                 vote_franschise = universal_voting
             }
         }
-        year = 1847
     }
 
     mean_time_to_happen = {
@@ -2002,16 +2002,16 @@ country_event = {
     picture = "nationalists"
 
     trigger = {
+        NOT = { has_country_flag = wants_to_unify }
+        is_greater_power = no
+        is_vassal = no
         OR = {
             has_country_flag = liberal_revolution_in_progress
             has_country_modifier = springtime_of_nations
         }
         culture_has_union_tag = yes
         NOT = { is_culture_group = scandinavian }
-        NOT = { has_country_flag = wants_to_unify }
         is_cultural_union = no
-        is_greater_power = no
-        is_vassal = no
         any_owned_province = {
             is_primary_culture = yes
             has_province_modifier = liberal_agitation
@@ -2292,14 +2292,14 @@ province_event = {
     id = 10170
 
     trigger = {
+        NOT = { has_province_modifier = liberal_agitation }
+        is_colonial = no
         owner = {
             OR = {
                 has_country_flag = liberal_revolution_in_progress
                 has_country_modifier = springtime_of_nations
             }
         }
-        NOT = { has_province_modifier = liberal_agitation }
-        is_colonial = no
         liberal = 20
         any_neighbor_province = {
             has_province_modifier = liberal_agitation
@@ -2606,10 +2606,10 @@ province_event = {
     id = 10190
 
     trigger = {
+        has_province_modifier = liberal_agitation
         owner = {
             NOT = { has_country_modifier = springtime_of_nations }
         }
-        has_province_modifier = liberal_agitation
         OR = {
             conservative = 40
             reactionary = 10
@@ -3356,13 +3356,15 @@ province_event = {
     picture = "nationalists"
 
     trigger = {
+        is_colonial = no
+        has_province_modifier = liberal_agitation
+        NOT = { has_province_modifier = nationalist_agitation }
         owner = {
             OR = {
                 has_country_flag = liberal_revolution_in_progress
                 has_country_modifier = springtime_of_nations
             }
         }
-        is_colonial = no
         is_primary_culture = no
         is_accepted_culture = no
         any_core = {
@@ -3374,8 +3376,6 @@ province_event = {
             }
         }
         liberal = 10
-        has_province_modifier = liberal_agitation
-        NOT = { has_province_modifier = nationalist_agitation }
     }
 
     mean_time_to_happen = {
@@ -4519,12 +4519,12 @@ country_event = {
     trigger = {
         tag = HUN
         war = no
+        has_global_flag = hungarian_revolution_occurred
         AUS = {
             exists = yes
             truce_with = THIS
             NOT = { has_country_flag = austria_let_hungary_go }
         }
-        has_global_flag = hungarian_revolution_occurred
     }
 
     mean_time_to_happen = {
@@ -4998,6 +4998,7 @@ country_event = {
     major = yes
 
     trigger = {
+        NOT = { has_country_flag = march_revolution }
         OR = {
             tag = PRU
             tag = NGF
@@ -5022,7 +5023,6 @@ country_event = {
             }
             revolt_percentage = 0.50
         }
-        NOT = { has_country_flag = march_revolution }
     }
 
     mean_time_to_happen = {
@@ -5398,8 +5398,8 @@ country_event = {
     picture = "Finepeople"
 
     trigger = {
-        literacy = 0.4
         civilized = yes
+        literacy = 0.4
         romanticism = 1
     }
 
@@ -5465,8 +5465,8 @@ country_event = {
     picture = "publishers"
 
     trigger = {
-        literacy = 0.3
         civilized = yes
+        literacy = 0.3
         average_consciousness = 3
         NOT = { press_rights = free_press }
     }
@@ -5608,8 +5608,8 @@ country_event = {
     picture = "Demonstration"
 
     trigger = {
-        freedom_of_trade = 1
         civilized = yes
+        freedom_of_trade = 1
         NOT = {
             press_rights = state_press
         }
@@ -5669,13 +5669,13 @@ country_event = {
     picture = "demonstration"
 
     trigger = {
+        civilized = yes
         NOT = {
             OR = {
                 vote_franschise = universal_weighted_voting
                 vote_franschise = universal_voting
             }
         }
-        civilized = yes
     }
 
     mean_time_to_happen = {

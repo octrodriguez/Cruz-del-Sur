@@ -16,6 +16,8 @@ country_event = {
 
     trigger = {
         war = yes
+        NOT = { has_country_modifier = great_war }
+        NOT = { has_country_flag = in_great_war }
         OR = {
             has_country_flag = dismantle_declared
             is_greater_power = yes
@@ -38,8 +40,6 @@ country_event = {
                 war_with = THIS
             }
         }
-        NOT = { has_country_modifier = great_war }
-        NOT = { has_country_flag = in_great_war }
         any_greater_power = {
             war_with = THIS
             has_country_flag = in_great_war
@@ -420,19 +420,6 @@ country_event = {
 
     trigger = {
         war = no
-        OR = {
-            has_country_modifier = great_war
-            has_country_modifier = great_war2
-            has_country_modifier = great_war3
-            has_country_flag = in_great_war
-            has_country_flag = ultimatum_accepted
-            has_country_flag = dismantling_treaty
-        }
-        OR = {
-            is_greater_power = yes
-            is_secondary_power = yes
-            colonial_nation = yes
-        }
         NOT = {
             tag = GER
             tag = NGF
@@ -452,6 +439,19 @@ country_event = {
         OR = {
             has_country_flag = ultimatum_accepted
             has_country_flag = dismantling_treaty
+        }
+        OR = {
+            has_country_modifier = great_war
+            has_country_modifier = great_war2
+            has_country_modifier = great_war3
+            has_country_flag = in_great_war
+            has_country_flag = ultimatum_accepted
+            has_country_flag = dismantling_treaty
+        }
+        OR = {
+            is_greater_power = yes
+            is_secondary_power = yes
+            colonial_nation = yes
         }
     }
 
@@ -1883,14 +1883,14 @@ country_event = {
 
     trigger = {
         war = no
+        NOT = { has_country_flag = dismantling_treaty }
+        NOT = { has_country_flag = ultimatum_accepted }
         OR = {
             has_country_modifier = great_war
             has_country_modifier = great_war2
             has_country_modifier = great_war3
             has_country_flag = in_great_war
         }
-        NOT = { has_country_flag = dismantling_treaty }
-        NOT = { has_country_flag = ultimatum_accepted }
     }
 
     mean_time_to_happen = {
@@ -1932,18 +1932,6 @@ country_event = {
 
     trigger = {
         war = no
-        OR = {
-            has_country_modifier = great_war
-            has_country_modifier = great_war2
-            has_country_modifier = great_war3
-            has_country_flag = in_great_war
-            has_country_flag = ultimatum_accepted
-            has_country_flag = dismantling_treaty
-        }
-        OR = {
-            has_country_flag = ultimatum_accepted
-            has_country_flag = dismantling_treaty
-        }
         NOT = {
             tag = GER
             tag = NGF
@@ -1960,6 +1948,18 @@ country_event = {
         }
         is_greater_power = no
         is_secondary_power = no
+        OR = {
+            has_country_flag = ultimatum_accepted
+            has_country_flag = dismantling_treaty
+        }
+        OR = {
+            has_country_modifier = great_war
+            has_country_modifier = great_war2
+            has_country_modifier = great_war3
+            has_country_flag = in_great_war
+            has_country_flag = ultimatum_accepted
+            has_country_flag = dismantling_treaty
+        }
         colonial_nation = no
     }
 
@@ -2510,20 +2510,20 @@ country_event = {
     trigger = {
         war = no
         OR = {
-            has_country_modifier = great_war
-            has_country_modifier = great_war2
-            has_country_modifier = great_war3
-            has_country_flag = in_great_war
-            has_country_flag = ultimatum_accepted
-            has_country_flag = dismantling_treaty
-        }
-        OR = {
             tag = GER
             tag = NGF
             tag = SGF
             tag = PRU
         }
         OR = {
+            has_country_flag = ultimatum_accepted
+            has_country_flag = dismantling_treaty
+        }
+        OR = {
+            has_country_modifier = great_war
+            has_country_modifier = great_war2
+            has_country_modifier = great_war3
+            has_country_flag = in_great_war
             has_country_flag = ultimatum_accepted
             has_country_flag = dismantling_treaty
         }
@@ -3499,16 +3499,16 @@ country_event = {
 
     trigger = {
         war = no
+        tag = RUS
+        OR = {
+            has_country_flag = ultimatum_accepted
+            has_country_flag = dismantling_treaty
+        }
         OR = {
             has_country_modifier = great_war
             has_country_modifier = great_war2
             has_country_modifier = great_war3
             has_country_flag = in_great_war
-            has_country_flag = ultimatum_accepted
-            has_country_flag = dismantling_treaty
-        }
-        tag = RUS
-        OR = {
             has_country_flag = ultimatum_accepted
             has_country_flag = dismantling_treaty
         }
@@ -4976,16 +4976,16 @@ country_event = {
 
     trigger = {
         war = no
+        tag = USA
+        OR = {
+            has_country_flag = ultimatum_accepted
+            has_country_flag = dismantling_treaty
+        }
         OR = {
             has_country_modifier = great_war
             has_country_modifier = great_war2
             has_country_modifier = great_war3
             has_country_flag = in_great_war
-            has_country_flag = ultimatum_accepted
-            has_country_flag = dismantling_treaty
-        }
-        tag = USA
-        OR = {
             has_country_flag = ultimatum_accepted
             has_country_flag = dismantling_treaty
         }
@@ -5698,16 +5698,16 @@ country_event = {
 
     trigger = {
         war = no
+        tag = ENG
+        OR = {
+            has_country_flag = ultimatum_accepted
+            has_country_flag = dismantling_treaty
+        }
         OR = {
             has_country_modifier = great_war
             has_country_modifier = great_war2
             has_country_modifier = great_war3
             has_country_flag = in_great_war
-            has_country_flag = ultimatum_accepted
-            has_country_flag = dismantling_treaty
-        }
-        tag = ENG
-        OR = {
             has_country_flag = ultimatum_accepted
             has_country_flag = dismantling_treaty
         }
@@ -6409,18 +6409,18 @@ country_event = {
     trigger = {
         war = no
         OR = {
-            has_country_modifier = great_war
-            has_country_modifier = great_war2
-            has_country_modifier = great_war3
-            has_country_flag = in_great_war
-            has_country_flag = ultimatum_accepted
-            has_country_flag = dismantling_treaty
-        }
-        OR = {
             tag = JAP
             tag = TKG
         }
         OR = {
+            has_country_flag = ultimatum_accepted
+            has_country_flag = dismantling_treaty
+        }
+        OR = {
+            has_country_modifier = great_war
+            has_country_modifier = great_war2
+            has_country_modifier = great_war3
+            has_country_flag = in_great_war
             has_country_flag = ultimatum_accepted
             has_country_flag = dismantling_treaty
         }
@@ -7046,16 +7046,16 @@ country_event = {
 
     trigger = {
         war = no
+        tag = FRA
+        OR = {
+            has_country_flag = ultimatum_accepted
+            has_country_flag = dismantling_treaty
+        }
         OR = {
             has_country_modifier = great_war
             has_country_modifier = great_war2
             has_country_modifier = great_war3
             has_country_flag = in_great_war
-            has_country_flag = ultimatum_accepted
-            has_country_flag = dismantling_treaty
-        }
-        tag = FRA
-        OR = {
             has_country_flag = ultimatum_accepted
             has_country_flag = dismantling_treaty
         }
@@ -7817,19 +7817,19 @@ country_event = {
     trigger = {
         war = no
         OR = {
-            has_country_modifier = great_war
-            has_country_modifier = great_war2
-            has_country_modifier = great_war3
-            has_country_flag = in_great_war
-            has_country_flag = ultimatum_accepted
-            has_country_flag = dismantling_treaty
-        }
-        OR = {
             tag = AUS
             tag = KUK
             tag = DNB
         }
         OR = {
+            has_country_flag = ultimatum_accepted
+            has_country_flag = dismantling_treaty
+        }
+        OR = {
+            has_country_modifier = great_war
+            has_country_modifier = great_war2
+            has_country_modifier = great_war3
+            has_country_flag = in_great_war
             has_country_flag = ultimatum_accepted
             has_country_flag = dismantling_treaty
         }
@@ -8606,16 +8606,16 @@ country_event = {
 
     trigger = {
         war = no
+        tag = TUR
+        OR = {
+            has_country_flag = ultimatum_accepted
+            has_country_flag = dismantling_treaty
+        }
         OR = {
             has_country_modifier = great_war
             has_country_modifier = great_war2
             has_country_modifier = great_war3
             has_country_flag = in_great_war
-            has_country_flag = ultimatum_accepted
-            has_country_flag = dismantling_treaty
-        }
-        tag = TUR
-        OR = {
             has_country_flag = ultimatum_accepted
             has_country_flag = dismantling_treaty
         }

@@ -8,14 +8,14 @@ country_event = {
 
     trigger = {
         owns = 1855
-        capital_scope = { continent = africa }
+        year = 1850
         OR = {
             tag = GON
             tag = TIG
             tag = SHW
         }
+        capital_scope = { continent = africa }
         militancy = 2
-        year = 1850
         NOT = { exists = ETH }
     }
 
@@ -81,11 +81,11 @@ country_event = {
         owns = 1852
         owns = 1853
         war = no
+        NOT = { tag = ETH }
         OR = {
             owns = 1857
             owns = 1859
         }
-        NOT = { tag = ETH }
         ETH = { exists = no }
     }
 

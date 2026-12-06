@@ -7,12 +7,12 @@ country_event = {
     news_desc_short = "EVTDESC37700_NEWS_SHORT"
 
     trigger = {
+        year = 1837
+        NOT = { year = 1840 }
         OR = {
             tag = SPA
             tag = SPC
         }
-        year = 1837
-        NOT = { year = 1840 }
     }
 
     fire_only_once = yes
@@ -125,12 +125,13 @@ country_event = {
     news_desc_short = "EVTDESC37701_NEWS_SHORT"
 
     trigger = {
+        year = 1851
+        owns = 2209
         OR = {
             tag = SPA
             tag = SPC
         }
-        year = 1851
-        owns = 2209 #Havana
+        #Havana
         NOT = {
             year = 1854
             war_with = USA
@@ -170,14 +171,15 @@ country_event = {
     id = 37702
 
     trigger = {
+        year = 1851
+        owns = 2209
+        #Havana
+        NOT = {
+            year = 1885
+        }
         OR = {
             tag = SPA
             tag = SPC
-        }
-        year = 1851
-        owns = 2209 #Havana
-        NOT = {
-            year = 1885
         }
     }
 
@@ -243,15 +245,15 @@ country_event = {
     news_desc_short = "EVTDESC37706_NEWS_SHORT"
 
     trigger = {
+        year = 1907
+        NOT = {
+            year = 1915
+        }
         OR = {
             tag = SPA
             tag = SPC
         }
-        year = 1907
         expressionism = 1
-        NOT = {
-            year = 1915
-        }
     }
 
     fire_only_once = yes
@@ -291,13 +293,13 @@ country_event = {
     picture = "charity_home_spain"
 
     trigger = {
+        year = 1854
+        government = hms_government
+        NOT = { year = 1858 }
         OR = {
             tag = SPA
             tag = SPC
         }
-        year = 1854
-        government = hms_government
-        NOT = { year = 1858 }
         NOT = { money = 30000 }
     }
 
@@ -940,6 +942,10 @@ province_event = {
     desc = "EVTDESC37743"
 
     trigger = {
+        NOT = { has_global_flag = carlists_pacified }
+        NOT = { has_province_modifier = carlist_sympathies }
+        is_core = SPA
+        is_colonial = no
         owner = {
             tag = SPA
             OR = {
@@ -949,12 +955,8 @@ province_event = {
                 government = democracy
             }
         }
-        NOT = { has_global_flag = carlists_pacified }
         any_neighbor_province = { has_province_modifier = carlist_sympathies }
-        NOT = { has_province_modifier = carlist_sympathies }
         NOT = { region = SPA_487 }
-        is_core = SPA
-        is_colonial = no
         controlled_by = SPA
         NOT = { reactionary = 30 }
         any_pop = {
@@ -1131,6 +1133,9 @@ province_event = {
 
     trigger = {
         NOT = { has_global_flag = carlists_pacified }
+        NOT = { has_province_modifier = carlist_sympathies }
+        is_core = SPA
+        is_colonial = no
         owner = {
             tag = SPA
             OR = {
@@ -1147,9 +1152,6 @@ province_event = {
             }
         }
         any_neighbor_province = { has_province_modifier = carlist_sympathies }
-        NOT = { has_province_modifier = carlist_sympathies }
-        is_core = SPA
-        is_colonial = no
         controlled_by = SPA
         OR = {
             reactionary = 30
@@ -1299,8 +1301,8 @@ province_event = {
     desc = "EVTDESC37715"
 
     trigger = {
-        owner = { tag = SPA }
         has_province_modifier = carlist_sympathies
+        owner = { tag = SPA }
         controlled_by = SPA
     }
 
@@ -1649,6 +1651,9 @@ province_event = {
 
     trigger = {
         NOT = { has_global_flag = carlists_pacified }
+        NOT = { has_province_modifier = carlist_sympathies }
+        is_core = SPC
+        is_colonial = no
         owner = {
             tag = SPC
             OR = {
@@ -1658,10 +1663,7 @@ province_event = {
             }
         }
         any_neighbor_province = { has_province_modifier = carlist_sympathies }
-        NOT = { has_province_modifier = carlist_sympathies }
         NOT = { region = SPA_487 }
-        is_core = SPC
-        is_colonial = no
         controlled_by = SPC
         NOT = { liberal = 30 }
         any_pop = {
@@ -1816,6 +1818,9 @@ province_event = {
 
     trigger = {
         NOT = { has_global_flag = carlists_pacified }
+        NOT = { has_province_modifier = christino_sympathies }
+        is_core = SPC
+        is_colonial = no
         owner = {
             tag = SPC
             OR = {
@@ -1831,9 +1836,6 @@ province_event = {
             }
         }
         any_neighbor_province = { has_province_modifier = christino_sympathies }
-        NOT = { has_province_modifier = christino_sympathies }
-        is_core = SPC
-        is_colonial = no
         NOT = { culture = basque }
         NOT = { culture = catalan }
         controlled_by = SPC
@@ -1960,8 +1962,8 @@ province_event = {
     desc = "EVTDESC37719"
 
     trigger = {
-        owner = { tag = SPC }
         has_province_modifier = christino_sympathies
+        owner = { tag = SPC }
         controlled_by = SPC
     }
 
@@ -2092,11 +2094,12 @@ country_event = {
     trigger = {
         tag = SPA
         year = 1865
+        NOT = { has_global_flag = carlists_pacified }
+        NOT = { has_global_flag = spain_glorious_revolution }
         OR = {
             government = hms_government
             government = prussian_constitutionalism
         }
-        NOT = { has_global_flag = carlists_pacified }
         OR = {
             has_recently_lost_war = yes
             any_core = { NOT = { owned_by = THIS } }
@@ -2106,7 +2109,6 @@ country_event = {
             average_militancy = 3
             any_core = { country_units_in_province = REB }
         }
-        NOT = { has_global_flag = spain_glorious_revolution }
     }
 
     immediate = { set_global_flag = spain_glorious_revolution }
@@ -2451,6 +2453,7 @@ country_event = {
     trigger = {
         tag = SPA
         has_country_flag = king_leopold_rules
+        NOT = { year = 1890 }
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
@@ -2468,7 +2471,6 @@ country_event = {
                 average_militancy = 3
             }
         }
-        NOT = { year = 1890 }
     }
 
     mean_time_to_happen = {
@@ -2624,6 +2626,7 @@ country_event = {
     trigger = {
         tag = SPA
         has_country_flag = king_amadeo_rules
+        NOT = { year = 1890 }
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
@@ -2634,7 +2637,6 @@ country_event = {
             any_core = { country_units_in_province = REB }
             has_recently_lost_war = yes
         }
-        NOT = { year = 1890 }
     }
 
     mean_time_to_happen = {
@@ -2791,12 +2793,12 @@ country_event = {
         tag = SPA
         has_global_flag = spain_glorious_revolution
         government = democracy
+        NOT = { year = 1900 }
         OR = {
             487 = { NOT = { controlled_by = THIS } }
             average_militancy = 4
             any_core = { country_units_in_province = REB }
         }
-        NOT = { year = 1900 }
     }
 
     immediate = { clr_country_flag = first_spanish_republic }
@@ -3178,11 +3180,11 @@ country_event = {
 
     trigger = {
         tag = USA
+        has_global_flag = spanish_american_war
         OR = {
             truce_with = SPA
             truce_with = SPC
         }
-        has_global_flag = spanish_american_war
         NOT = {
             has_country_flag = treaty_of_paris_1898
             war_with = SPA
@@ -3381,13 +3383,13 @@ country_event = {
     picture = "arrested"
 
     trigger = {
-        capital_scope = { continent = south_america }
         owns = 2297
         war = no
-        is_disarmed = no
         is_vassal = no
         year = 1863
         NOT = { has_global_flag = talambo_incident_happened }
+        capital_scope = { continent = south_america }
+        is_disarmed = no
         SPA = {
             OR = {
                 exists = no
@@ -3612,11 +3614,11 @@ country_event = {
     trigger = {
         has_country_flag = resisting_spanish_rule
         war = no
+        NOT = { has_country_flag = submitting_to_the_spanish }
         OR = {
             vassal_of = SPA
             vassal_of = SPC
         }
-        NOT = { has_country_flag = submitting_to_the_spanish }
     }
 
     mean_time_to_happen = {
@@ -3689,8 +3691,8 @@ country_event = {
     trigger = {
         has_country_flag = resisting_spanish_rule
         war = no
-        NOT = { any_core = { country_units_in_province = REB } }
         NOT = { has_country_flag = protested_the_spanish }
+        NOT = { any_core = { country_units_in_province = REB } }
         any_neighbor_country = {
             has_country_flag = resisting_spanish_rule
             OR = {
@@ -3781,6 +3783,7 @@ country_event = {
 
     trigger = {
         has_country_flag = resisting_spanish_rule
+        NOT = { has_country_flag = appealed_to_americans }
         OR = {
             war = no
             war_with = SPC
@@ -3806,7 +3809,6 @@ country_event = {
                 }
             }
         }
-        NOT = { has_country_flag = appealed_to_americans }
         USA = {
             war = no
             is_greater_power = yes
@@ -3945,11 +3947,11 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
+        owns = 1689
         OR = {
             tag = SPA
             tag = SPC
             }
-        owns = 1689
         OR = {
             government = hms_government
             government = absolute_monarchy
@@ -4255,14 +4257,14 @@ country_event = {
 
     trigger = {
         has_country_flag = fueros_abolished
-        OR = {
-            has_global_flag = spain_glorious_revolution
-            year = 1880
-        }
         NOT = { has_global_flag = carlists_pacified }
         OR = {
             tag = SPA
             tag = SPC
+        }
+        OR = {
+            has_global_flag = spain_glorious_revolution
+            year = 1880
         }
     }
 

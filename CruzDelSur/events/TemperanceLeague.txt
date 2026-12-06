@@ -430,12 +430,12 @@ country_event = {
 
     trigger = {
         civilized = yes
+        has_country_modifier = temperance_league
+        NOT = { has_country_modifier = liquor_prohibition }
         OR = {
             has_country_flag = catholic_country
             has_country_flag = protestant_country
         }
-        has_country_modifier = temperance_league
-        NOT = { has_country_modifier = liquor_prohibition }
     }
 
     mean_time_to_happen = {

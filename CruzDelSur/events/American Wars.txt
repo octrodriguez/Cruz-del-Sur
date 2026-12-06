@@ -449,6 +449,7 @@ country_event = {
 
     trigger = {
         tag = USA
+        has_country_flag = hasmanifestdestiny
         79 = {
             empty = no
             OR = {
@@ -467,7 +468,6 @@ country_event = {
             war_with = ENG
             has_country_flag = oregon_treaty
         }
-        has_country_flag = hasmanifestdestiny
         OR = {
             election = yes
             NOT = { government = democracy }
@@ -1064,10 +1064,10 @@ country_event = { #Hawaii turns democratic, loses people to disease, change prod
         tag = HAW
         owns = 658
         exists = yes
-        literacy = 0.3
         year = 1855
         civilized = no
         NOT = { year = 1900 }
+        literacy = 0.3
     }
 
     mean_time_to_happen = {

@@ -179,12 +179,12 @@ country_event = {
 
     trigger = {
         tag = PER
+        civilized = no
         civilization_progress = 0.6
         OR = {
             has_country_modifier = western_influences
             part_of_sphere = yes
         }
-        civilized = no
     }
 
     fire_only_once = yes
@@ -688,11 +688,11 @@ country_event = {
 
     trigger = {
         tag = PER
+        has_country_modifier = amir_kabir
         OR = {
             year = 1852
             average_militancy = 5
         }
-        has_country_modifier = amir_kabir
     }
 
     mean_time_to_happen = { months = 48 }

@@ -6,6 +6,8 @@ country_event = {
 
     trigger = {
         tag = CHL
+        # CDS: replaced by the Patagonian question (events/CDS_South.txt)
+        has_country_flag = occupation_of_araucania
         OR = {
             2332 = { empty = yes }
             2333 = { empty = yes }
@@ -20,8 +22,7 @@ country_event = {
             2399 = { empty = yes }
             2400 = { empty = yes }
         }
-        always = no # CDS: replaced by the Patagonian question (events/CDS_South.txt)
-        has_country_flag = occupation_of_araucania
+        always = no
     }
 
     mean_time_to_happen = {
@@ -208,8 +209,8 @@ country_event = {
         picture = "chilean_silver_rush"
 
         trigger = {
-            2323 = { owned_by = THIS trade_goods = precious_metal }
             year = 1880
+            2323 = { owned_by = THIS trade_goods = precious_metal }
         }
 
         fire_only_once = yes
@@ -252,9 +253,9 @@ country_event = {
     trigger = {
         tag = CHL
         is_vassal = no
+        war = no
         has_recently_lost_war = no
         is_disarmed = no
-        war = no
         NOT = { war_exhaustion = 20 }
         2308 = {
             OR = {

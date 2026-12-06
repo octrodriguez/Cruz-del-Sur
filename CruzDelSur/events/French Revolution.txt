@@ -322,14 +322,14 @@ country_event = {
         tag = FRA
         has_country_flag = 2nd_republic
         government = democracy
-        ruling_party_ideology = conservative
-        election = no
         NOT = {
             year = 1870
             has_country_modifier = louis_napoleon_iii
             has_country_flag = 2nd_empire
             has_country_flag = louis_deposed
         }
+        ruling_party_ideology = conservative
+        election = no
     }
 
     mean_time_to_happen = {
@@ -374,8 +374,8 @@ country_event = {
         has_country_flag = 2nd_republic
         has_country_modifier = louis_napoleon_iii
         government = democracy
-        election = yes
         year = 1850
+        election = yes
         rank = 4
         is_disarmed = no
         NOT = {
@@ -543,12 +543,12 @@ country_event = {
         tag = FRA
         has_country_flag = 2nd_empire
         has_country_modifier = louis_napoleon_iii
+        war = no
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
         }
-        war = no
         OR = {
             NOT = { rank = 5 }
             any_core = {
@@ -757,14 +757,14 @@ country_event = {
         tag = FRA
         has_country_flag = 2nd_empire
         has_country_modifier = louis_napoleon_iii
+        war = no
+        year = 1870
+        NOT = { has_country_flag = louis_deposed }
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
         }
-        war = no
-        year = 1870
-        NOT = { has_country_flag = louis_deposed }
     }
 
     mean_time_to_happen = {

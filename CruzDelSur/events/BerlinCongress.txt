@@ -14,12 +14,7 @@ country_event = {
 
     trigger = {
         NOT = { has_global_flag = berlin_congress_held }
-        OR = {
-            year = 1870
-            has_global_flag = crimea_has_happened
-        }
         is_greater_power = yes
-        capital_scope = { continent = europe }
         NOT = {
             tag = RUS
             tag = TUR
@@ -28,6 +23,11 @@ country_event = {
             has_country_flag = hosting_berlin_congress
             has_country_modifier = neutrality_modifier
         }
+        OR = {
+            year = 1870
+            has_global_flag = crimea_has_happened
+        }
+        capital_scope = { continent = europe }
         TUR = {
             is_greater_power = no
             war = no
@@ -486,8 +486,14 @@ country_event = {
     picture = "cyprus_convention"
 
     trigger = {
-        TUR = { owns = 855 }
         has_country_flag = attending_berlin_congress
+        NOT = {
+            tag = TUR
+            tag = RUS
+            has_country_flag = cyprus_convention
+            has_global_flag = berlin_congress_held
+        }
+        TUR = { owns = 855 }
         OR = {
             owns = 1755
             1755 = {
@@ -496,12 +502,6 @@ country_event = {
                     in_sphere = THIS
                 }
             }
-        }
-        NOT = {
-            tag = TUR
-            tag = RUS
-            has_country_flag = cyprus_convention
-            has_global_flag = berlin_congress_held
         }
     }
 
@@ -606,21 +606,21 @@ country_event = {
     picture = "bosnia_issue"
 
     trigger = {
-        OR = {
-            TUR = { owns = 783 }
-            BOS = { vassal_of = TUR }
-        }
         has_country_flag = attending_berlin_congress
-        OR = {
-            owns = 771
-            CRO = { vassal_of = THIS }
-        }
         NOT = {
             tag = TUR
             tag = RUS
             has_country_flag = claimed_bosnia
             has_country_flag = refused_bosnia
             has_global_flag = berlin_congress_held
+        }
+        OR = {
+            TUR = { owns = 783 }
+            BOS = { vassal_of = TUR }
+        }
+        OR = {
+            owns = 771
+            CRO = { vassal_of = THIS }
         }
     }
 
@@ -666,6 +666,14 @@ country_event = {
     picture = "croatia_issue"
 
     trigger = {
+        has_country_flag = attending_berlin_congress
+        NOT = {
+            tag = TUR
+            tag = RUS
+            has_country_flag = claimed_croatia
+            has_country_flag = refused_croatia
+            has_global_flag = berlin_congress_held
+        }
         OR = {
             TUR = { owns = 771 }
             CRO = {
@@ -673,17 +681,9 @@ country_event = {
                 owns = 771
             }
         }
-        has_country_flag = attending_berlin_congress
         OR = {
             owns = 768
             SLO = { vassal_of = THIS }
-        }
-        NOT = {
-            tag = TUR
-            tag = RUS
-            has_country_flag = claimed_croatia
-            has_country_flag = refused_croatia
-            has_global_flag = berlin_congress_held
         }
     }
 
@@ -743,6 +743,9 @@ country_event = {
     major = yes
 
     trigger = {
+        NOT = { has_global_flag = berlin_congress_held }
+        has_country_flag = hosting_berlin_congress
+        has_country_flag = attending_berlin_congress
         TUR = {
             exists = yes
             war = no
@@ -751,9 +754,6 @@ country_event = {
                 value = 1
             }
         }
-        NOT = { has_global_flag = berlin_congress_held }
-        has_country_flag = hosting_berlin_congress
-        has_country_flag = attending_berlin_congress
     }
 
     mean_time_to_happen = {
@@ -820,6 +820,9 @@ country_event = {
     major = yes
 
     trigger = {
+        NOT = { has_global_flag = berlin_congress_held }
+        has_country_flag = hosting_berlin_congress
+        has_country_flag = attending_berlin_congress
         TUR = {
             exists = yes
             war = no
@@ -828,9 +831,6 @@ country_event = {
                 value = 1
             }
         }
-        NOT = { has_global_flag = berlin_congress_held }
-        has_country_flag = hosting_berlin_congress
-        has_country_flag = attending_berlin_congress
     }
 
     mean_time_to_happen = {

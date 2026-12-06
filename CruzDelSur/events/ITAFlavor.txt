@@ -443,10 +443,6 @@ country_event = {
     picture = "pact_of_piombieres"
 
     trigger = {
-        OR = {
-            tag = SAR
-            tag = SVY
-        }
         war = no
         has_country_flag = plombieres
         NOT = {
@@ -455,6 +451,10 @@ country_event = {
             owns = 726
             owns = 727
             owns = 728
+        }
+        OR = {
+            tag = SAR
+            tag = SVY
         }
         FRA = {
             war = no
@@ -629,9 +629,9 @@ country_event = {
     major = yes
 
     trigger = {
-        is_culture_group = italian
         war = no
         is_vassal = no
+        is_culture_group = italian
         is_disarmed = no
         NOT = {
             exists = ITA
@@ -1039,12 +1039,12 @@ country_event = {
     picture = "ITA_pinocchio"
 
     trigger = {
+        year = 1881
+        owns = 744
         OR = {
             tag = ITA
             tag = TUS
         }
-        year = 1881
-        owns = 744
     }
 
     mean_time_to_happen = {

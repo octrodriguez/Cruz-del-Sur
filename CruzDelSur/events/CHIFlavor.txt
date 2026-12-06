@@ -404,6 +404,9 @@ country_event = {
     picture = "xinhai"
 
     trigger = {
+        civilized = yes
+        has_global_flag = the_new_army
+        NOT = { has_country_flag = tongmenghui }
         OR = {
             AND = {
                 tag = QNG
@@ -421,14 +424,11 @@ country_event = {
                 NOT = { exists = QNG }
             }
         }
-        civilized = yes
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
         }
-        has_global_flag = the_new_army
-        NOT = { has_country_flag = tongmenghui }
     }
 
     mean_time_to_happen = {
@@ -787,9 +787,9 @@ country_event = {
     trigger = {
         tag = QNG
         war = no
+        civilized = no
         is_disarmed = no
         part_of_sphere = yes
-        civilized = no
         sphere_owner = {
             NOT = { truce_with = THIS }
             NOT = { relation = { who = THIS value = -100 } }
@@ -935,8 +935,8 @@ country_event = {
     trigger = {
         tag = QNG
         war = no
-        part_of_sphere = yes
         civilized = no
+        part_of_sphere = yes
         OR = {
             has_country_modifier = uncivilized_isolationism
             has_country_modifier = trade_restrictions
@@ -1171,11 +1171,11 @@ country_event = {
 
     trigger = {
         tag = QNG
-        part_of_sphere = no
-        any_owned_province = { has_province_modifier = foreign_smugglers }
         owns = 1496
         year = 1837
         NOT = { has_global_flag = kowloon_incident }
+        part_of_sphere = no
+        any_owned_province = { has_province_modifier = foreign_smugglers }
         ENG = {
             NOT = { war_with = THIS truce_with = THIS }
             exists = yes
@@ -2123,6 +2123,8 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
+        war = no
+        NOT = { has_global_flag = the_new_army }
         OR = {
             AND = {
                 tag = QNG
@@ -2140,7 +2142,6 @@ country_event = {
                 QNG = { exists = no }
             }
         }
-        war = no
         OR = {
             civilized = yes
             AND = {
@@ -2156,7 +2157,6 @@ country_event = {
                 }
             }
         }
-        NOT = { has_global_flag = the_new_army }
     }
 
 
@@ -3016,6 +3016,9 @@ country_event = {
 
     trigger = {
         war = no
+        has_global_flag = the_new_army
+        has_global_flag = spread_warlord_influence
+        civilized = yes
         OR = {
             AND = {
                 tag = KMT
@@ -3034,9 +3037,6 @@ country_event = {
             }
         }
         NOT = { exists = QNG }
-        has_global_flag = the_new_army
-        has_global_flag = spread_warlord_influence
-        civilized = yes
         OR = {
             is_disarmed = yes
             lost_national = 0.10
@@ -3534,6 +3534,13 @@ country_event = {
     picture = "administration"
 
     trigger = {
+        exists = yes
+        has_global_flag = warlord_era_has_begun
+        NOT = {
+            has_country_flag = kuomintang_faction
+            has_country_flag = beiyang_faction
+            has_country_flag = neutral_faction
+        }
         OR = {
             tag = FJN
             tag = GMJ
@@ -3549,15 +3556,8 @@ country_event = {
             tag = XIN
             tag = YNN
         }
-        exists = yes
-        has_global_flag = warlord_era_has_begun
         NOT = { is_ideology_enabled = communist }
         NOT = { is_ideology_enabled = fascist }
-        NOT = {
-            has_country_flag = kuomintang_faction
-            has_country_flag = beiyang_faction
-            has_country_flag = neutral_faction
-        }
     }
 
     mean_time_to_happen = {
@@ -3847,6 +3847,14 @@ country_event = {
     picture = "administration"
 
     trigger = {
+        exists = yes
+        has_global_flag = warlord_era_has_begun
+        NOT = {
+            has_country_flag = kuomintang_faction
+            has_country_flag = beiyang_faction
+            has_country_flag = neutral_faction
+            has_country_flag = communist_faction
+        }
         OR = {
             tag = FJN
             tag = GMJ
@@ -3862,16 +3870,8 @@ country_event = {
             tag = XIN
             tag = YNN
         }
-        exists = yes
-        has_global_flag = warlord_era_has_begun
         is_ideology_enabled = communist
         NOT = { is_ideology_enabled = fascist }
-        NOT = {
-            has_country_flag = kuomintang_faction
-            has_country_flag = beiyang_faction
-            has_country_flag = neutral_faction
-            has_country_flag = communist_faction
-        }
     }
 
     mean_time_to_happen = {
@@ -4245,6 +4245,14 @@ country_event = {
     picture = "administration"
 
     trigger = {
+        exists = yes
+        has_global_flag = warlord_era_has_begun
+        NOT = {
+            has_country_flag = kuomintang_faction
+            has_country_flag = beiyang_faction
+            has_country_flag = neutral_faction
+            has_country_flag = communist_faction
+        }
         OR = {
             tag = FJN
             tag = GMJ
@@ -4260,16 +4268,8 @@ country_event = {
             tag = XIN
             tag = YNN
         }
-        exists = yes
-        has_global_flag = warlord_era_has_begun
         is_ideology_enabled = communist
         is_ideology_enabled = fascist
-        NOT = {
-            has_country_flag = kuomintang_faction
-            has_country_flag = beiyang_faction
-            has_country_flag = neutral_faction
-            has_country_flag = communist_faction
-        }
     }
 
     mean_time_to_happen = {
@@ -4875,12 +4875,12 @@ country_event = {
             tag = KMT
             has_country_modifier = drive_to_reunify
         }
+        war = no
         KMT = {
             exists = yes
             neighbour = THIS
             has_country_flag = center_of_the_kuomintang
         }
-        war = no
     }
 
     mean_time_to_happen = {
@@ -5009,9 +5009,9 @@ country_event = {
     trigger = {
         war = no
         has_global_flag = warlord_era_has_begun
-        is_culture_group = east_asian
         NOT = { tag = LAN }
         is_vassal = no
+        is_culture_group = east_asian
         any_neighbor_country = {
             is_culture_group = east_asian
             NOT = { tag = LAN }
@@ -5611,10 +5611,10 @@ country_event = {
     picture = "warlords"
 
     trigger = {
-        is_culture_group = east_asian
         NOT = { tag = LAN }
         war = yes
         ai = yes
+        is_culture_group = east_asian
         any_owned_province = {
             is_capital = yes
             NOT = { controlled_by = THIS }
@@ -5716,11 +5716,11 @@ country_event = {
     picture = "warlords"
 
     trigger = {
-        is_culture_group = east_asian
         NOT = { tag = LAN }
         has_global_flag = warlord_era_has_begun
         war = yes
         ai = yes
+        is_culture_group = east_asian
         any_owned_province = {
             is_capital = yes
             controlled_by = THIS

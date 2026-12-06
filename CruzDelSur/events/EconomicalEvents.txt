@@ -10,9 +10,9 @@ country_event = {
     picture = "Bankruptcy"
 
     trigger = {
+        NOT = { has_country_modifier = stock_market_crash }
         NOT = { government = proletarian_dictatorship }
         government_interventionism = 1
-        NOT = { has_country_modifier = stock_market_crash }
     }
 
     mean_time_to_happen = {
@@ -132,9 +132,9 @@ country_event = {
     picture = "private_banks"
 
     trigger = {
+        NOT = { has_country_modifier = central_bank_established }
         economic_policy = laissez_faire
         private_bank_money_bill_printing = 1
-        NOT = { has_country_modifier = central_bank_established }
     }
 
     mean_time_to_happen = {
@@ -339,10 +339,10 @@ country_event = {
     picture = "greatpowers"
 
     trigger = {
+        NOT = { has_country_modifier = economic_boom }
         business_banks = 1
         poor_strata_everyday_needs = 0.5
         NOT = { unemployment = 0.2 }
-        NOT = { has_country_modifier = economic_boom }
     }
 
     mean_time_to_happen = {

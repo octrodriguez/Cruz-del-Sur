@@ -5,8 +5,8 @@ province_event = {
     desc = "EVTDESC29900"
 
     trigger = {
-        owner = { invention = tractors }
         NOT = { has_province_modifier = local_tractors }
+        owner = { invention = tractors }
         NOT = {
             state_scope = { is_slave = yes }
             unemployment_by_type = { value = 0.03 type = farmers }

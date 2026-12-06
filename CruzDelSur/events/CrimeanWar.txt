@@ -304,11 +304,11 @@ country_event = {
 
     trigger = {
         tag = TUR
-        RUS = { war_with = TUR }
         has_global_flag = crimea_has_happened
         NOT = { has_global_flag = treaty_of_paris_1856 }
         NOT = { has_global_flag = treaty_of_paris_russia }
         NOT = { has_country_flag = crimean_surrender }
+        RUS = { war_with = TUR }
         any_owned_province = {
             is_capital = yes
             controlled_by = RUS

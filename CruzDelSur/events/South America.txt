@@ -56,6 +56,7 @@ country_event = {
 
     trigger = {
         exists = yes
+        war = no
         OR = {
             AND = {
                 tag = CHL
@@ -75,7 +76,6 @@ country_event = {
                 }
             }
         }
-        war = no
         neighbour = PBC
         NOT = {
             num_of_revolts = 1
@@ -215,6 +215,7 @@ country_event = {
     trigger = {
         tag = PBC
         war = no
+        NOT = { has_country_flag = end_of_the_confederation }
         has_recently_lost_war = yes
         OR = {
             AND = {
@@ -229,7 +230,6 @@ country_event = {
             }
             is_disarmed = yes
         }
-        NOT = { has_country_flag = end_of_the_confederation }
     }
 
     mean_time_to_happen = {
@@ -417,8 +417,8 @@ country_event = {
         tag = ECU
         government = democracy
         year = 1842
-        election = yes
         NOT = { year = 1860 }
+        election = yes
     }
 
     mean_time_to_happen = {
@@ -550,23 +550,23 @@ country_event = {
 
     trigger = {
         war = no
-        2549 = {
-            empty = yes
-            is_core = THIS
-        }
+        NOT = { has_country_flag = ignoring_tarauaca }
+        NOT = { has_country_modifier = in_bankrupcy }
         OR = {
             owns = 2404
             owns = 2321
             owns = 2301
             owns = 2300
         }
+        2549 = {
+            empty = yes
+            is_core = THIS
+        }
         OR = {
             revolution_n_counterrevolution = 1
             machine_guns = 1
             year = 1890
         }
-        NOT = { has_country_flag = ignoring_tarauaca }
-        NOT = { has_country_modifier = in_bankrupcy }
     }
 
     mean_time_to_happen = {
@@ -653,6 +653,8 @@ country_event = {
 
     trigger = {
         war = no
+        owns = 2318
+        owns = 2313
         OR = {
             tag = BOL
             tag = PBC
@@ -669,8 +671,6 @@ country_event = {
                 owns = 2315            #Tarija
             }
         }
-        owns = 2318
-        owns = 2313
     }
 
     mean_time_to_happen = { days = 15 }

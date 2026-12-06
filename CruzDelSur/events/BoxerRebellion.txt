@@ -141,6 +141,10 @@ province_event = {
 
     trigger = {
         is_core = CHI
+        NOT = {
+            has_province_modifier = boxer_presence
+            has_province_modifier = boxer_agitation
+        }
         controlled_by = THIS
         NOT = {
             region = CHI_1616
@@ -163,10 +167,6 @@ province_event = {
                 has_province_modifier = boxer_presence
                 has_province_modifier = boxer_agitation
             }
-        }
-        NOT = {
-            has_province_modifier = boxer_presence
-            has_province_modifier = boxer_agitation
         }
     }
 
@@ -357,6 +357,10 @@ country_event = {
     trigger = {
         tag = QNG
         has_country_flag = boxers_appeared
+        NOT = {
+            has_country_flag = boxers_disbanded
+            has_country_flag = boxers_attacked_capital
+        }
         1616 = { controlled_by = THIS }
         any_owned_province = {
             region = CHI_1616
@@ -367,10 +371,6 @@ country_event = {
                     has_province_modifier = boxer_agitation
                 }
             }
-        }
-        NOT = {
-            has_country_flag = boxers_disbanded
-            has_country_flag = boxers_attacked_capital
         }
     }
 

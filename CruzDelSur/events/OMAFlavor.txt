@@ -94,8 +94,8 @@ country_event = {
         war = no
         owns = 2048
         owns = 1166
-        NOT = { num_of_revolts = 1 }
         year = 1860
+        NOT = { num_of_revolts = 1 }
     }
 
     mean_time_to_happen = {

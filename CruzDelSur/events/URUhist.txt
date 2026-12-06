@@ -265,17 +265,17 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
-        CRT = { exists = yes war = no }
         NOT = { year = 1860 }
         tag = URU
-        OR = {
-            has_country_flag = oribe_is_true_president
-            has_country_flag = rivera_is_true_president
-        }
         NOT = {
             has_country_flag = incite_rebellion
             has_country_flag = rivera_backed_down
         }
+        OR = {
+            has_country_flag = oribe_is_true_president
+            has_country_flag = rivera_is_true_president
+        }
+        CRT = { exists = yes war = no }
     }
 
     mean_time_to_happen = { days = 15 }
@@ -340,13 +340,13 @@ country_event = {
         NOT = { year = 1860 }
         exists = ARC
         tag = URU
-        election = no
-        ruling_party_ideology = liberal
         OR = {
             has_country_flag = corrientes_is_ready_for_war
             has_country_flag = rivera_is_true_president
             has_country_flag = oribe_is_true_president
         }
+        election = no
+        ruling_party_ideology = liberal
     }
 
     mean_time_to_happen = { months = 6 }
@@ -577,8 +577,8 @@ country_event = {
     trigger = {
         NOT = { year = 1860 }
         tag = URU
-        ruling_party_ideology = liberal
         has_country_flag = war_on_rosas
+        ruling_party_ideology = liberal
         war_with = ARC
         ARC = { government = presidential_dictatorship }
     }
@@ -614,12 +614,12 @@ country_event = {
     trigger = {
         NOT = { year = 1860 }
         tag = URU
-        ruling_party_ideology = liberal
         has_country_flag = colorado_rule
         has_country_flag = war_on_rosas
         has_country_flag = garibaldi_italian_legion
         NOT = { has_country_flag = fort_built_garibaldi }
         NOT = { has_country_flag = refused_garibaldi }
+        ruling_party_ideology = liberal
         war_with = ARC
     }
 
@@ -641,13 +641,13 @@ country_event = {
     trigger = {
         NOT = { year = 1860 }
         tag = URU
-        ruling_party_ideology = liberal
         has_country_flag = colorado_rule
         has_country_flag = war_on_rosas
         has_country_flag = garibaldi_italian_legion
+        NOT = { has_country_flag = refused_garibaldi }
+        ruling_party_ideology = liberal
         war_with = ARC
         any_owned_province = { NOT = { controlled_by = URU } }
-        NOT = { has_country_flag = refused_garibaldi }
     }
 
     mean_time_to_happen = { months = 6 }
@@ -673,9 +673,9 @@ country_event = {
     NOT = { year = 1860 }
     tag = URU
     year = 1844
-    ruling_party_ideology = liberal
     has_country_flag = blanco_struggle
     has_country_flag = colorado_rule
+    ruling_party_ideology = liberal
     NOT = { any_owned_province = { has_province_modifier = blanco_sympathies } }
         }
 
@@ -700,11 +700,11 @@ country_event = {
     NOT = { year = 1860 }
     tag = URU
     year = 1848
+    has_country_flag = colorado_rule
+    has_country_flag = war_on_rosas
     BRZ = { war = no
             neighbour = URU }
     ruling_party_ideology = liberal
-    has_country_flag = colorado_rule
-    has_country_flag = war_on_rosas
     war_with = ARC
     URU = { relation = { who = BRZ value = 50 } }
         NOT = { total_amount_of_divisions = 2 }
@@ -1092,19 +1092,19 @@ country_event = {
     trigger = {
         war = no
         tag = URU
-        truce_with = ARC
         has_country_flag = war_on_rosas
         has_country_flag = garibaldi_italian_legion
+        NOT = { year = 1860 }
         OR = {
             has_country_flag = oribe_is_true_president
             has_country_flag = rivera_is_true_president
         }
+        truce_with = ARC
         NOT = { war_with = ARC }
         ARC = {
             exists = yes
             has_recently_lost_war = yes
         }
-        NOT = { year = 1860 }
     }
 
     mean_time_to_happen = { days = 5 }
@@ -1211,19 +1211,19 @@ country_event = {
     trigger = {
         war = no
         tag = URU
-        truce_with = ARC
         has_country_flag = war_on_rosas
         has_country_flag = garibaldi_italian_legion
+        NOT = { year = 1860 }
         OR = {
             has_country_flag = oribe_is_true_president
             has_country_flag = rivera_is_true_president
         }
+        truce_with = ARC
         NOT = { war_with = ARC }
         NOT = {
             has_recently_lost_war = yes
             ARC = { has_recently_lost_war = yes }
         }
-        NOT = { year = 1860 }
     }
 
     mean_time_to_happen = { days = 5 }
@@ -1253,9 +1253,9 @@ country_event = {
     trigger = {
         tag = BRZ
         war = no
-        neighbour = URU
         year = 1864
         has_country_flag = interfere_with_uruguay
+        neighbour = URU
         URU = { ruling_party_ideology = conservative }
         NOT = {
             truce_with = URU

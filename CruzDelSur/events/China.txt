@@ -465,13 +465,13 @@ country_event = {
 
     trigger = {
         ai = yes
-        NOT = { badboy = 0.8 }
-        num_of_ports = 1
-        num_of_cities = 8
         NOT = { tag = TUR }
         NOT = { tag = AUS }
         NOT = { tag = KUK }
         NOT = { tag = DNB }
+        NOT = { badboy = 0.8 }
+        num_of_ports = 1
+        num_of_cities = 8
         OR = {
             capital_scope = { continent = europe }
             capital_scope = { continent = north_america }

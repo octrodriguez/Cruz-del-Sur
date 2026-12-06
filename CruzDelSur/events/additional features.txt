@@ -7,14 +7,14 @@ country_event = {
 	
 	trigger = {
 		tag = ENG
+        has_global_flag = splendid_isolation
+		NOT = { year = 1870 }
 		any_greater_power = {
 			alliance_with = ENG
 		}
 		NOT = { exists = IRE }
-        has_global_flag = splendid_isolation
 		NOT = { exists = GER }
 		rank = 1
-		NOT = { year = 1870 }
 		NOT = {
 			AND = {
 				EGY = {
@@ -86,12 +86,12 @@ country_event = {
 	
 	trigger = {
 		tag = RUS
-		any_greater_power = {
-			alliance_with = RUS
-		}
         has_global_flag = russian_isolation
 		is_greater_power = yes
 		NOT = { year = 1890 }
+		any_greater_power = {
+			alliance_with = RUS
+		}
 		OR = {
 			TUR = {
 				is_greater_power = yes

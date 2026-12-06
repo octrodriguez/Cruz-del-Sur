@@ -76,12 +76,12 @@ country_event = {
     trigger = {
         has_global_flag = mobilis_in_mobile
         has_global_flag = easter_eggs_enabled
-        steamer_convoy = 1
-        clipper_convoy = 1
         NOT = {
             has_country_flag = i_do_not_want_to_chase_nemo
             has_country_flag = i_am_chasing_nemo_to
         }
+        steamer_convoy = 1
+        clipper_convoy = 1
     }
 
     mean_time_to_happen = {

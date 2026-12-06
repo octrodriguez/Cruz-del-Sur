@@ -419,11 +419,11 @@ country_event = {
     trigger = {
         civilized = yes
         is_greater_power = yes
+        has_country_flag = medicine_invented
+        war = no
         social_reform_want = 0.15
         health_care = no_health_care
-        has_country_flag = medicine_invented
         NOT = { average_militancy = 5 }
-        war = no
         OR = {
             literacy = 0.3
             average_consciousness = 5
@@ -914,9 +914,9 @@ country_event = {
 
     trigger = {
         NOT = { has_country_flag = cutoff_reactionary_UH_1 }
-        NOT = { election = yes }
         civilized = yes
         war = no
+        NOT = { election = yes }
         OR = {
             upper_house = {
                 ideology = reactionary
@@ -1385,9 +1385,10 @@ country_event = {
 
     trigger = {
         civilized = yes
+        NOT = { has_country_flag = no_party_appointed_rollback }
+        war = no
         upper_house_composition = appointed
         NOT = { election = yes }
-        NOT = { has_country_flag = no_party_appointed_rollback }
         OR = {
             ruling_party_ideology = reactionary
             ruling_party_ideology = fascist
@@ -1398,7 +1399,6 @@ country_event = {
             government = presidential_dictatorship
             government = fascist_dictatorship
         }
-        war = no
         OR = {
             upper_house = {
                 ideology = reactionary
@@ -1660,11 +1660,11 @@ country_event = {
     trigger = {
         NOT = { has_country_flag = cutoff_reactionary_UH_3 }
         civilized = yes
+        war = no
         OR = {
             press_rights = free_press
             press_rights = censored_press
         }
-        war = no
         OR = {
             upper_house = {
                 ideology = reactionary
@@ -1981,8 +1981,8 @@ country_event = {
 
     trigger = {
         civilized = yes
-        public_meetings = yes_meeting
         war = no
+        public_meetings = yes_meeting
         OR = {
             upper_house = {
                 ideology = reactionary
@@ -2204,9 +2204,9 @@ country_event = {
 
     trigger = {
         NOT = { has_country_flag = cutoff_reactionary_UH_5 }
-        NOT = { election = yes }
         civilized = yes
         war = no
+        NOT = { election = yes }
         OR = {
             political_parties = secret_ballots
             political_parties = non_secret_ballots

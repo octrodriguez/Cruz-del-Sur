@@ -8,9 +8,9 @@ country_event = {
 
     trigger = {
         tag = SER
-        in_sphere = TUR
         year = 1838
         NOT = { year = 1840 }
+        in_sphere = TUR
     }
 
     fire_only_once = yes

@@ -129,10 +129,11 @@ province_event = {
     id = 36603
 
     trigger = {
-        province_id = 322 #stockholm
+        province_id = 322
+        year = 1848
+        #stockholm
         owned_by = SWE
         owner = { government = absolute_monarchy }
-        year = 1848
         NOT = {
             year = 1852
             poor_strata_everyday_needs = 0.75 #will not fire if poor are getting 75%+ everyday needs
@@ -174,11 +175,11 @@ country_event = {
 
     trigger = {
         tag = SWE
-        invention = bessemer_steel
         year = 1856
         NOT = {
             year = 1862
         }
+        invention = bessemer_steel
     }
 
     fire_only_once = yes
@@ -314,10 +315,10 @@ country_event = {
     trigger = {
         tag = SWE
         year = 1879
-        realism = 1
         NOT = {
             year = 1882
         }
+        realism = 1
     }
 
     fire_only_once = yes
@@ -381,10 +382,10 @@ country_event = {
     trigger = {
         tag = SWE
         year = 1839
-        romanticism = 1
         NOT = {
             year = 1842
         }
+        romanticism = 1
     }
 
     fire_only_once = yes

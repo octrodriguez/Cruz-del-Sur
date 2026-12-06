@@ -452,10 +452,10 @@ country_event = {
 
     trigger = {
         war = no
-        CPL = { exists = no }
         owns = 706
         has_global_flag = january_uprising_happened
         has_country_flag = through_january_uprising
+        CPL = { exists = no }
     }
 
     mean_time_to_happen = { days = 5 }

@@ -13,8 +13,8 @@ country_event = {
     trigger = {
         war = no
         is_vassal = no
-        is_disarmed = no
         civilized = yes
+        is_disarmed = no
         money = 25000
         nationalism_n_imperialism = 1
         OR = {
@@ -368,6 +368,8 @@ province_event = {
     news_desc_short = "EVTDESC97175_NEWS_SHORT"
 
     trigger = {
+        NOT = { has_province_modifier = colonial_chaos }
+        NOT = { has_province_modifier = partisan_occupation }
         OR = {
             is_colonial = yes
             is_overseas = yes
@@ -382,8 +384,6 @@ province_event = {
                 }
             }
         }
-        NOT = { has_province_modifier = colonial_chaos }
-        NOT = { has_province_modifier = partisan_occupation }
     }
 
     mean_time_to_happen = {
@@ -609,6 +609,7 @@ province_event = {
     desc = "EVTDESC97181"
 
     trigger = {
+        has_province_modifier = colonial_chaos
         OR = {
             is_colonial = yes
             is_overseas = yes
@@ -621,7 +622,6 @@ province_event = {
                 }
             }
         }
-        has_province_modifier = colonial_chaos
         any_core = {
             NOT = { is_primary_culture = THIS }
             is_cultural_union = no
@@ -859,11 +859,11 @@ province_event = {
     desc = "EVTDESC97185"
 
     trigger = {
+        has_province_modifier = colonial_chaos
         OR = {
             is_colonial = yes
             is_overseas = yes
         }
-        has_province_modifier = colonial_chaos
         controlled_by = THIS
         state_scope = {
             NOT = {

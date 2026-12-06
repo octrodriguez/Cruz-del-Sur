@@ -16,6 +16,12 @@ country_event = {
         war = no
         has_country_flag = tanzimat_reforms_enacted
         government = absolute_monarchy
+        NOT = {
+            has_country_flag = kanun_i_esasi_here
+            has_country_flag = ottoman_constitution_refused
+            has_country_flag = ottoman_constitution_supported
+            has_country_flag = ottomans_to_turks
+        }
         revolution_n_counterrevolution = 1
         OR = {
             liberal = 20
@@ -24,12 +30,6 @@ country_event = {
                 liberal = 10
                 socialist = 10
             }
-        }
-        NOT = {
-            has_country_flag = kanun_i_esasi_here
-            has_country_flag = ottoman_constitution_refused
-            has_country_flag = ottoman_constitution_supported
-            has_country_flag = ottomans_to_turks
         }
     }
 
@@ -176,6 +176,13 @@ country_event = {
 
     trigger = {
         tag = TUR
+        has_country_flag = tanzimat_reforms_enacted
+        NOT = {
+            has_country_flag = ottoman_constitution_refused
+            has_country_flag = ottoman_constitution_supported
+            has_country_flag = enacted_ottomanism
+            has_country_flag = ottomans_to_turks
+        }
         OR = {
             government = prussian_constitutionalism
             government = hms_government
@@ -183,13 +190,6 @@ country_event = {
         OR = {
             num_of_revolts = 1
             average_militancy = 3
-        }
-        has_country_flag = tanzimat_reforms_enacted
-        NOT = {
-            has_country_flag = ottoman_constitution_refused
-            has_country_flag = ottoman_constitution_supported
-            has_country_flag = enacted_ottomanism
-            has_country_flag = ottomans_to_turks
         }
     }
 
@@ -420,8 +420,8 @@ country_event = {
     trigger = {
         tag = TUR
         government = absolute_monarchy
-        revolution_n_counterrevolution = 1
         has_country_flag = ottoman_constitution_refused
+        revolution_n_counterrevolution = 1
         NOT = {
             ruling_party_ideology = liberal
             has_country_flag = young_turks
@@ -938,12 +938,12 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
-        any_neighbor_country = { tag = SHK }
         owns = 1830
         owns = 1831
         owns = 1840
         war = no
         year = 1845
+        any_neighbor_country = { tag = SHK }
         NOT = { alliance_with = SHK }
         1832 = {
             owner = {
@@ -984,8 +984,8 @@ country_event = {
         war = no
         NOT = { tag = CYR }
         owns = 1735
-        1738 = { empty = yes }
         year = 1853
+        1738 = { empty = yes }
         CYR = { exists = no }
     }
 
@@ -1340,15 +1340,15 @@ country_event = {
 
     trigger = {
         owns = 1827
-        SUD = { exists = no }
         year = 1875
-        OR = {
-            civilized = yes
-            civilization_progress = 0.50
-        }
         NOT = {
             has_global_flag = mahdist_uprising
             tag = ARU
+        }
+        SUD = { exists = no }
+        OR = {
+            civilized = yes
+            civilization_progress = 0.50
         }
     }
 
@@ -1722,11 +1722,11 @@ country_event = {
         owns = 1845
         owns = 1838
         owns = 1840
+        year = 1874
         1841 = { empty = yes }
         1842 = { empty = yes }
         1739 = { empty = yes }
         1839 = { empty = yes }
-        year = 1874
     }
 
     mean_time_to_happen = {
@@ -1967,12 +1967,12 @@ country_event = {
 
     trigger = {
         tag = TUR
+        war = no
         OR = {
             truce_with = EGY
             EGY = { exists = no }
             has_country_flag = egypt_limited_rule_agreed
         }
-        war = no
         BHT = {
             exists = yes
             NOT = { has_country_flag = yazidi_kurdistan }
@@ -2248,6 +2248,7 @@ country_event = {
     picture = "young_turks"
 
     trigger = {
+        war = no
         OR = {
             tag = PER
             tag = TUR
@@ -2267,7 +2268,6 @@ country_event = {
             has_global_flag = treaty_of_erzurum
             year = 1880
         }
-        war = no
     }
 
     fire_only_once = yes
@@ -3922,6 +3922,10 @@ country_event = {
     trigger = {
         war = no
         exists = QAT
+        NOT = { year = 1890 }
+        owns = 1163
+        owns = 1164
+        NOT = { has_country_flag = qatar_protection }
         OR = {
             AND = {
                 has_country_flag = tanzimat_reforms_enacted
@@ -3935,14 +3939,10 @@ country_event = {
             government = prussian_constitutionalism
         }
         revolution_n_counterrevolution = 1
-        NOT = { year = 1890 }
         QAT = {
             is_vassal = no
             ai = yes
         }
-        owns = 1163
-        owns = 1164
-        NOT = { has_country_flag = qatar_protection }
     }
 
     fire_only_once = yes
@@ -3985,13 +3985,13 @@ country_event = {
     picture = "arab_revolt"
 
     trigger = {
+        owns = 1165
+        year = 1900
         OR = {
             tag = TUR
             tag = EGY
         }
         NOT = { exists = QAT }
-        owns = 1165
-        year = 1900
         1165 = { average_militancy = 3 }
     }
 
@@ -4029,15 +4029,15 @@ country_event = {
     picture = "al_wajbah"
 
     trigger = {
+        owns = 1165
+        year = 1905
         OR = {
             tag = TUR
             tag = EGY
         }
         NOT = { exists = QAT }
         any_owned_province = { is_core = QAT }
-        owns = 1165
         1165 = { average_militancy = 5 }
-        year = 1905
     }
 
     fire_only_once = yes

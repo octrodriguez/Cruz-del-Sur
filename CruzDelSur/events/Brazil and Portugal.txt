@@ -247,8 +247,8 @@ country_event = {
 	
 	trigger = {
 		tag = BRZ
-		slavery = yes_slavery
 		has_country_flag = brazil_slavery_revolt
+		slavery = yes_slavery
 	}
 
 	fire_only_once = yes
@@ -367,8 +367,8 @@ country_event = {
 	trigger = {
 		tag = UPB
         war = no
-		NOT = { exists = BRZ }
-		has_country_flag = brazil_slavery_revolt 
+		has_country_flag = brazil_slavery_revolt
+		NOT = { exists = BRZ } 
 	}
 
 	fire_only_once = yes

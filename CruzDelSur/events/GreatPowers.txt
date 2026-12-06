@@ -316,8 +316,8 @@ country_event = {
     trigger = {
         ai = yes
         is_greater_power = no
-        part_of_sphere = no
         war = no
+        part_of_sphere = no
         any_greater_power = {
             ai = yes
             diplomatic_influence = {
@@ -499,10 +499,10 @@ province_event = {
     desc = "EVTDESC19020"
 
     trigger = {
+        is_colonial = yes
         owner = {
             is_greater_power = yes
         }
-        is_colonial = yes
         is_overseas = yes
         NOT = {
             life_rating = 25
@@ -1441,11 +1441,11 @@ country_event = {
     trigger = {
         is_greater_power = yes
         war = yes
+        NOT = { has_global_flag = great_wars_enabled }
+        year = 1890
         any_greater_power = { war_with = THIS }
         any_greater_power = { war = yes alliance_with = THIS }
         great_wars_enabled = no
-        NOT = { has_global_flag = great_wars_enabled }
-        year = 1890
     }
 
     mean_time_to_happen = {
@@ -2343,13 +2343,13 @@ country_event = {
 
     trigger = {
         has_country_modifier = neutrality_modifier
+        war = yes
         NOT = {
             badboy = 1
             is_greater_power = yes
             any_owned_province = { NOT = { is_core = THIS } }
             colonial_nation = yes
         }
-        war = yes
     }
 
     mean_time_to_happen = {
@@ -2462,10 +2462,10 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
-        world_wars_enabled = no
-        great_wars_enabled = yes
         NOT = { has_global_flag = world_wars_enabled }
         year = 1905
+        world_wars_enabled = no
+        great_wars_enabled = yes
         mass_politics = 1
     }
 
@@ -2525,9 +2525,9 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
+        has_country_flag = called_the_tangier_protocol
         check_variable = { which = yes_to_tangier value = 2.99 }
         NOT = { check_variable = { which = no_to_tangier value = 3.99 } }
-        has_country_flag = called_the_tangier_protocol
     }
 
     mean_time_to_happen = { days = 1 }
@@ -2612,11 +2612,11 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
+        has_country_flag = called_the_tangier_protocol
         OR = {
             check_variable = { which = no_to_tangier value = 3.99 }
             NOT = { check_variable = { which = yes_to_tangier value = 2.99 } }
         }
-        has_country_flag = called_the_tangier_protocol
     }
 
     mean_time_to_happen = { days = 1 }

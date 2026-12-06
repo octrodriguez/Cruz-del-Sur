@@ -453,6 +453,8 @@ country_event = {
         tag = UCA
         exists = yes
         exists = ELS
+        NOT = { year = 1840 }
+        NOT = { has_global_flag = the_usca_has_failed }
         any_owned_province = {
             OR = {
                 is_core = HON
@@ -460,8 +462,6 @@ country_event = {
                 is_core = COS
             }
         }
-        NOT = { year = 1840 }
-        NOT = { has_global_flag = the_usca_has_failed }
     }
 
     mean_time_to_happen = {
@@ -549,6 +549,8 @@ country_event = {
         tag = UCA
         exists = yes
         exists = HON
+        NOT = { year = 1840 }
+        NOT = { has_global_flag = the_usca_has_failed }
         any_owned_province = {
             OR = {
                 is_core = ELS
@@ -556,8 +558,6 @@ country_event = {
                 is_core = COS
             }
         }
-        NOT = { year = 1840 }
-        NOT = { has_global_flag = the_usca_has_failed }
     }
 
     mean_time_to_happen = {
@@ -646,6 +646,8 @@ country_event = {
         exists = yes
         NOT = { has_country_flag = nicaragua_independence }
         exists = NIC
+        NOT = { year = 1840 }
+        NOT = { has_global_flag = the_usca_has_failed }
         any_owned_province = {
             OR = {
                 is_core = ELS
@@ -653,8 +655,6 @@ country_event = {
                 is_core = COS
             }
         }
-        NOT = { year = 1840 }
-        NOT = { has_global_flag = the_usca_has_failed }
     }
 
     mean_time_to_happen = {
@@ -743,6 +743,8 @@ country_event = {
         exists = yes
         NOT = { has_country_flag = costa_rica_independence }
         exists = COS
+        NOT = { year = 1840 }
+        NOT = { has_global_flag = the_usca_has_failed }
         any_owned_province = {
             OR = {
                 is_core = ELS
@@ -750,8 +752,6 @@ country_event = {
                 is_core = NIC
             }
         }
-        NOT = { year = 1840 }
-        NOT = { has_global_flag = the_usca_has_failed }
     }
 
     mean_time_to_happen = {
@@ -843,6 +843,7 @@ country_event = {
         tag = UCA
         exists = yes
         war = no
+        year = 1838
         OR = {
             exists = ELS
             exists = HON
@@ -854,7 +855,6 @@ country_event = {
             is_greater_power = yes
             is_secondary_power = yes
         }
-        year = 1838
     }
 
     mean_time_to_happen = {
@@ -1114,6 +1114,7 @@ country_event = {
         tag = UCA
         exists = yes
         ai = yes
+        has_country_flag = usca_civil_war
         OR = {
             war_with = ELS
             war_with = HON
@@ -1121,7 +1122,6 @@ country_event = {
             war_with = COS
             war_with = LOS
         }
-        has_country_flag = usca_civil_war
         OR = {
             NOT = { total_amount_of_divisions = 1 }
             AND = {
@@ -1462,6 +1462,9 @@ country_event = {
         exists = yes
         war = no
         is_vassal = no
+        tag = GUA
+        year = 1840
+        NOT = { year = 1890 }
         is_disarmed = no
         NOT = { war_policy = pacifism }
         any_owned_province = { country_units_in_province = THIS }
@@ -1473,9 +1476,6 @@ country_event = {
             is_vassal = no
             part_of_sphere = no
         }
-        tag = GUA
-        year = 1840
-        NOT = { year = 1890 }
     }
 
     mean_time_to_happen = { days = 30 }

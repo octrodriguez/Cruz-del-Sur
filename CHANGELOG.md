@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.1 — Performance
+
+- `tools/optimize_triggers.py`: in 913 periodic (MTTH) event triggers across
+  121 files, cheap conditions (tag, flags, year, owns, region, simple tag ORs...)
+  now come first so the engine can discard most countries/provinces before
+  evaluating expensive scopes. Order-only change, verified condition by
+  condition. Re-run after upstream merges.
+
 ## 0.8.0 — Ministerio de Fomento
 
 - New decision **Ministerio de Fomento** for any civilized country that is not a

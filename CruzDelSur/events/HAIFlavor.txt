@@ -142,9 +142,9 @@ country_event = {
     trigger = {
         tag = DOM
         exists = yes
+        war = no
         2214 = { is_core = HAI owned_by = THIS }
         2216 = { is_core = HAI owned_by = THIS }
-        war = no
         NOT = { truce_with = HAI }
     }
 
@@ -190,11 +190,11 @@ country_event = {
         owns = 2214
         owns = 2216
         exists = yes
+        year = 1844
+        NOT = { year = 1870 }
         2214 = { is_core = HAI }
         2216 = { is_core = HAI }
-        year = 1844
         any_owned_province = { is_core = DOM average_militancy = 6 }
-        NOT = { year = 1870 }
     }
 
     mean_time_to_happen = { months = 8 }

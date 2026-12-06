@@ -12,9 +12,9 @@ country_event = {
     picture = "Socialism"
 
     trigger = {
+        civilized = yes
         NOT = { is_ideology_enabled = socialist  }
         OR = { year = 1860 AND = { year = 1848 has_global_flag = early_socialism } }
-        civilized = yes
         literacy = 0.4
         OR = {
             unemployment = 0.2
@@ -68,11 +68,11 @@ country_event = {
     picture = "Socialism"
 
     trigger = {
+        civilized = yes
         NOT = {
             is_ideology_enabled = communist
         }
         OR = { year = 1870 AND = { year = 1848 has_global_flag = early_socialism } }
-        civilized = yes
         literacy = 0.5
         OR = {
             planned_economy = 5
@@ -154,10 +154,10 @@ country_event = {
     picture = "AnarchoLiberals"
 
     trigger = {
-        NOT = { is_ideology_enabled = anarcho_liberal }
         NOT = { has_global_flag = anarcho_liberals_disabled }
         year = 1848
         civilized = yes
+        NOT = { is_ideology_enabled = anarcho_liberal }
         literacy = 0.6
         OR = {
             laissez_faire = 10
@@ -193,12 +193,13 @@ country_event = {
     picture = "Fascist"
 
     trigger = {
+        year = 1900
+        civilized = yes
         NOT = { is_ideology_enabled = fascist }
         OR = {
             great_wars_enabled = yes
             has_country_flag = dismantling_treaty
         }
-        year = 1900
         OR = {
             literacy = 0.65
             AND = {
@@ -207,7 +208,6 @@ country_event = {
                 revanchism = 0.2
             }
         }
-        civilized = yes
         OR = {
             interventionism = 20
             secularized = 20

@@ -316,6 +316,8 @@ country_event = {
     picture = "arab_revolt"
 
     trigger = {
+        owns = 906
+        year = 1900
         OR = {
                 tag = TUR
                 AND = {
@@ -326,8 +328,6 @@ country_event = {
                         civilized = yes
                 }
         }
-        owns = 906
-        year = 1900
         early_railroad = 1 #Railroad expansion was an important factor in revolt
     }
 

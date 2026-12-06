@@ -7,6 +7,10 @@ country_event = {
     picture = "danishgovernment"
 
     trigger = {
+        war = no
+        exists = SWH
+        year = 1848
+        NOT = { has_country_flag = annex_schleswig_holstein }
         OR = {
             tag = DEN
             AND = {
@@ -20,10 +24,6 @@ country_event = {
             government = prussian_constitutionalism
             government = hms_government
         }
-        war = no
-        exists = SWH
-        year = 1848
-        NOT = { has_country_flag = annex_schleswig_holstein }
         SWH = {
             owns = 370
             owns = 371
@@ -143,6 +143,10 @@ country_event = {
     picture = "tropper_1849"
 
     trigger = {
+        war = no
+        has_country_flag = annex_schleswig_holstein
+        owns = 369
+        owns = 371
         OR = {
             tag = DEN
             AND = {
@@ -151,10 +155,6 @@ country_event = {
                 owns = 2557
             }
         }
-        war = no
-        has_country_flag = annex_schleswig_holstein
-        owns = 369
-        owns = 371
     }
 
     fire_only_once = yes
@@ -262,6 +262,10 @@ country_event = {
     picture = "danishgovernment"
 
     trigger = {
+        war = no
+        exists = SWH
+        year = 1863
+        has_country_flag = schleswig_holstein_restored
         OR = {
             tag = DEN
             AND = {
@@ -274,10 +278,6 @@ country_event = {
             government = prussian_constitutionalism
             government = hms_government
         }
-        war = no
-        exists = SWH
-        year = 1863
-        has_country_flag = schleswig_holstein_restored
         SWH = {
             owns = 370
             owns = 371
@@ -419,11 +419,11 @@ country_event = {
         NOT = { tag = GER }
         primary_culture = north_german
         is_greater_power = yes
+        war = no
         OR = {
             nationalism_n_imperialism = 1
             tag = PRU
         }
-        war = no
         OR = {
             AND = {
                 owns = 370

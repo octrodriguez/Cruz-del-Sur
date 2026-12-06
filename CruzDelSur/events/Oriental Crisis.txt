@@ -13,9 +13,9 @@ country_event = {
 
     trigger = {
         tag = EGY
-        vassal_of = TUR
         year = 1837
         NOT = { has_country_flag = fate_of_egypt }
+        vassal_of = TUR
         NOT = { war_with = TUR }
     }
 
@@ -236,15 +236,15 @@ country_event = {
     trigger = {
         tag = TUR
         ai = yes
-        EGY = {
-            ai = no
-            is_vassal = no
-            war_with = THIS
-        }
         NOT = {
             has_global_flag = oriental_crisis
             has_global_flag = abandoned_holy_land
             has_global_flag = egypt_submitted_to_ottomans
+        }
+        EGY = {
+            ai = no
+            is_vassal = no
+            war_with = THIS
         }
     }
 
@@ -408,10 +408,10 @@ country_event = {
         tag = TUR
         war = no
         has_global_flag = oriental_crisis
-        is_our_vassal = EGY
         NOT = { has_country_flag = egypt_rule_restored }
         NOT = { has_country_flag = egypt_restricted }
         NOT = { has_country_flag = egypt_limited_rule_agreed }
+        is_our_vassal = EGY
     }
 
     mean_time_to_happen = {
@@ -746,8 +746,8 @@ country_event = {
 
     trigger = {
         is_greater_power = yes
-        capital_scope = { continent = europe }
         has_global_flag = oriental_crisis
+        capital_scope = { continent = europe }
         TUR = { war_with = EGY }
         OR = {
             alliance_with = TUR
@@ -921,6 +921,10 @@ country_event = {
 
     trigger = {
         tag = EGY
+        NOT = {
+            year = 1860
+            has_global_flag = egypt_submitted_to_ottomans
+        }
         OR = {
             war_with = TUR
             AND = {
@@ -949,10 +953,6 @@ country_event = {
                 }
             }
             national_provinces_occupied = 0.30
-        }
-        NOT = {
-            year = 1860
-            has_global_flag = egypt_submitted_to_ottomans
         }
     }
 
@@ -1188,8 +1188,8 @@ country_event = {
 
     trigger = {
         is_greater_power = yes
-        capital_scope = { continent = europe }
         has_global_flag = oriental_crisis
+        capital_scope = { continent = europe }
         TUR = { war_with = EGY }
         OR = {
             alliance_with = EGY

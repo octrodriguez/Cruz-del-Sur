@@ -483,8 +483,8 @@ country_event = {
     trigger = {
         has_global_flag = taiping_has_happened
         tag = QNG
-        NOT = { exists = TPG }
         NOT = { has_global_flag = taiping_has_been_defeated }
+        NOT = { exists = TPG }
     }
 
     mean_time_to_happen = { days = 1 }
@@ -824,8 +824,8 @@ country_event = {
     trigger = {
         has_global_flag = taiping_has_happened
         tag = TPG
-        NOT = { exists = QNG }
         NOT = { has_global_flag = taiping_victorious }
+        NOT = { exists = QNG }
     }
 
     mean_time_to_happen = {
@@ -948,15 +948,15 @@ country_event = {
     picture = "shortage_of_women"
 
     trigger = {
-        OR = {
-            tag = QNG
-            tag = TPG
-        }
         NOT = {
             has_country_modifier = the_female_shortage
             has_global_flag = taiping_has_happened
         }
         year = 1840
+        OR = {
+            tag = QNG
+            tag = TPG
+        }
     }
 
     mean_time_to_happen = {
@@ -980,13 +980,7 @@ province_event = {
     desc = "EVTDESC160012"
 
     trigger = {
-        owner = {
-            has_country_flag = heavenly_kingdom
-            tag = QNG
-        }
         is_core = CHI
-        controlled_by = QNG
-        any_neighbor_province = { is_core = TPG }
         NOT = {
             is_core = QNG
             is_core = TPG
@@ -994,6 +988,12 @@ province_event = {
             has_province_modifier = christian_repression
             has_global_flag = taiping_has_happened
         }
+        owner = {
+            has_country_flag = heavenly_kingdom
+            tag = QNG
+        }
+        controlled_by = QNG
+        any_neighbor_province = { is_core = TPG }
     }
 
     mean_time_to_happen = {
@@ -1093,19 +1093,19 @@ province_event = {
     desc = "EVTDESC160013"
 
     trigger = {
-        owner = {
-            has_country_flag = heavenly_kingdom
-            tag = QNG
-        }
         is_core = CHI
-        controlled_by = QNG
-        any_neighbor_province = { is_core = TPG }
         NOT = {
             is_core = QNG
             is_core = TPG
             has_province_modifier = anti_manchu_sentiment
             has_global_flag = taiping_has_happened
         }
+        owner = {
+            has_country_flag = heavenly_kingdom
+            tag = QNG
+        }
+        controlled_by = QNG
+        any_neighbor_province = { is_core = TPG }
     }
 
     mean_time_to_happen = {
@@ -1306,8 +1306,8 @@ province_event = {
     desc = "EVTDESC160017"
 
     trigger = {
-        owner = { tag = QNG }
         is_core = TPG
+        owner = { tag = QNG }
         NOT = {
             has_global_flag = taiping_has_happened
             average_militancy = 6
@@ -1379,6 +1379,7 @@ province_event = {
     desc = "EVTDESC160020"
 
     trigger = {
+        is_core = CHI
         owner = {
             tag = QNG
             has_country_flag = heavenly_kingdom
@@ -1395,7 +1396,6 @@ province_event = {
             region = CHI_1572
             region = CHI_1559
         }
-        is_core = CHI
         is_primary_culture = no
         average_consciousness = 4
         any_neighbor_province = { is_core = TPG }
@@ -1755,8 +1755,8 @@ country_event = {
 
     trigger = {
         NOT = { tag = KMT }
-        is_culture_group = east_asian
         war = yes
+        is_culture_group = east_asian
         1485 = {
             is_capital = no
             owned_by = THIS

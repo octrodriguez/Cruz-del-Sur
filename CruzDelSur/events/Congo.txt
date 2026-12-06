@@ -222,11 +222,11 @@ country_event = {
 
     trigger = {
         has_country_flag = zaire_master
+        NOT = { has_global_flag = congo_free_state_over }
         CNG = {
             exists = yes
             vassal_of = THIS
         }
-        NOT = { has_global_flag = congo_free_state_over }
     }
 
     mean_time_to_happen = {
@@ -427,14 +427,14 @@ country_event = {
 
     trigger = {
         has_country_flag = historical_congo
+        NOT = { has_country_modifier = the_congo_reform_association }
+        NOT = { has_country_flag = civilizing_congo }
+        NOT = { has_global_flag = congo_free_state_over }
         CNG = {
             exists = yes
             vassal_of = THIS
             NOT = { has_country_modifier = philantropic_work }
         }
-        NOT = { has_country_modifier = the_congo_reform_association }
-        NOT = { has_country_flag = civilizing_congo }
-        NOT = { has_global_flag = congo_free_state_over }
         NOT = { check_variable = { which = exploited_congo value = 7.99 } }
         NOT = { check_variable = { which = philantropic_congo value = 7.99 } }
         NOT = { check_variable = { which = congo_destiny value = 5.99 } }
@@ -614,13 +614,13 @@ country_event = {
     trigger = {
         has_country_flag = historical_congo
         NOT = { has_global_flag = congo_free_state_over }
+        NOT = { has_country_modifier = the_congo_reform_association }
         CNG = {
             NOT = { has_country_flag = philantropic_congo }
             exists = yes
             vassal_of = THIS
             NOT = { has_country_modifier = philantropic_work }
         }
-        NOT = { has_country_modifier = the_congo_reform_association }
         check_variable = { which = exploited_congo value = 7.99 }
     }
 
@@ -714,13 +714,13 @@ country_event = {
     trigger = {
         has_country_flag = historical_congo
         NOT = { has_global_flag = congo_free_state_over }
+        NOT = { has_country_modifier = the_congo_reform_association }
         CNG = {
             NOT = { has_country_flag = philantropic_congo }
             exists = yes
             vassal_of = THIS
             NOT = { has_country_modifier = philantropic_work }
         }
-        NOT = { has_country_modifier = the_congo_reform_association }
         NOT = { check_variable = { which = exploited_congo value = 7.99 } }
         NOT = { check_variable = { which = philantropic_congo value = 7.99 } }
         check_variable = { which = congo_destiny value = 5.99 }
@@ -768,13 +768,13 @@ country_event = {
         NOT = { has_global_flag = historical_congo }
         NOT = { has_country_flag = historical_congo }
         NOT = { has_country_flag = zaire_master }
+        NOT = { has_country_modifier = the_congo_reform_association }
         CNG = {
             NOT = { has_country_flag = philantropic_congo }
             exists = yes
             vassal_of = THIS
             NOT = { has_country_modifier = philantropic_work }
         }
-        NOT = { has_country_modifier = the_congo_reform_association }
         check_variable = { which = philantropic_congo value = 7.99 }
     }
 
@@ -812,11 +812,11 @@ country_event = {
     picture = "congo_station"
 
     trigger = {
+        NOT = { has_global_flag = congo_free_state_over }
         OR = {
             has_country_flag = historical_congo
             has_country_flag = zaire_master
         }
-        NOT = { has_global_flag = congo_free_state_over }
         NOT = {
             government = absolute_monarchy
             government = prussian_constitutionalism
@@ -995,11 +995,11 @@ country_event = {
 
     trigger = {
         war = no
-        any_owned_province = { is_core = CNG }
         NOT = {
             has_country_flag = zaire_master
             year = 1900
         }
+        any_owned_province = { is_core = CNG }
         any_neighbor_country = {
             war = no
             OR = {

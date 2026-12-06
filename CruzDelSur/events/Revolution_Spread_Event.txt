@@ -13,8 +13,8 @@ country_event = {
 
     trigger = {
         war = no
-        money = 20000
         government = proletarian_dictatorship
+        money = 20000
         any_neighbor_country = {
             NOT = {
                 government = proletarian_dictatorship
@@ -145,8 +145,8 @@ country_event = {
 
     trigger = {
         war = no
-        money = 20000
         government = fascist_dictatorship
+        money = 20000
         any_neighbor_country = {
             NOT = {
                 government = fascist_dictatorship
@@ -279,8 +279,8 @@ country_event = {
 
     trigger = {
         war = no
-        money = 20000
         government = bourgeois_dictatorship
+        money = 20000
         any_neighbor_country = {
             NOT = {
                 government = bourgeois_dictatorship

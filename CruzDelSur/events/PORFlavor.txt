@@ -13,14 +13,14 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
-        OR = { tag = POR tag = UPB }
         government = hms_government
         has_global_flag = liberal_revolution_somewhere
-        NOT = { ruling_party_ideology = reactionary }
         NOT = {
             has_country_flag = liberal_revolution_in_progress
             has_country_modifier = springtime_of_nations
         }
+        OR = { tag = POR tag = UPB }
+        NOT = { ruling_party_ideology = reactionary }
     }
 
     mean_time_to_happen = {
@@ -77,17 +77,17 @@ province_event = {
     desc = "EVTDESC97001"
 
     trigger = {
+        is_capital = no
+        is_colonial = no
+        is_core = POR
+        NOT = { has_province_modifier = peasant_revolt }
         owner = {
             OR = { tag = POR tag = UPB }
             has_country_flag = maria_de_fonte_revolution
             government = hms_government
             NOT = { ruling_party_ideology = reactionary }
         }
-        is_capital = no
-        is_colonial = no
-        is_core = POR
         is_overseas = no
-        NOT = { has_province_modifier = peasant_revolt }
         any_neighbor_province = { has_province_modifier = peasant_revolt }
     }
 
@@ -120,8 +120,8 @@ country_event = {
     picture = "administration"
 
     trigger = {
-        OR = { tag = POR tag = UPB }
         has_country_flag = maria_de_fonte_revolution
+        OR = { tag = POR tag = UPB }
     }
 
     mean_time_to_happen = {
@@ -173,10 +173,10 @@ country_event = {
     picture = "Lola"
 
     trigger = {
-        OR = { tag = POR tag = UPB }
         has_country_flag = maria_de_fonte_revolution
-        any_owned_province = { has_province_modifier = peasant_revolt }
         government = hms_government
+        OR = { tag = POR tag = UPB }
+        any_owned_province = { has_province_modifier = peasant_revolt }
         NOT = { ruling_party_ideology = reactionary }
     }
 
@@ -719,14 +719,14 @@ country_event = {
     trigger = {
         tag = POR
         year = 1905
+        NOT = {
+            has_country_flag = regicide_king_carlos
+            year = 1915
+        }
         OR = {
             government = hms_government
             government = prussian_constitutionalism
             government = absolute_monarchy
-        }
-        NOT = {
-            has_country_flag = regicide_king_carlos
-            year = 1915
         }
     }
 
@@ -947,11 +947,11 @@ country_event = {
     picture = "portuguese_africa_company"
 
     trigger = {
-        OR = { tag = POR tag = UPB }
         year = 1847
+        NOT = { has_country_flag = reconquest_of_lourenco_marques }
+        OR = { tag = POR tag = UPB }
         2049 = { owner = { civilized = no ai = yes war = no } }
         2050 = { owner = { civilized = no ai = yes war = no } }
-        NOT = { has_country_flag = reconquest_of_lourenco_marques }
     }
 
     mean_time_to_happen = { months = 12 }

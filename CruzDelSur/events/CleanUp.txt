@@ -568,6 +568,7 @@ country_event = {
     picture = "senate_debate"
 
     trigger = {
+        civilized = yes
         OR = {
             government = proletarian_dictatorship
             government = presidential_dictatorship
@@ -575,7 +576,6 @@ country_event = {
             government = fascist_dictatorship
             government = theocracy
         }
-        civilized = yes
         NOT = { vote_franschise = none_voting }
         NOT = { political_parties = underground_parties }
         NOT = { upper_house_composition = party_appointed }
@@ -724,11 +724,11 @@ country_event = {
     picture = "Monarchy"
 
     trigger = {
+        civilized = yes
         OR = {
             government = hms_government
             government = prussian_constitutionalism
         }
-        civilized = yes
         vote_franschise = none_voting
     }
 
@@ -869,8 +869,8 @@ country_event = {
 
     trigger = {
         government = absolute_monarchy
-        NOT = { vote_franschise = none_voting }
         civilized = yes
+        NOT = { vote_franschise = none_voting }
     }
 
     mean_time_to_happen = {
@@ -1011,11 +1011,11 @@ country_event = {
 
     trigger = {
         government = prussian_constitutionalism
+        civilized = yes
         OR = {
             political_parties = secret_ballots
             political_parties = non_secret_ballots
         }
-        civilized = yes
         OR = {
             vote_franschise = universal_weighted_voting
             vote_franschise = universal_voting
@@ -1160,6 +1160,7 @@ country_event = {
 
     trigger = {
         government = democracy
+        civilized = yes
         vote_franschise = none_voting
         OR = {
             ruling_party_ideology = conservative
@@ -1167,7 +1168,6 @@ country_event = {
             ruling_party_ideology = liberal
             ruling_party_ideology = socialist
         }
-        civilized = yes
     }
 
     mean_time_to_happen = {
@@ -1307,9 +1307,9 @@ country_event = {
 
     trigger = {
         government = democracy
+        civilized = yes
         vote_franschise = none_voting
         ruling_party_ideology = anarcho_liberal
-        civilized = yes
     }
 
     mean_time_to_happen = {
@@ -1449,9 +1449,9 @@ country_event = {
 
     trigger = {
         government = democracy
+        civilized = yes
         vote_franschise = none_voting
         ruling_party_ideology = communist
-        civilized = yes
     }
 
     mean_time_to_happen = {
@@ -1591,9 +1591,9 @@ country_event = {
 
     trigger = {
         government = democracy
+        civilized = yes
         vote_franschise = none_voting
         ruling_party_ideology = fascist
-        civilized = yes
     }
 
     mean_time_to_happen = {
@@ -1731,6 +1731,20 @@ country_event = {
     trigger = {
         ai = yes
         war = no
+        NOT = {
+            tag = KUK
+            tag = AUS
+            tag = DNB
+            tag = CSA
+            tag = DES
+            tag = FSA
+            tag = UIL
+            tag = UNB
+            tag = UBD
+            tag = INO
+            tag = IRE
+        }
+        NOT = { has_country_flag = post_colonial_country }
         part_of_sphere = yes
         sphere_owner = {
             is_greater_power = yes
@@ -1758,20 +1772,6 @@ country_event = {
             has_country_flag = usstatehood_we_have_applied
             USA = { ai = yes }
         }
-        NOT = {
-            tag = KUK
-            tag = AUS
-            tag = DNB
-            tag = CSA
-            tag = DES
-            tag = FSA
-            tag = UIL
-            tag = UNB
-            tag = UBD
-            tag = INO
-            tag = IRE
-        }
-        NOT = { has_country_flag = post_colonial_country }
     }
 
     mean_time_to_happen = { months = 12 }

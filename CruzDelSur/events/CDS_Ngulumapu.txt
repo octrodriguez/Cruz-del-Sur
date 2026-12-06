@@ -108,8 +108,8 @@ country_event = {
     trigger = {
         tag = NGL
         has_country_flag = cds_factions_init
-        check_variable = { which = cds_nagche_power value = 7 }
         NOT = { has_country_modifier = cds_nagche_ascendant }
+        check_variable = { which = cds_nagche_power value = 7 }
     }
     mean_time_to_happen = { months = 1 }
 
@@ -130,8 +130,8 @@ country_event = {
     trigger = {
         tag = NGL
         has_country_flag = cds_factions_init
-        NOT = { check_variable = { which = cds_nagche_power value = 4 } }
         NOT = { has_country_modifier = cds_wenteche_ascendant }
+        NOT = { check_variable = { which = cds_nagche_power value = 4 } }
     }
     mean_time_to_happen = { months = 1 }
 

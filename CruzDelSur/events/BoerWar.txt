@@ -1418,14 +1418,14 @@ country_event = {
      picture = "greatpowers"
 
     trigger = {
+        ai = yes
+        war = no
         OR = {
             tag = TRN
             tag = ORA
             tag = NAL
         }
-        ai = yes
         SAF = { exists = yes }
-        war = no
         OR = {
             AND = {
                 in_sphere = ENG
@@ -1558,6 +1558,7 @@ country_event = {
     trigger = {
         war = no
         tag = ENG
+        year = 1897
         TRN = {
             OR = {
                 neighbour = THIS
@@ -1569,7 +1570,6 @@ country_event = {
             is_vassal = no
             war = no
         }
-        year = 1897
         NOT = {
             has_global_flag = first_boer_war
             exists = SAF
@@ -1917,11 +1917,11 @@ country_event = {
 
     trigger = {
         war = no
+        year = 1878
         OR = {
             tag = ENG
             tag = ENL
         }
-        year = 1878
         NOT = { exists = SAF }
         ZUL = {
             neighbour = THIS
@@ -2002,11 +2002,11 @@ country_event = {
     picture = "zulu"
 
     trigger = {
+        is_greater_power = yes
         OR = {
             tag = ENG
             tag = ENL
         }
-        is_greater_power = yes
         neighbour = XHO
         NOT = {
             war_with = XHO
@@ -2061,11 +2061,11 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
+        is_greater_power = yes
         OR = {
             tag = ENG
             tag = ENL
         }
-        is_greater_power = yes
         neighbour = XHO
         OR = {
             check_variable = {
@@ -2141,10 +2141,10 @@ country_event = {
         is_greater_power = yes
         owns = 2088
         owns = 2087
-        2083 = { empty = yes }
         year = 1878
-        revolution_n_counterrevolution  = 1
         NOT = { has_country_flag = walvis_bay }
+        2083 = { empty = yes }
+        revolution_n_counterrevolution  = 1
     }
 
     mean_time_to_happen = { months = 6 }
@@ -2184,13 +2184,13 @@ country_event = {
         war = no
         owns = 2087
         year = 1840
+        NOT = { has_country_flag = no_more_north_cape }
         OR = {
             2092 = { empty = yes } #Beaufort
             2093 = { empty = yes } #Calvinia
             2558 = { empty = yes } #De Aar
             2088 = { empty = yes } #Springbok
         }
-        NOT = { has_country_flag = no_more_north_cape }
         OR = {
             ai = no
             money = 10000
@@ -2287,6 +2287,8 @@ country_event = {
     picture = "diamonds_in_kimberley"
 
     trigger = {
+        year = 1864
+        civilized = yes
         OR = {
             owns = 2558
             AND = {
@@ -2294,8 +2296,6 @@ country_event = {
                 owns = 2101
             }
         }
-        year = 1864
-        civilized = yes
         2094 = {
             empty = yes
             NOT = { trade_goods = precious_goods }

@@ -13,11 +13,11 @@ country_event = {
 
     trigger = {
         civilized = yes
+        year = 1900
         OR = {
             revolution_n_counterrevolution = 1
             any_neighbor_country = { has_country_flag = arab_revolt }
         }
-        year = 1900
         NOT = {
             AND = {
                 has_country_modifier = ottomanism_reform
@@ -300,8 +300,8 @@ country_event = {
 
     trigger = {
         is_vassal = yes
-        is_culture_group = arab
         NOT = { has_country_flag = arab_revolt }
+        is_culture_group = arab
         any_neighbor_country = {
             has_country_flag = arab_revolt
         }
@@ -418,6 +418,7 @@ province_event = {
     desc = "EVTDESC96106"
 
     trigger = {
+        NOT = { has_province_modifier = nationalist_agitation }
         owner = {
             has_country_flag = arab_revolt
             NOT = { has_country_flag = arab_revolt_ended }
@@ -428,7 +429,6 @@ province_event = {
         }
 
         controlled_by = THIS
-        NOT = { has_province_modifier = nationalist_agitation }
         any_core = {
             OR = {
                 primary_culture = mashriqi
@@ -534,6 +534,9 @@ country_event = {
     picture = "arab_revolt"
     fire_only_once = yes
     trigger = {
+        owns = 1159
+        has_global_flag = house_of_saud_exiled
+        has_global_flag = arab_revolt_has_begun
         OR = {
             tag = HAL
             tag = HDJ
@@ -542,10 +545,7 @@ country_event = {
             owned_by = THIS
             NOT = { units_in_province = 1 }
         }
-        owns = 1159
         NOT = { exists = ARA }
-        has_global_flag = house_of_saud_exiled
-        has_global_flag = arab_revolt_has_begun
     }
 
     mean_time_to_happen = {

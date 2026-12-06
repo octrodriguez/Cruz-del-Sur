@@ -11,12 +11,12 @@ country_event = {
     picture = "sepoy"
 
     trigger = {
+        NOT = { has_global_flag = eic_spawned }
+        year = 1857
         OR = {
             tag = ENG
             tag = ENL
         }
-        NOT = { has_global_flag = eic_spawned }
-        year = 1857
         OR = {
             owns = 1236 #Delhi
             owns = 1251 #Calcutta

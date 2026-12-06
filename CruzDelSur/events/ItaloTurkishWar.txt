@@ -11,13 +11,13 @@ country_event = {
         tag = ITA
         is_vassal = no
         war = no
+        owns = 749
         is_disarmed = no
         OR = {
             military_directionism = 1
             mass_politics = 1
             year = 1910
         }
-        owns = 749
         OR = {
             war_policy = jingoism
             war_policy = pro_military

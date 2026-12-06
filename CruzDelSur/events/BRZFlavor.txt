@@ -7,13 +7,14 @@ country_event = {
     news_desc_short = "EVTDESC46300_NEWS_SHORT"
 
     trigger = {
-        OR = { tag = BRZ tag = UPB }
         year = 1864
-        romanticism = 1 #has romanticism tech
-        slavery = yes_slavery
         NOT = {
             year = 1872
         }
+        OR = { tag = BRZ tag = UPB }
+        romanticism = 1
+        #has romanticism tech
+        slavery = yes_slavery
     }
 
     fire_only_once = yes
@@ -62,11 +63,11 @@ country_event = {
     news_desc_short = "EVTDESC46301_NEWS_SHORT"
 
     trigger = {
-        OR = { tag = BRZ tag = UPB }
         year = 1895
         NOT = {
             year = 1910
         }
+        OR = { tag = BRZ tag = UPB }
     }
 
     fire_only_once = yes
@@ -108,17 +109,18 @@ province_event = {
     news_desc_short = "EVTDESC46302_NEWS_SHORT"
 
     trigger = {
-        province_id = 2436 #Bahia
-        OR = { tag = BRZ tag = UPB } 
+        province_id = 2436 
         year = 1837
+        NOT = {
+            year = 1840
+        }
+        #Bahia
+        OR = { tag = BRZ tag = UPB }
         owner = { OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
                 }
             }
-        NOT = {
-            year = 1840
-        }
     }
 
     fire_only_once = yes
@@ -163,10 +165,10 @@ country_event = {
         tag = BRZ
         month = 3
         year = 1930
+        government = democracy
         NOT = {
             month = 11
         }
-        government = democracy
         average_militancy = 3
     }
 
@@ -252,7 +254,9 @@ country_event = {
     picture = "DPII"
 
     trigger = {
-		tag = BRZ 
+		tag = BRZ
+        has_country_flag = coronation_of_pedro
+		has_country_modifier = dom_pedro_ii 
 		slavery = no_slavery
 		any_owned_province = {
 			is_capital = yes
@@ -274,8 +278,6 @@ country_event = {
             government = prussian_constitutionalism
             government = hms_government
         }
-        has_country_flag = coronation_of_pedro
-		has_country_modifier = dom_pedro_ii
     }
 
     mean_time_to_happen = { months = 24 }
@@ -348,8 +350,8 @@ country_event = {
     picture = "juiz_de_fora"
 
     trigger = {
-        OR = { tag = BRZ tag = UPB }
         year = 1860
+        OR = { tag = BRZ tag = UPB }
     }
 
     mean_time_to_happen = { months = 12 }
@@ -373,13 +375,13 @@ country_event = {
     picture = "BRZ_pedro_coronation"
 
     trigger = {
-        tag = BRZ 
+        tag = BRZ
+        year = 1840 
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
         }
-        year = 1840
     }
 
     mean_time_to_happen = { months = 12 }
@@ -403,10 +405,10 @@ country_event = {
     picture = "BRZ_pedro_death"
 
     trigger = {
-        OR = { tag = BRZ tag = UPB }
         has_country_flag = coronation_of_pedro
 		has_country_modifier = dom_pedro_ii 
         year = 1891
+        OR = { tag = BRZ tag = UPB }
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
@@ -461,8 +463,10 @@ country_event = {
     picture = "cabanagem"
 
     trigger = {
-        OR = { tag = BRZ tag = UPB }
         owns = 2410
+        year = 1836
+        NOT = { year = 1840 }
+        OR = { tag = BRZ tag = UPB }
         NOT = { upper_house_composition = state_equal_weight }
         NOT = { upper_house_composition = population_equal_weight }
         any_owned_province = {
@@ -475,8 +479,6 @@ country_event = {
                 }
             }
         }
-        year = 1836
-        NOT = { year = 1840 }
     }
 
     fire_only_once = yes
@@ -520,9 +522,11 @@ country_event = {
     picture = "balaiada"
 
     trigger = {
-        owns = 2425 #Chapada
-        OR = { tag = BRZ tag = UPB }
+        owns = 2425
         year = 1838
+        NOT = { year = 1842 }
+        #Chapada
+        OR = { tag = BRZ tag = UPB }
         any_owned_province = {
             OR = {
                 province_id = 2425
@@ -542,7 +546,6 @@ country_event = {
             ruling_party_ideology = conservative
             ruling_party_ideology = reactionary
         }
-        NOT = { year = 1842 }
     }
 
     fire_only_once = yes

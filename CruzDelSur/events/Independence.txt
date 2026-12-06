@@ -1574,8 +1574,8 @@ country_event = {
     trigger = {
         tag = TUR
         war = no
-        TUN = { vassal_of = TUR }
         NOT = { has_country_flag = tunisia_independence_denied }
+        TUN = { vassal_of = TUR }
         OR = {
             year = 1881
             AND = {
@@ -2853,12 +2853,12 @@ country_event = {
     trigger = {
         war = no
         tag = SWE
+        year = 1880
         any_state = {
             any_owned_province = { is_core = NOR }
             average_militancy = 2
         }
         average_consciousness = 6
-        year = 1880
         revolution_n_counterrevolution = 1
         is_possible_vassal = NOR
         NOT = {
@@ -2959,15 +2959,15 @@ country_event = {
     trigger = {
         war = no
         tag = SWE
+        year = 1910
+        has_country_flag = norway_asks_for_indepenedence
         any_state = {
             any_owned_province = { is_core = NOR }
             average_militancy = 3
         }
         average_consciousness = 7
-        year = 1910
         revolution_n_counterrevolution = 1
         is_possible_vassal = NOR
-        has_country_flag = norway_asks_for_indepenedence
         NOT = {
             exists = NOR
             has_country_flag = norway_demands_independence
@@ -3069,6 +3069,7 @@ country_event = {
 
     trigger = {
         war = no
+        year = 1900
         NOT = {
             exists = FIN
             has_country_flag = finnish_independence
@@ -3077,7 +3078,6 @@ country_event = {
         is_possible_vassal = FIN
         revolution_n_counterrevolution = 1
         average_consciousness = 5
-        year = 1900
         OR = {
             AND = {
                 NOT = { accepted_culture = finnish }

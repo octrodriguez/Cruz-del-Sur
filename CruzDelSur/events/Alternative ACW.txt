@@ -18,13 +18,13 @@ country_event = {
     trigger = {
         tag = USA
         year = 1865
+        has_country_flag = john_browns_raid
+        has_country_flag = dred_scott_decision
         NOT = { exists = CSA }
         OR = {
             slavery = yes_slavery
             slavery = freedom_of_womb
         }
-        has_country_flag = john_browns_raid
-        has_country_flag = dred_scott_decision
         NOT = {
             exists = CSA
             upper_house_composition = population_equal_weight
@@ -201,11 +201,11 @@ country_event = {
     trigger = {
         tag = USA
         year = 1865
+        has_country_flag = john_browns_raid
+        has_country_flag = dred_scott_decision
         NOT = { exists = CSA }
         slavery = yes_slavery
         upper_house_composition = population_equal_weight
-        has_country_flag = john_browns_raid
-        has_country_flag = dred_scott_decision
         NOT = {
             exists = CSA
             has_global_flag = american_civil_war_has_happened
@@ -486,14 +486,14 @@ country_event = {
 
     trigger = {
         tag = USA
-        slavery = yes_slavery
         has_country_flag = second_constitutional_convention
+        NOT = {
+            has_global_flag = american_civil_war_has_happened
+        }
+        slavery = yes_slavery
         check_variable = {
             which = FSA_states
             value = 5
-        }
-        NOT = {
-            has_global_flag = american_civil_war_has_happened
         }
     }
 

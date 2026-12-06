@@ -129,7 +129,12 @@ country_event = {
     picture = "conquest_of_the_desert"
 
     fire_only_once = yes
-    trigger = { OR = { tag = ARG tag = ARC tag = LPL } owns = 2353 owns = 2395 owns = 2393 owns = 2382 }
+    trigger = {
+        owns = 2353
+        owns = 2395
+        owns = 2393
+        owns = 2382
+        OR = { tag = ARG tag = ARC tag = LPL } }
     mean_time_to_happen = { months = 3 }
     immediate = { 2353 = { add_core = THIS } 2395 = { add_core = THIS } 2393 = { add_core = THIS } 2382 = { add_core = THIS } }
 

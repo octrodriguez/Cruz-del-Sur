@@ -8,7 +8,10 @@ country_event = {
     picture = "argentina_chile_border_treaty"
 
     fire_only_once = yes
-    trigger = { OR = { tag = ARG tag = ARC tag = LPL } year = 1864 NOT = { year = 1870 } }
+    trigger = {
+        year = 1864
+        NOT = { year = 1870 }
+        OR = { tag = ARG tag = ARC tag = LPL } }
     mean_time_to_happen = { months = 12 }
 
     option = {
@@ -88,7 +91,12 @@ country_event = {
     picture = "argentina_chile_border_treaty"
 
     fire_only_once = yes
-    trigger = { tag = CHL has_country_flag = cds_pat_tension ARG = { exists = yes } year = 1876 NOT = { year = 1881 } }
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_pat_tension
+        year = 1876
+        NOT = { year = 1881 }
+        ARG = { exists = yes } }
     mean_time_to_happen = { months = 12 }
 
     option = {
@@ -116,10 +124,10 @@ country_event = {
     fire_only_once = yes
     trigger = {
         tag = CHL
-        ARG = { exists = yes }
         year = 1879
         NOT = { year = 1886 }
         NOT = { has_country_flag = cds_patagonia_resolved }
+        ARG = { exists = yes }
         OR = { war_with = PEU war_with = BOL }
     }
     mean_time_to_happen = { months = 6 }
@@ -158,10 +166,10 @@ country_event = {
     fire_only_once = yes
     trigger = {
         tag = CHL
-        ARG = { exists = yes }
         year = 1879
         NOT = { year = 1890 }
         NOT = { has_country_flag = cds_patagonia_resolved }
+        ARG = { exists = yes }
         NOT = { war_with = PEU }
         NOT = { war_with = BOL }
     }
@@ -233,7 +241,12 @@ country_event = {
     picture = "argentina_chile_border_treaty"
 
     fire_only_once = yes
-    trigger = { tag = CHL owns = 2578 PEU = { exists = yes } year = 1883 NOT = { has_country_flag = cds_tacna_resolved } }
+    trigger = {
+        tag = CHL
+        owns = 2578
+        year = 1883
+        NOT = { has_country_flag = cds_tacna_resolved }
+        PEU = { exists = yes } }
     mean_time_to_happen = { months = 1 }
 
     option = {

@@ -7,19 +7,19 @@ country_event = {
     news_desc_short = "EVTDESC46600_NEWS_SHORT"
 
     trigger = {
-        OR = {
-            tag = ARG
-            tag = ARC
-            tag = LPL
-        }
         year = 1851
         NOT = {
             year = 1855
             has_country_flag = Alberdi
         }
         war = no
-        is_ideology_enabled = anarcho_liberal
-        government = democracy #only fire if ARG is a republic
+        government = democracy
+        OR = {
+            tag = ARG
+            tag = ARC
+            tag = LPL
+        }
+        is_ideology_enabled = anarcho_liberal #only fire if ARG is a republic
     }
 
     mean_time_to_happen =  {
@@ -104,15 +104,15 @@ country_event = {
     news_desc_short = "EVTDESC46601_NEWS_SHORT"
 
     trigger = {
-        OR = {
-            tag = ARG
-            tag = ARC
-            tag = LPL
-        }
         year = 1844
         NOT = {
             year = 1850
             has_global_flag = Facundo
+        }
+        OR = {
+            tag = ARG
+            tag = ARC
+            tag = LPL
         }
         OR = {
             government = presidential_dictatorship  #book is reaction against strong-man rule
@@ -230,6 +230,7 @@ country_event = {
     picture = "conquest_of_the_desert"
 
     trigger = {
+        has_country_flag = conquest_of_the_desert
         OR = {
             tag = ARG
             tag = ARC
@@ -249,7 +250,6 @@ country_event = {
             2399 = { empty = yes }
             2400 = { empty = yes }
         }
-        has_country_flag = conquest_of_the_desert
     }
 
     mean_time_to_happen = {
@@ -434,6 +434,11 @@ province_event = {
 
     trigger = {
         OR = {
+            has_country_flag = conquest_of_the_desert
+            has_country_flag = occupation_of_araucania
+            has_country_flag = conquest_of_the_chaco
+        }
+        OR = {
             region = CHL_2332
             region = ARG_2398
             region = ARG_2391
@@ -446,11 +451,6 @@ province_event = {
             province_id = 2393
             province_id = 2395
             is_core = PTG
-        }
-        OR = {
-            has_country_flag = conquest_of_the_desert
-            has_country_flag = occupation_of_araucania
-            has_country_flag = conquest_of_the_chaco
         }
         NOT = { life_rating = 19 }
     }

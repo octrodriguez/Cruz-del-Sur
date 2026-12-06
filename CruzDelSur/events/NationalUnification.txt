@@ -723,8 +723,8 @@ country_event = {
         war = no
         NOT = { tag = UBD }
         has_country_flag = crown_from_the_gutter
-        is_culture_group = germanic
         is_greater_power = yes
+        is_culture_group = germanic
         OR = {
             AND = {
                 tag = NGF
@@ -1128,9 +1128,15 @@ country_event = {
     picture = "Celebration"
 
     trigger = {
-        is_culture_group = south_slavic
         war = no
         is_vassal = no
+        NOT = {
+            tag = BUL
+            tag = ALB
+            has_global_flag = yugoslavia_formed
+            has_country_flag = refused_yugoslavia_final
+        }
+        is_culture_group = south_slavic
         is_disarmed = no
         NOT = { government = theocracy }
         OR = {
@@ -1144,12 +1150,6 @@ country_event = {
             is_greater_power = yes
         }
         NOT = { exists = YUG }
-        NOT = {
-            tag = BUL
-            tag = ALB
-            has_global_flag = yugoslavia_formed
-            has_country_flag = refused_yugoslavia_final
-        }
         OR = {
             any_owned_province = {
                 NOT = { is_core = THIS }
@@ -1606,6 +1606,12 @@ country_event = {
     trigger = {
         ai = yes
         war = no
+        NOT = {
+            has_country_flag = does_not_want_to_unify
+            has_country_flag = post_colonial_country
+            tag = ALB
+            tag = BUL
+        }
         part_of_sphere = yes
         is_culture_group = south_slavic
         sphere_owner = {
@@ -1629,12 +1635,6 @@ country_event = {
                 is_vassal = yes
                 sphere_owner = { is_our_vassal = THIS }
             }
-        }
-        NOT = {
-            has_country_flag = does_not_want_to_unify
-            has_country_flag = post_colonial_country
-            tag = ALB
-            tag = BUL
         }
     }
 

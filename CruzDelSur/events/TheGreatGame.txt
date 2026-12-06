@@ -10,8 +10,8 @@ country_event = {
 
     trigger = {
         tag = ENG
-        is_disarmed = no
         is_greater_power = yes
+        is_disarmed = no
         RUS = { is_greater_power = yes }
         OR = {
             government = absolute_monarchy
@@ -432,8 +432,8 @@ country_event = {
 
     trigger = {
         tag = RUS
-        is_disarmed = no
         is_greater_power = yes
+        is_disarmed = no
         ENG = { is_greater_power = yes }
         OR = {
             government = absolute_monarchy
@@ -892,6 +892,13 @@ country_event = {
     picture = "rebellion"
 
     trigger = {
+        war = no
+        civilized = no
+        is_vassal = no
+        NOT = {
+            has_global_flag = british_dismantled
+            has_country_modifier = border_incident
+        }
         OR = {
             tag = SIN
             tag = KAL
@@ -909,16 +916,9 @@ country_event = {
                 has_country_flag = ranjit_singh_dead
             }
         }
-        war = no
-        civilized = no
-        is_vassal = no
 
         ENG = { is_greater_power = yes }
         RUS = { is_greater_power = yes }
-        NOT = {
-            has_global_flag = british_dismantled
-            has_country_modifier = border_incident
-        }
         OR = {
             neighbour = ENG
             neighbour = RUS
@@ -1197,9 +1197,10 @@ country_event = {
     picture = "Rebellion"
 
     trigger = {
-        vassal_of = RUS
         ai = yes
         civilized = no
+        NOT = { has_country_flag = no_russian_doctrine }
+        vassal_of = RUS
         OR = {
             primary_culture = uzbek
             primary_culture = kirgiz
@@ -1207,7 +1208,6 @@ country_event = {
             primary_culture = tajik
             primary_culture = kazak
         }
-        NOT = { has_country_flag = no_russian_doctrine }
         overlord = {
             is_disarmed = no
             has_recently_lost_war = no

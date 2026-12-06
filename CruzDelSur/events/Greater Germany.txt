@@ -21,14 +21,14 @@ country_event = {
     major = yes
 
     trigger = {
+        is_greater_power = yes
+        war = no
         OR = {
             tag = AUS
             tag = KUK
         }
         prestige = 45
         nationalism_n_imperialism = 1
-        is_greater_power = yes
-        war = no
         GER = {
             all_core = {
                 OR = {
@@ -564,13 +564,14 @@ country_event = {
     major = yes
 
     trigger = {
+        is_greater_power = no
+        war = no
+        ai = yes
+        NOT = { has_country_flag = austrian_destiny }
         OR = {
             tag = AUS
             tag = KUK
         }
-        is_greater_power = no
-        war = no
-        ai = yes
         GER = {
             war = no
             exists = yes
@@ -589,7 +590,6 @@ country_event = {
             is_vassal = no
             vassal_of = GER
         }
-        NOT = { has_country_flag = austrian_destiny }
     }
 
     mean_time_to_happen = {
@@ -1595,16 +1595,16 @@ country_event = {
     picture = "unite"
 
     trigger = {
-        OR = {
-            tag = AUS
-            tag = KUK
-        }
         ai = yes
         NOT = {
             has_country_flag = austria_dissolved
             owns = 619
             owns = 612
             owns = 616
+        }
+        OR = {
+            tag = AUS
+            tag = KUK
         }
     }
 
@@ -1806,6 +1806,7 @@ country_event = {
         tag = AUS
         is_greater_power = no
         war = no
+        NOT = { has_country_flag = austrian_destiny }
         GER = {
             war = no
             exists = yes
@@ -1826,7 +1827,6 @@ country_event = {
             is_vassal = no
             vassal_of = GER
         }
-        NOT = { has_country_flag = austrian_destiny }
     }
 
     mean_time_to_happen = {

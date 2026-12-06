@@ -684,6 +684,7 @@ province_event = {
     id = 1114
 
     trigger = {
+        NOT = { has_province_modifier = switched_production }
         OR = {
             AND = {
                 year = 1875
@@ -698,7 +699,6 @@ province_event = {
             }
         }
         not = { trade_goods = oil }
-        NOT = { has_province_modifier = switched_production }
         owner = {
             war = no
             OR = {

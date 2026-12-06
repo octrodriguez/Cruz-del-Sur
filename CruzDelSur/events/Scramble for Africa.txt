@@ -18,6 +18,9 @@ country_event = {
     major = yes
 
     trigger = {
+        NOT = { tag = TUR }
+        NOT = { tag = RUS }
+        NOT = { has_global_flag = berlin_conference }
         OR = {
             is_greater_power = yes
             AND = {
@@ -26,12 +29,9 @@ country_event = {
             }
         }
         capital_scope = { continent = europe }
-        NOT = { tag = TUR }
-        NOT = { tag = RUS }
         invention = prophylaxis_against_malaria
         invention = mission_to_civilize
         invention = colonial_negotiations
-        NOT = { has_global_flag = berlin_conference }
     }
 
     allow_multiple_instances = no
@@ -88,7 +88,6 @@ country_event = {
 
     trigger = {
         civilized = no
-        capital_scope = { continent = africa }
         has_global_flag = berlin_conference
         NOT = { has_country_flag = delay_unciv_annexation }
         NOT = { has_country_flag = reaction_to_berlin_conference }
@@ -98,6 +97,7 @@ country_event = {
         NOT = { tag = TRI }
         NOT = { tag = EGY }
         NOT = { tag = LIB }
+        capital_scope = { continent = africa }
     }
 
     mean_time_to_happen = {
@@ -137,16 +137,8 @@ country_event = {
     trigger = {
         war = no
         civilized = no
-        capital_scope = { continent = africa }
         NOT = { has_global_flag = berlin_conference }
         NOT = { has_country_flag = africa_in_the_modern_age }
-        any_owned_province = {
-            OR = {
-                port = yes
-                any_neighbor_province = { owner = { civilized = yes } }
-                any_neighbor_province = { owner = { has_country_modifier = western_influences } }
-            }
-        }
         NOT = { tag = MOR }
         NOT = { tag = TUN }
         NOT = { tag = ALD }
@@ -155,6 +147,14 @@ country_event = {
         NOT = { tag = LIB }
         NOT = { tag = OMA }
         NOT = { tag = CYR }
+        capital_scope = { continent = africa }
+        any_owned_province = {
+            OR = {
+                port = yes
+                any_neighbor_province = { owner = { civilized = yes } }
+                any_neighbor_province = { owner = { has_country_modifier = western_influences } }
+            }
+        }
     }
 
     mean_time_to_happen = {
@@ -274,6 +274,13 @@ country_event = {
     trigger = {
         has_global_flag = berlin_conference
         NOT = { tag = ETH }
+        civilized = no
+        is_vassal = no
+        war = no
+        NOT = {
+            has_country_flag = refused_protectorate
+            has_country_flag = post_colonial_country
+        }
         OR = {
             capital_scope = { continent = africa }
             tag = LHJ
@@ -281,10 +288,7 @@ country_event = {
             tag = KTH
             tag = MHR
         }
-        civilized = no
-        is_vassal = no
         part_of_sphere = yes
-        war = no
         OR = {
             any_owned_province = { port = yes }
             sphere_owner = { neighbour = THIS }
@@ -298,10 +302,6 @@ country_event = {
                 neighbour = THIS
             }
             nationalism_n_imperialism = 1
-        }
-        NOT = {
-            has_country_flag = refused_protectorate
-            has_country_flag = post_colonial_country
         }
     }
 
@@ -665,6 +665,12 @@ country_event = {
         tag = EGY
         civilized = no
         OR = {
+            owns = 1848
+            owns = 1849
+            owns = 1850
+            owns = 1851
+        }
+        OR = {
             war = no
             war_with = SUD
         }
@@ -673,12 +679,6 @@ country_event = {
             any_owned_province = {
                 any_neighbor_province = { region = ENG_1848 }
             }
-        }
-        OR = {
-            owns = 1848
-            owns = 1849
-            owns = 1850
-            owns = 1851
         }
         1833 = {
             OR = {
@@ -754,6 +754,9 @@ country_event = {
 
     trigger = {
         has_global_flag = berlin_conference
+        war = no
+        ai = yes
+        is_vassal = no
         capital_scope = { continent = europe }
         OR = {
             is_greater_power = yes
@@ -773,10 +776,7 @@ country_event = {
             war_policy = jingoism
             war_policy = pro_military
         }
-        war = no
-        ai = yes
         is_disarmed = no
-        is_vassal = no
         any_owned_province = { port = yes }
         NOT = {
             average_militancy = 4
@@ -870,6 +870,8 @@ country_event = {
 
     trigger = {
         war = no
+        has_global_flag = berlin_conference
+        has_global_flag = mahdist_uprising
         is_sphere_leader_of = EGY
         capital_scope = { continent = europe }
         NOT = {
@@ -877,8 +879,6 @@ country_event = {
             tag = RUS
             exists = SUD
         }
-        has_global_flag = berlin_conference
-        has_global_flag = mahdist_uprising
         EGY = {
             exists = yes
             any_owned_province = {
@@ -1545,11 +1545,11 @@ country_event = {
 
     trigger = {
         war = no
-        any_owned_province = { region = ENG_1848 }
         has_global_flag = berlin_conference
         civilized = yes
         NOT = { owns = 1851 }
         NOT = { has_country_flag = not_giving_eritrea }
+        any_owned_province = { region = ENG_1848 }
         any_neighbor_country = {
             capital_scope = { continent = europe }
             owns = 1851

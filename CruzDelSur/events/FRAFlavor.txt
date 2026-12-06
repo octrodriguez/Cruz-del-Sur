@@ -870,10 +870,10 @@ country_event = {
     trigger = {
         tag = FRA
         year = 1908
-        invention = wright_n_langleys_aeroplanes
         NOT = {
             year = 1915
             }
+        invention = wright_n_langleys_aeroplanes
 
     }
 
@@ -912,10 +912,10 @@ country_event = {
     trigger = {
         tag = FRA
         year = 1898
-        invention = daimlers_automobile
         NOT = {
             year = 1905
         }
+        invention = daimlers_automobile
     }
 
     fire_only_once = yes
@@ -952,12 +952,12 @@ country_event = {
 
     trigger = {
         tag = FRA
-        invention = expressionist_art
-        invention = expressionist_music
         year = 1909
         NOT = {
             year = 1912
             }
+        invention = expressionist_art
+        invention = expressionist_music
     }
 
     fire_only_once = yes
@@ -993,11 +993,11 @@ country_event = {
 
     trigger = {
         tag = FRA
-        invention = impressionist_art
         year = 1863
         NOT = {
             year = 1880
         }
+        invention = impressionist_art
     }
 
     fire_only_once = yes
@@ -1047,12 +1047,12 @@ country_event = {
     picture = "rebellion"
 
     trigger = {
+        war = no
         473 = {
             owned_by = THIS
             controlled_by = REB
             province_control_days = 365
         }
-        war = no
         NOT = { exists = CRS }
     }
 
@@ -1081,6 +1081,7 @@ country_event = {
     picture = "rebellion"
 
     trigger = {
+        war = no
         847 = {
             owned_by = THIS
             controlled_by = REB
@@ -1091,7 +1092,6 @@ country_event = {
             controlled_by = REB
             province_control_days = 365
         }
-        war = no
         NOT = { exists = CRE }
     }
 
@@ -1121,6 +1121,7 @@ country_event = {
     picture = "rebellion"
 
     trigger = {
+        war = no
         855 = {
             owned_by = THIS
             controlled_by = REB
@@ -1136,7 +1137,6 @@ country_event = {
             controlled_by = REB
             province_control_days = 365
         }
-        war = no
         NOT = { exists = CYP }
     }
 
@@ -1169,10 +1169,10 @@ country_event = {
     trigger = {
         tag = FRA
         war = no
+        year = 1880
         money = 1000
         801 = { empty = yes }
         invention = prophylaxis_against_malaria
-        year = 1880
         NOT = {
             badboy = 0.92
             truce_with = ENG
@@ -1429,14 +1429,14 @@ country_event = {
         owns = 1700
         NOT = { has_country_flag = marched_through_the_iron_gates }
         year = 1836
+        NOT = {
+            year = 1870
+            owns = 1705
+        }
         OR = {
             government = hms_government
             government = absolute_monarchy
             government = prussian_constitutionalism
-        }
-        NOT = {
-            year = 1870
-            owns = 1705
         }
         ALD = {
             exists = yes
@@ -1516,6 +1516,9 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
+        NOT = { has_global_flag = algeria_claimed_sahara }
+        year = 1871
+        war = no
         OR = {
             owns = 1711
             owns = 1712
@@ -1524,11 +1527,8 @@ country_event = {
         }
         ALD = { exists = no }
         NOT = { truce_with = ALD }
-        NOT = { has_global_flag = algeria_claimed_sahara }
         #has_global_flag = berlin_conference
         NOT = { capital_scope = { continent = africa } }
-        year = 1871
-        war = no
         1718 = { empty = yes }
     }
 
@@ -1607,11 +1607,11 @@ country_event = {
 
     trigger = {
         has_country_flag = faidherbe_ambitions
-        1788 = { owner = { civilized = no ai = yes } }
         owns = 2573
         owns = 1783
         owns = 1784
         war = no
+        1788 = { owner = { civilized = no ai = yes } }
     }
 
     mean_time_to_happen = { months = 6 }
@@ -1836,6 +1836,9 @@ country_event = {
     picture = "first_barbary_war"
 
     trigger = {
+        NOT = { tag = RUS }
+        NOT = { tag = TUR }
+        war = no
         slavery = no_slavery
         1972 = { empty = yes }
         1974 = { empty = yes }
@@ -1844,9 +1847,6 @@ country_event = {
             is_secondary_power = yes
         }
         capital_scope = { continent = europe }
-        NOT = { tag = RUS }
-        NOT = { tag = TUR }
-        war = no
         any_owned_province = { has_building = naval_base }
         total_amount_of_ships = 40
         raider_group_doctrine = 1

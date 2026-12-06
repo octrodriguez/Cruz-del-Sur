@@ -228,6 +228,9 @@ country_event = {
 
     trigger = {
         primary_culture = japanese
+        NOT = { has_country_flag = sonno_joi }
+        NOT = { has_global_flag = boshin_war }
+        NOT = { has_global_flag = boshin_war_has_happened }
         OR = {
             tag = TKG
             substate_of = TKG
@@ -239,9 +242,6 @@ country_event = {
                 civilized = yes
             }
         }
-        NOT = { has_country_flag = sonno_joi }
-        NOT = { has_global_flag = boshin_war }
-        NOT = { has_global_flag = boshin_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -272,6 +272,7 @@ province_event = {
     desc = "EVTDESC97616"
 
     trigger = {
+        is_core = TKG
         owner = {
             has_country_flag = sonno_joi
             war = no
@@ -280,7 +281,6 @@ province_event = {
             any_neighbor_country = { tag = JAP }
         }
         TKG = { exists = yes }
-        is_core = TKG
         controlled_by = THIS
         OR = {
             has_province_modifier = western_presence
@@ -501,15 +501,15 @@ country_event = {
     trigger = {
         tag = TKG
         year = 1858
+        NOT = { has_global_flag = yoshinobu_shogun }
+        NOT = { has_global_flag = iemochi_shogun }
+        NOT = { has_global_flag = boshin_war }
+        NOT = { has_global_flag = boshin_war_has_happened }
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
             government = hms_government
         }
-        NOT = { has_global_flag = yoshinobu_shogun }
-        NOT = { has_global_flag = iemochi_shogun }
-        NOT = { has_global_flag = boshin_war }
-        NOT = { has_global_flag = boshin_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -694,6 +694,10 @@ country_event = {
     trigger = {
         tag = TKG
         has_country_modifier = ansei_purge
+        NOT = { has_country_flag = sakuradamon_incident }
+        NOT = { has_country_flag = emperor_meiji }
+        NOT = { has_global_flag = boshin_war }
+        NOT = { has_global_flag = boshin_war_has_happened }
         OR = {
             year = 1862
             average_militancy = 2
@@ -705,10 +709,6 @@ country_event = {
             YZW = { average_militancy = 4 }
             JAP = { average_militancy = 4 }
         }
-        NOT = { has_country_flag = sakuradamon_incident }
-        NOT = { has_country_flag = emperor_meiji }
-        NOT = { has_global_flag = boshin_war }
-        NOT = { has_global_flag = boshin_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -821,6 +821,9 @@ country_event = {
     trigger = {
         tag = TKG
         year = 1860
+        NOT = { has_country_flag = emperor_meiji }
+        NOT = { has_global_flag = boshin_war }
+        NOT = { has_global_flag = boshin_war_has_happened }
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
@@ -839,9 +842,6 @@ country_event = {
             TOS = { is_vassal = no }
             SAT = { is_vassal = no }
         }
-        NOT = { has_country_flag = emperor_meiji }
-        NOT = { has_global_flag = boshin_war }
-        NOT = { has_global_flag = boshin_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -891,6 +891,10 @@ country_event = {
 
     trigger = {
         tag = TKG
+        NOT = { has_country_flag = consulted_fudai }
+        NOT = { has_country_flag = consulted_tozama }
+        NOT = { has_global_flag = boshin_war }
+        NOT = { has_global_flag = boshin_war_has_happened }
         OR = {
             government = absolute_monarchy
             government = prussian_constitutionalism
@@ -913,10 +917,6 @@ country_event = {
                 }
             }
         }
-        NOT = { has_country_flag = consulted_fudai }
-        NOT = { has_country_flag = consulted_tozama }
-        NOT = { has_global_flag = boshin_war }
-        NOT = { has_global_flag = boshin_war_has_happened }
     }
 
     mean_time_to_happen = {
@@ -1810,6 +1810,7 @@ country_event = {
 
     trigger = {
         civilized = no
+        NOT = { has_country_flag = shogunate_westernizes }
         OR = {
             tag = KAG
             tag = SEN
@@ -1820,7 +1821,6 @@ country_event = {
         }
         substate_of = TKG
         TKG = { civilized = yes }
-        NOT = { has_country_flag = shogunate_westernizes }
     }
 
     mean_time_to_happen = {
@@ -1848,6 +1848,8 @@ country_event = {
 
     trigger = {
         war = no
+        has_country_flag = han_system_abolished
+        owns = 1662
         OR = {
             tag = TKG
             tag = JAP
@@ -1856,8 +1858,6 @@ country_event = {
             government = absolute_monarchy
             government = prussian_constitutionalism
         }
-        has_country_flag = han_system_abolished
-        owns = 1662
         SAT = { exists = no }
     }
 
@@ -1968,14 +1968,14 @@ country_event = {
     picture = "satsuma_rebellion"
 
     trigger = {
+        war = no
+        has_country_flag = satsuma_rebellion_happened
+        owns = 1660
         OR = {
             tag = JAP
             tag = TKG
         }
-        war = no
-        has_country_flag = satsuma_rebellion_happened
         SAT = { exists = no }
-        owns = 1660
     }
 
     mean_time_to_happen = {
@@ -2009,12 +2009,12 @@ country_event = {
     picture = "Southpole3"
 
     trigger = {
+        owns = 1642
+        war = no
         OR = {
             tag = TKG
             tag = JAP
         }
-        owns = 1642
-        war = no
         OR = {
             AND = {
                 owns = 1643
@@ -2070,12 +2070,12 @@ country_event = {
     picture = "asian_administration"
 
     trigger = {
+        war = no
+        has_country_modifier = line_of_advantage
         OR = {
             tag = JAP
             tag = TKG
         }
-        war = no
-        has_country_modifier = line_of_advantage
         OR = {
             war_policy = pacifism
             war_policy = anti_military
@@ -2117,12 +2117,12 @@ country_event = {
     picture = "asian_administration"
 
     trigger = {
+        war = no
+        has_country_modifier = no_line_of_advantage
         OR = {
             tag = JAP
             tag = TKG
         }
-        war = no
-        has_country_modifier = no_line_of_advantage
         OR = {
             war_policy = jingoism
             war_policy = pro_military
@@ -2163,9 +2163,9 @@ country_event = {
 
     trigger = {
         war = no
-        is_disarmed = no
         has_global_flag = warlord_era_has_begun
         has_country_modifier = line_of_advantage
+        is_disarmed = no
         OR = {
             any_neighbor_country = {
                 civilized = yes
@@ -2422,8 +2422,8 @@ country_event = {
 
     trigger = {
         has_country_modifier = line_of_advantage
-        is_disarmed = no
         war = no
+        is_disarmed = no
         KOR = {
             exists = yes
             is_vassal = no
@@ -2554,8 +2554,8 @@ country_event = {
     trigger = {
         tag = JAP
         has_country_modifier = line_of_advantage
-        is_disarmed = no
         war = no
+        is_disarmed = no
         2681 = {
             is_colonial = no
             owner = {
@@ -2749,11 +2749,12 @@ country_event = {
 
     trigger = {
         tag = JAP
-        crisis_exist = no
         has_country_modifier = line_of_advantage
         is_greater_power = yes
-        is_disarmed = no
         war = no
+        owns = 1644
+        crisis_exist = no
+        is_disarmed = no
         nationalism_n_imperialism = 1
         1086 = { #Pogobi
             owner = {
@@ -2762,7 +2763,6 @@ country_event = {
                 NOT = { alliance_with = THIS }
             }
         }
-        owns = 1644
         OR = {
             NOT = { any_greater_power = { alliance_with = RUS } }
             any_greater_power = { alliance_with = THIS }
@@ -3035,10 +3035,10 @@ country_event = {
     trigger = {
         tag = JAP
         owns = 1642
-        TKG = { exists = no }
         has_global_flag = boshin_war_has_happened
         civilized = yes
         NOT = { has_country_flag = peaceful_transition_to_japan }
+        TKG = { exists = no }
         EZO = {
             NOT = { is_core = 1642 }
             exists = no
@@ -3101,14 +3101,14 @@ country_event = {
     fire_only_once = yes
 
     trigger = {
-        OR = {
-            tag = JAP
-            tag = TKG
-        }
         owns = 1642
         has_global_flag = boshin_war_has_happened
         civilized = yes
         NOT = { has_country_flag = peaceful_transition_to_japan }
+        OR = {
+            tag = JAP
+            tag = TKG
+        }
         EZO = {
             is_core = 1642
             exists = no

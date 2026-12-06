@@ -932,6 +932,9 @@ country_event = {
     picture = "black_flag_army"
 
     trigger = {
+        year = 1870
+        is_greater_power = yes
+        owns = 1374
         LUA = {
             exists = yes
             part_of_sphere = no
@@ -939,9 +942,6 @@ country_event = {
             is_vassal = no
             neighbour = THIS
         }
-        year = 1870
-        is_greater_power = yes
-        owns = 1374
         NOT = { is_culture_group = east_asian }
         NOT = { is_culture_group = southeast_asian }
     }
@@ -971,8 +971,8 @@ country_event = {
 
     trigger = {
         owns = 1356
-        1356 = { is_colonial = yes }
         is_greater_power = yes
+        1356 = { is_colonial = yes }
         SIA = {
             civilized = no
             ai = yes

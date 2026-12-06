@@ -7,11 +7,11 @@ country_event = {
 
     trigger = {
         ai = no
-        badboy = 2
         civilized = yes
         has_country_modifier = kinda_bad_badboy
         NOT = { has_country_modifier = bad_badboy }
         NOT = { has_country_modifier = uncivilized_isolationism }
+        badboy = 2
     }
 
     mean_time_to_happen = { months = 4 }
