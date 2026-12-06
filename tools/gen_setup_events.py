@@ -117,20 +117,22 @@ QUESTIONS = [
                   ("Only British Splendid Isolation", ["enable_splendid_isolation"]),
                   ("Only Russian Isolation", ["enable_russian_isolation"]),
                   ("Neither", [])]),
-    dict(key="AI_ECONOMY", title="Setup: AI Economy",
+    dict(key="SUBSIDIES", title="Setup: AI Subsidies",
          desc="Crimeamod-style subsidies stop the AI from subsidising unprofitable "
-              "factories, which otherwise tends to bankrupt it. Harder AI makes the "
-              "AI use tariffs more effectively, so it has more money.",
-         options=[("Both", ["enable_crimeamod_subsidies", "enable_harder_ai"]),
-                  ("Only Crimeamod subsidies", ["enable_crimeamod_subsidies"]),
-                  ("Only harder AI", ["enable_harder_ai"]),
-                  ("Neither", [])]),
-    dict(key="VIC3_MODE", title="Setup: Victoria 3 Mode",
+              "factories, which otherwise tends to bankrupt it.",
+         options=[("Enable Crimeamod-style subsidies", ["enable_crimeamod_subsidies"]),
+                  ("Keep the default", [])]),
+    dict(key="DIFFICULTY", title="Setup: AI Difficulty", prompt=True,
+         desc="Harder AI makes the AI use tariffs more effectively, so it has more "
+              "money to spend on armies, navies and industry.",
+         options=[("Normal AI", []),
+                  ("Harder AI", ["enable_harder_ai"])]),
+    dict(key="VIC3_MODE", title="Setup: Victoria 3 Mode", prompt=True,
          desc="Allows any economic policy to build, close and expand factories and "
               "railroads, as far as Victoria II allows. Takes effect after one "
-              "monthly tick.",
-         options=[("Enable", ["enable_victoria3_mode"]),
-                  ("Keep the vanilla economic policies", [])]),
+              "monthly tick. Warning: this mode can be buggy.",
+         options=[("Keep the vanilla economic policies", []),
+                  ("Enable Victoria 3 mode", ["enable_victoria3_mode"])]),
     dict(key="EARLY_SOCIALISM", title="Setup: Early Socialism",
          desc="Socialism and Communism become available after 1848 instead of "
               "1860/1870. Not extensively tested.",
@@ -235,6 +237,17 @@ def goto(index: int) -> list:
     ]
 
 
+PROMPTED = [i for i, q in enumerate(QUESTIONS) if q.get("prompt")]
+PROMPT_BASE = BASE_ID + 50
+
+
+def goto_prompted(k: int) -> list:
+    """Effect lines that fire the k-th prompted question of the recommended path."""
+    if k >= len(PROMPTED):
+        return [f"country_event = {SUMMARY_ID}"]
+    return [f"country_event = {PROMPT_BASE + 1 + k}"]
+
+
 def option_block(name_key, decisions, extra=(), ai_factor=None):
     out = ["option = {", f'\tname = "{name_key}"']
     for d in decisions:
@@ -270,7 +283,8 @@ def build():
         "Welcome to Cruz del Sur. Before the game starts, choose how to configure "
         "the optional game rules inherited from HPMP. The recommended settings "
         "apply the crisis war fix, British and Russian isolation, Crimeamod-style "
-        "AI subsidies and disable the spammy workplace events. Settings cannot be "
+        "AI subsidies and disable the spammy workplace events. You will still be "
+        "asked about AI difficulty and Victoria 3 mode. Settings cannot be "
         "changed later.")
     header = ["fire_only_once = yes",
               "trigger = {", "\tai = no",
@@ -279,8 +293,7 @@ def build():
               "immediate = { set_global_flag = cds_setup_started }"]
     opts = [
         option_block(f"{key}_A", RECOMMENDED,
-                     extra=[f"set_global_flag = {HIDE_FLAG}",
-                            f"country_event = {SUMMARY_ID}"]),
+                     extra=[f"set_global_flag = {HIDE_FLAG}"] + goto_prompted(0)),
         option_block(f"{key}_B", [],
                      extra=[f"set_global_flag = {HIDE_FLAG}"] + goto(0)),
         option_block(f"{key}_C", []),
@@ -301,6 +314,16 @@ def build():
             loc[okey] = text
             opts.append(option_block(okey, decisions, extra=goto(i + 1)))
         events += event_block(BASE_ID + 1 + i, key, opts,
+                              ["is_triggered_only = yes"]) + [""]
+
+    # Recommended path: prompted questions only (same localisation keys)
+    for k, i in enumerate(PROMPTED):
+        q = QUESTIONS[i]
+        key = f"CDS_SETUP_{q['key']}"
+        opts = [option_block(f"{key}_{chr(ord('A') + j)}", decisions,
+                             extra=goto_prompted(k + 1))
+                for j, (_, decisions) in enumerate(q["options"])]
+        events += event_block(PROMPT_BASE + 1 + k, key, opts,
                               ["is_triggered_only = yes"]) + [""]
 
     # Summary

@@ -26,7 +26,7 @@ country_event = {
 		# option_disable_workplace_events
 		set_global_flag = workplace_events_disabled
 		set_global_flag = permanently_hide_options
-		country_event = 7710099
+		country_event = 7710051
 	}
 	option = {
 		name = "CDS_SETUP_WELCOME_B"
@@ -114,60 +114,64 @@ country_event = {
 
 country_event = {
 	id = 7710004
-	title = "CDS_SETUP_AI_ECONOMY_TITLE"
-	desc = "CDS_SETUP_AI_ECONOMY_DESC"
+	title = "CDS_SETUP_SUBSIDIES_TITLE"
+	desc = "CDS_SETUP_SUBSIDIES_DESC"
 	picture = "deliberation"
 	is_triggered_only = yes
 	option = {
-		name = "CDS_SETUP_AI_ECONOMY_A"
-		# enable_crimeamod_subsidies
-		set_global_flag = crimeamod_subsidies_enabled
-		# enable_harder_ai
-		set_global_flag = harder_ai
-		country_event = 7710005
-	}
-	option = {
-		name = "CDS_SETUP_AI_ECONOMY_B"
+		name = "CDS_SETUP_SUBSIDIES_A"
 		# enable_crimeamod_subsidies
 		set_global_flag = crimeamod_subsidies_enabled
 		country_event = 7710005
 	}
 	option = {
-		name = "CDS_SETUP_AI_ECONOMY_C"
-		# enable_harder_ai
-		set_global_flag = harder_ai
-		country_event = 7710005
-	}
-	option = {
-		name = "CDS_SETUP_AI_ECONOMY_D"
+		name = "CDS_SETUP_SUBSIDIES_B"
 		country_event = 7710005
 	}
 }
 
 country_event = {
 	id = 7710005
-	title = "CDS_SETUP_VIC3_MODE_TITLE"
-	desc = "CDS_SETUP_VIC3_MODE_DESC"
+	title = "CDS_SETUP_DIFFICULTY_TITLE"
+	desc = "CDS_SETUP_DIFFICULTY_DESC"
 	picture = "deliberation"
 	is_triggered_only = yes
 	option = {
-		name = "CDS_SETUP_VIC3_MODE_A"
-		# enable_victoria3_mode
-		political_reform = victoria3_mode_yes
-		any_country = {
-		political_reform = victoria3_mode_yes
-		}
-		set_global_flag = victoria3_mode
+		name = "CDS_SETUP_DIFFICULTY_A"
 		country_event = 7710006
 	}
 	option = {
-		name = "CDS_SETUP_VIC3_MODE_B"
+		name = "CDS_SETUP_DIFFICULTY_B"
+		# enable_harder_ai
+		set_global_flag = harder_ai
 		country_event = 7710006
 	}
 }
 
 country_event = {
 	id = 7710006
+	title = "CDS_SETUP_VIC3_MODE_TITLE"
+	desc = "CDS_SETUP_VIC3_MODE_DESC"
+	picture = "deliberation"
+	is_triggered_only = yes
+	option = {
+		name = "CDS_SETUP_VIC3_MODE_A"
+		country_event = 7710007
+	}
+	option = {
+		name = "CDS_SETUP_VIC3_MODE_B"
+		# enable_victoria3_mode
+		political_reform = victoria3_mode_yes
+		any_country = {
+		political_reform = victoria3_mode_yes
+		}
+		set_global_flag = victoria3_mode
+		country_event = 7710007
+	}
+}
+
+country_event = {
+	id = 7710007
 	title = "CDS_SETUP_EARLY_SOCIALISM_TITLE"
 	desc = "CDS_SETUP_EARLY_SOCIALISM_DESC"
 	picture = "deliberation"
@@ -176,60 +180,60 @@ country_event = {
 		name = "CDS_SETUP_EARLY_SOCIALISM_A"
 		# enable_early_socialism
 		set_global_flag = early_socialism
-		country_event = 7710007
-	}
-	option = {
-		name = "CDS_SETUP_EARLY_SOCIALISM_B"
-		country_event = 7710007
-	}
-}
-
-country_event = {
-	id = 7710007
-	title = "CDS_SETUP_ANARCHO_TITLE"
-	desc = "CDS_SETUP_ANARCHO_DESC"
-	picture = "deliberation"
-	is_triggered_only = yes
-	option = {
-		name = "CDS_SETUP_ANARCHO_A"
 		country_event = 7710008
 	}
 	option = {
-		name = "CDS_SETUP_ANARCHO_B"
-		# option_disable_anarcho_liberals
-		set_global_flag = anarcho_liberals_disabled
+		name = "CDS_SETUP_EARLY_SOCIALISM_B"
 		country_event = 7710008
 	}
 }
 
 country_event = {
 	id = 7710008
-	title = "CDS_SETUP_PARTY_LOYALTY_TITLE"
-	desc = "CDS_SETUP_PARTY_LOYALTY_DESC"
+	title = "CDS_SETUP_ANARCHO_TITLE"
+	desc = "CDS_SETUP_ANARCHO_DESC"
 	picture = "deliberation"
 	is_triggered_only = yes
 	option = {
-		name = "CDS_SETUP_PARTY_LOYALTY_A"
+		name = "CDS_SETUP_ANARCHO_A"
 		country_event = 7710009
 	}
 	option = {
-		name = "CDS_SETUP_PARTY_LOYALTY_B"
-		# option_disable_starting_party_loyalty
-		set_global_flag = party_loyalty_eliminated
-		country_event = 6016814
+		name = "CDS_SETUP_ANARCHO_B"
+		# option_disable_anarcho_liberals
+		set_global_flag = anarcho_liberals_disabled
 		country_event = 7710009
 	}
 }
 
 country_event = {
 	id = 7710009
+	title = "CDS_SETUP_PARTY_LOYALTY_TITLE"
+	desc = "CDS_SETUP_PARTY_LOYALTY_DESC"
+	picture = "deliberation"
+	is_triggered_only = yes
+	option = {
+		name = "CDS_SETUP_PARTY_LOYALTY_A"
+		country_event = 7710010
+	}
+	option = {
+		name = "CDS_SETUP_PARTY_LOYALTY_B"
+		# option_disable_starting_party_loyalty
+		set_global_flag = party_loyalty_eliminated
+		country_event = 6016814
+		country_event = 7710010
+	}
+}
+
+country_event = {
+	id = 7710010
 	title = "CDS_SETUP_INFAMY_TITLE"
 	desc = "CDS_SETUP_INFAMY_DESC"
 	picture = "deliberation"
 	is_triggered_only = yes
 	option = {
 		name = "CDS_SETUP_INFAMY_A"
-		country_event = 7710010
+		country_event = 7710011
 	}
 	option = {
 		name = "CDS_SETUP_INFAMY_B"
@@ -239,12 +243,12 @@ country_event = {
 		add_country_modifier = { name = lower_infamy duration = -1 }
 		}
 		add_country_modifier = { name = lower_infamy duration = -1 }
-		country_event = 7710010
+		country_event = 7710011
 	}
 }
 
 country_event = {
-	id = 7710010
+	id = 7710011
 	title = "CDS_SETUP_DISMANTLE_TITLE"
 	desc = "CDS_SETUP_DISMANTLE_DESC"
 	picture = "deliberation"
@@ -253,16 +257,16 @@ country_event = {
 		name = "CDS_SETUP_DISMANTLE_A"
 		# enable_early_dismantle_cb
 		set_global_flag = enabled_early_dismantle_cb
-		country_event = 7710011
+		country_event = 7710012
 	}
 	option = {
 		name = "CDS_SETUP_DISMANTLE_B"
-		country_event = 7710011
+		country_event = 7710012
 	}
 }
 
 country_event = {
-	id = 7710011
+	id = 7710012
 	title = "CDS_SETUP_CORING_TITLE"
 	desc = "CDS_SETUP_CORING_DESC"
 	picture = "deliberation"
@@ -271,54 +275,54 @@ country_event = {
 		name = "CDS_SETUP_CORING_A"
 		# enable_target_coring
 		set_global_flag = enabled_target_coring
-		country_event = 7710012
-	}
-	option = {
-		name = "CDS_SETUP_CORING_B"
-		country_event = 7710012
-	}
-}
-
-country_event = {
-	id = 7710012
-	title = "CDS_SETUP_TRADE_POLICY_TITLE"
-	desc = "CDS_SETUP_TRADE_POLICY_DESC"
-	picture = "deliberation"
-	is_triggered_only = yes
-	option = {
-		name = "CDS_SETUP_TRADE_POLICY_A"
 		country_event = 7710013
 	}
 	option = {
-		name = "CDS_SETUP_TRADE_POLICY_B"
-		# disable_trade_policy_globally
-		set_global_flag = trade_policy_globally_disabled
+		name = "CDS_SETUP_CORING_B"
 		country_event = 7710013
 	}
 }
 
 country_event = {
 	id = 7710013
+	title = "CDS_SETUP_TRADE_POLICY_TITLE"
+	desc = "CDS_SETUP_TRADE_POLICY_DESC"
+	picture = "deliberation"
+	is_triggered_only = yes
+	option = {
+		name = "CDS_SETUP_TRADE_POLICY_A"
+		country_event = 7710014
+	}
+	option = {
+		name = "CDS_SETUP_TRADE_POLICY_B"
+		# disable_trade_policy_globally
+		set_global_flag = trade_policy_globally_disabled
+		country_event = 7710014
+	}
+}
+
+country_event = {
+	id = 7710014
 	title = "CDS_SETUP_EVENT_SPAM_TITLE"
 	desc = "CDS_SETUP_EVENT_SPAM_DESC"
 	picture = "deliberation"
 	is_triggered_only = yes
 	option = {
 		name = "CDS_SETUP_EVENT_SPAM_A"
-		country_event = 7710014
+		country_event = 7710015
 	}
 	option = {
 		name = "CDS_SETUP_EVENT_SPAM_B"
 		# option_disable_workplace_events
 		set_global_flag = workplace_events_disabled
-		country_event = 7710014
+		country_event = 7710015
 	}
 	option = {
 		name = "CDS_SETUP_EVENT_SPAM_C"
 		# option_disable_bankruptcy_events
 		set_country_flag = bankruptcy_events_disabled
 		any_country = { limit = { ai = no } set_country_flag = bankruptcy_events_disabled }
-		country_event = 7710014
+		country_event = 7710015
 	}
 	option = {
 		name = "CDS_SETUP_EVENT_SPAM_D"
@@ -327,19 +331,19 @@ country_event = {
 		# option_disable_bankruptcy_events
 		set_country_flag = bankruptcy_events_disabled
 		any_country = { limit = { ai = no } set_country_flag = bankruptcy_events_disabled }
-		country_event = 7710014
+		country_event = 7710015
 	}
 }
 
 country_event = {
-	id = 7710014
+	id = 7710015
 	title = "CDS_SETUP_NAMES_TITLE"
 	desc = "CDS_SETUP_NAMES_DESC"
 	picture = "deliberation"
 	is_triggered_only = yes
 	option = {
 		name = "CDS_SETUP_NAMES_A"
-		country_event = 7710015
+		country_event = 7710016
 	}
 	option = {
 		name = "CDS_SETUP_NAMES_B"
@@ -358,20 +362,20 @@ country_event = {
 		388 = { change_province_name = "Brugge" }
 		389 = { change_province_name = "Gent" }
 		390 = { change_province_name = "Antwerpen" }
-		country_event = 7710015
+		country_event = 7710016
 	}
 }
 
 country_event = {
-	id = 7710015
+	id = 7710016
 	title = "CDS_SETUP_OCCITANIA_TITLE"
 	desc = "CDS_SETUP_OCCITANIA_DESC"
 	picture = "deliberation"
 	is_triggered_only = yes
 	option = {
 		name = "CDS_SETUP_OCCITANIA_A"
-		random_owned = { limit = { owner = { NOT = { year = 1837 } } } owner = { country_event = 7710016 } }
-		random_owned = { limit = { owner = { year = 1837 } } owner = { country_event = 7710017 } }
+		random_owned = { limit = { owner = { NOT = { year = 1837 } } } owner = { country_event = 7710017 } }
+		random_owned = { limit = { owner = { year = 1837 } } owner = { country_event = 7710018 } }
 	}
 	option = {
 		name = "CDS_SETUP_OCCITANIA_B"
@@ -405,51 +409,51 @@ country_event = {
 		472 = { add_core = OCC }
 		FRA = { release = OCC }
 		OCC = { country_event = { id = 6016807 days = 2 } }
-		random_owned = { limit = { owner = { NOT = { year = 1837 } } } owner = { country_event = 7710016 } }
-		random_owned = { limit = { owner = { year = 1837 } } owner = { country_event = 7710017 } }
+		random_owned = { limit = { owner = { NOT = { year = 1837 } } } owner = { country_event = 7710017 } }
+		random_owned = { limit = { owner = { year = 1837 } } owner = { country_event = 7710018 } }
 	}
 }
 
 country_event = {
-	id = 7710016
+	id = 7710017
 	title = "CDS_SETUP_EIC_TITLE"
 	desc = "CDS_SETUP_EIC_DESC"
 	picture = "deliberation"
 	is_triggered_only = yes
 	option = {
 		name = "CDS_SETUP_EIC_A"
-		country_event = 7710017
+		country_event = 7710018
 	}
 	option = {
 		name = "CDS_SETUP_EIC_B"
 		# option_spawn_eic
 		set_global_flag = eic_spawned
 		ENG = { country_event = 9990016 }
-		country_event = 7710017
+		country_event = 7710018
 	}
 }
 
 country_event = {
-	id = 7710017
+	id = 7710018
 	title = "CDS_SETUP_EXTRAS_TITLE"
 	desc = "CDS_SETUP_EXTRAS_DESC"
 	picture = "deliberation"
 	is_triggered_only = yes
 	option = {
 		name = "CDS_SETUP_EXTRAS_A"
-		country_event = 7710018
+		country_event = 7710019
 	}
 	option = {
 		name = "CDS_SETUP_EXTRAS_B"
 		# option_enable_fantasy_countries
 		set_global_flag = fantasy_countries_enabled
-		country_event = 7710018
+		country_event = 7710019
 	}
 	option = {
 		name = "CDS_SETUP_EXTRAS_C"
 		# option_enable_easter_eggs
 		set_global_flag = easter_eggs_enabled
-		country_event = 7710018
+		country_event = 7710019
 	}
 	option = {
 		name = "CDS_SETUP_EXTRAS_D"
@@ -457,12 +461,12 @@ country_event = {
 		set_global_flag = fantasy_countries_enabled
 		# option_enable_easter_eggs
 		set_global_flag = easter_eggs_enabled
-		country_event = 7710018
+		country_event = 7710019
 	}
 }
 
 country_event = {
-	id = 7710018
+	id = 7710019
 	title = "CDS_SETUP_MOBILIZATION_TITLE"
 	desc = "CDS_SETUP_MOBILIZATION_DESC"
 	picture = "deliberation"
@@ -475,6 +479,46 @@ country_event = {
 		name = "CDS_SETUP_MOBILIZATION_B"
 		# option_disable_mobilization_bug
 		set_global_flag = disabled_mobilization_fix
+		country_event = 7710099
+	}
+}
+
+country_event = {
+	id = 7710051
+	title = "CDS_SETUP_DIFFICULTY_TITLE"
+	desc = "CDS_SETUP_DIFFICULTY_DESC"
+	picture = "deliberation"
+	is_triggered_only = yes
+	option = {
+		name = "CDS_SETUP_DIFFICULTY_A"
+		country_event = 7710052
+	}
+	option = {
+		name = "CDS_SETUP_DIFFICULTY_B"
+		# enable_harder_ai
+		set_global_flag = harder_ai
+		country_event = 7710052
+	}
+}
+
+country_event = {
+	id = 7710052
+	title = "CDS_SETUP_VIC3_MODE_TITLE"
+	desc = "CDS_SETUP_VIC3_MODE_DESC"
+	picture = "deliberation"
+	is_triggered_only = yes
+	option = {
+		name = "CDS_SETUP_VIC3_MODE_A"
+		country_event = 7710099
+	}
+	option = {
+		name = "CDS_SETUP_VIC3_MODE_B"
+		# enable_victoria3_mode
+		political_reform = victoria3_mode_yes
+		any_country = {
+		political_reform = victoria3_mode_yes
+		}
+		set_global_flag = victoria3_mode
 		country_event = 7710099
 	}
 }
