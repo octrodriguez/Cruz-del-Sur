@@ -336,8 +336,11 @@ with a chain from 1884:
 2. Replace the occupation decision with the phased frontier (§5.1).
 3. Parliaments, factions and malón (§4).
 4. Pampas tags (SGR, RNK, MZN) and Argentina's conquest rework — **implemented (0.6.0)**.
-5. Patagonian question (§6) and Tacna–Arica (§7).
-6. Map split of Temuco (phase 2).
+5. Patagonian question (§6) and Tacna–Arica (§7) — **implemented (0.7.0)**.
+6. Map split of Temuco (phase 2) — **done in 0.4.0**.
+7. Future: separate Chilean, Peruvian and Bolivian cultures (HPMP uses
+   `south_andean` for all three, which is why the Tacna plebiscite uses a
+   chilenización score instead of pop culture).
 
 ---
 

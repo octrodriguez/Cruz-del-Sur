@@ -1,0 +1,364 @@
+# Cruz del Sur - Patagonian question, Manzanas and Tacna-Arica
+# Design: docs/design/patagonia.md sections 6-7
+
+country_event = {
+    id = 7711300
+    title = "CDS_CASIMIRO_ARG_TITLE"
+    desc = "CDS_CASIMIRO_ARG_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    fire_only_once = yes
+    trigger = { OR = { tag = ARG tag = ARC tag = LPL } year = 1864 NOT = { year = 1870 } }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_CASIMIRO_ARG_A"
+        change_variable = { which = cds_pat_claim value = 2 }
+        treasury = -1000
+        ai_chance = { factor = 80 }
+    }
+
+    option = {
+        name = "CDS_CASIMIRO_ARG_B"
+        ai_chance = { factor = 20 }
+    }
+
+}
+
+country_event = {
+    id = 7711301
+    title = "CDS_CASIMIRO_CHL_TITLE"
+    desc = "CDS_CASIMIRO_CHL_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    fire_only_once = yes
+    trigger = { tag = CHL owns = 2334 year = 1850 NOT = { year = 1866 } }
+    mean_time_to_happen = { months = 24 }
+
+    option = {
+        name = "CDS_CASIMIRO_CHL_A"
+        change_variable = { which = cds_pat_claim value = 1 }
+        treasury = -500
+        ai_chance = { factor = 80 }
+    }
+
+    option = {
+        name = "CDS_CASIMIRO_CHL_B"
+        ai_chance = { factor = 20 }
+    }
+
+}
+
+country_event = {
+    id = 7711302
+    title = "CDS_GUANO_SHIP_TITLE"
+    desc = "CDS_GUANO_SHIP_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    trigger = {
+        tag = CHL
+        owns = 2334
+        year = 1870
+        NOT = { year = 1881 }
+        NOT = { has_country_flag = cds_patagonia_resolved }
+        any_country = { OR = { tag = ARG tag = ARC tag = LPL } OR = { owns = 2392 owns = 2396 owns = 2398 owns = 2399 } }
+    }
+    mean_time_to_happen = { months = 48 }
+
+    option = {
+        name = "CDS_GUANO_SHIP_A"
+        change_variable = { which = cds_pat_claim value = 2 }
+        random_country = { limit = { OR = { tag = ARG tag = ARC tag = LPL } exists = yes } relation = { who = THIS value = -40 } }
+        set_country_flag = cds_pat_tension
+        ai_chance = { factor = 60 }
+    }
+
+    option = {
+        name = "CDS_GUANO_SHIP_B"
+        change_variable = { which = cds_pat_claim value = -1 }
+        ai_chance = { factor = 40 }
+    }
+
+}
+
+country_event = {
+    id = 7711303
+    title = "CDS_FIERRO_SARRATEA_TITLE"
+    desc = "CDS_FIERRO_SARRATEA_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    fire_only_once = yes
+    trigger = { tag = CHL has_country_flag = cds_pat_tension ARG = { exists = yes } year = 1876 NOT = { year = 1881 } }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_FIERRO_SARRATEA_A"
+        set_country_flag = cds_fierro_sarratea
+        random_country = { limit = { OR = { tag = ARG tag = ARC tag = LPL } exists = yes } relation = { who = THIS value = 30 } }
+        ai_chance = { factor = 70 }
+    }
+
+    option = {
+        name = "CDS_FIERRO_SARRATEA_B"
+        casus_belli = { target = ARG type = cds_patagonia_war months = 36 }
+        ARG = { casus_belli = { target = CHL type = cds_patagonia_war months = 36 } }
+        ai_chance = { factor = 30 }
+    }
+
+}
+
+country_event = {
+    id = 7711310
+    title = "CDS_BARROS_ARANA_TITLE"
+    desc = "CDS_BARROS_ARANA_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        ARG = { exists = yes }
+        year = 1879
+        NOT = { year = 1886 }
+        NOT = { has_country_flag = cds_patagonia_resolved }
+        OR = { war_with = PEU war_with = BOL }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_BARROS_ARANA_A"
+        random_owned = { limit = { province_id = 2392 } secede_province = ARG }
+        random_owned = { limit = { province_id = 2396 } secede_province = ARG }
+        random_owned = { limit = { province_id = 2397 } secede_province = ARG }
+        random_owned = { limit = { province_id = 2398 } secede_province = ARG }
+        random_owned = { limit = { province_id = 2399 } secede_province = ARG }
+        random_owned = { limit = { province_id = 2400 } secede_province = ARG }
+        ARG = { random_owned = { limit = { province_id = 2333 } secede_province = CHL } }
+        ARG = { random_owned = { limit = { province_id = 2334 } secede_province = CHL } }
+        ARG = { random_owned = { limit = { province_id = 2335 } secede_province = CHL } }
+        set_country_flag = cds_patagonia_resolved
+        random_country = { limit = { OR = { tag = ARG tag = ARC tag = LPL } exists = yes } relation = { who = THIS value = 50 } }
+        ai_chance = { factor = 70 }
+    }
+
+    option = {
+        name = "CDS_BARROS_ARANA_B"
+        ARG = { casus_belli = { target = CHL type = cds_patagonia_war months = 60 } relation = { who = CHL value = -100 } }
+        set_country_flag = cds_patagonia_resolved
+        ai_chance = { factor = 30 }
+    }
+
+}
+
+country_event = {
+    id = 7711311
+    title = "CDS_PATAGONIA_SETTLEMENT_TITLE"
+    desc = "CDS_PATAGONIA_SETTLEMENT_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        ARG = { exists = yes }
+        year = 1879
+        NOT = { year = 1890 }
+        NOT = { has_country_flag = cds_patagonia_resolved }
+        NOT = { war_with = PEU }
+        NOT = { war_with = BOL }
+    }
+    mean_time_to_happen = { months = 18 }
+
+    option = {
+        name = "CDS_PATAGONIA_SETTLEMENT_A"
+        random_owned = { limit = { province_id = 2392 } secede_province = ARG }
+        random_owned = { limit = { province_id = 2396 } secede_province = ARG }
+        random_owned = { limit = { province_id = 2397 } secede_province = ARG }
+        random_owned = { limit = { province_id = 2398 } secede_province = ARG }
+        random_owned = { limit = { province_id = 2399 } secede_province = ARG }
+        random_owned = { limit = { province_id = 2400 } secede_province = ARG }
+        ARG = { random_owned = { limit = { province_id = 2333 } secede_province = CHL } }
+        ARG = { random_owned = { limit = { province_id = 2334 } secede_province = CHL } }
+        ARG = { random_owned = { limit = { province_id = 2335 } secede_province = CHL } }
+        set_country_flag = cds_patagonia_resolved
+        random_country = { limit = { OR = { tag = ARG tag = ARC tag = LPL } exists = yes } relation = { who = THIS value = 30 } }
+        ai_chance = { factor = 50 }
+    }
+
+    option = {
+        name = "CDS_PATAGONIA_SETTLEMENT_B"
+        random_owned = { limit = { owner = { check_variable = { which = cds_pat_claim value = 10 } } } owner = { 2398 = { secede_province = CHL } 2399 = { secede_province = CHL } 2400 = { secede_province = CHL } } }
+        ARG = { random_owned = { limit = { province_id = 2333 } secede_province = CHL } }
+        ARG = { random_owned = { limit = { province_id = 2334 } secede_province = CHL } }
+        ARG = { random_owned = { limit = { province_id = 2335 } secede_province = CHL } }
+        set_country_flag = cds_patagonia_resolved
+        ai_chance = { factor = 40 }
+    }
+
+    option = {
+        name = "CDS_PATAGONIA_SETTLEMENT_C"
+        casus_belli = { target = ARG type = cds_patagonia_war months = 60 }
+        ARG = { casus_belli = { target = CHL type = cds_patagonia_war months = 60 } }
+        set_country_flag = cds_patagonia_resolved
+        ai_chance = { factor = 10 }
+    }
+
+}
+
+country_event = {
+    id = 7711320
+    title = "CDS_MANZANAS_OFFER_TITLE"
+    desc = "CDS_MANZANAS_OFFER_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_MANZANAS_OFFER_A"
+        CHL = { create_alliance = MZN relation = { who = MZN value = 50 } change_variable = { which = cds_pat_claim value = 3 } }
+        set_country_flag = cds_chilean_protection
+        ai_chance = { factor = 60 }
+    }
+
+    option = {
+        name = "CDS_MANZANAS_OFFER_B"
+        relation = { who = CHL value = -10 }
+        ai_chance = { factor = 40 }
+    }
+
+}
+
+country_event = {
+    id = 7711400
+    title = "CDS_ANCON_TITLE"
+    desc = "CDS_ANCON_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    fire_only_once = yes
+    trigger = { tag = CHL owns = 2578 PEU = { exists = yes } year = 1883 NOT = { has_country_flag = cds_tacna_resolved } }
+    mean_time_to_happen = { months = 1 }
+
+    option = {
+        name = "CDS_ANCON_A"
+        set_country_flag = cds_tacna_open
+        set_variable = { which = cds_chilenizacion value = 2 }
+    }
+
+}
+
+country_event = {
+    id = 7711401
+    title = "CDS_TACNA_DECISION_TITLE"
+    desc = "CDS_TACNA_DECISION_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_TACNA_DECISION_A"
+        random_owned = { limit = { owner = { check_variable = { which = cds_chilenizacion value = 5 } } } owner = { country_event = 7711402 } }
+        random_owned = { limit = { owner = { NOT = { check_variable = { which = cds_chilenizacion value = 5 } } } } owner = { country_event = 7711403 } }
+        ai_chance = { factor = 30 }
+    }
+
+    option = {
+        name = "CDS_TACNA_DECISION_B"
+        add_country_modifier = { name = cds_tacna_postponed duration = 1825 }
+        relation = { who = PEU value = -20 }
+        PEU = { add_country_modifier = { name = cds_peruvian_revanchism duration = 3650 } }
+        ai_chance = { factor = 50 }
+    }
+
+    option = {
+        name = "CDS_TACNA_DECISION_C"
+        treasury = -20000
+        PEU = { treasury = 20000 }
+        2578 = { remove_core = PEU }
+        2308 = { remove_core = PEU }
+        clr_country_flag = cds_tacna_open
+        set_country_flag = cds_tacna_resolved
+        ai_chance = { factor = 10 }
+    }
+
+    option = {
+        name = "CDS_TACNA_DECISION_D"
+        badboy = 5
+        2578 = { remove_core = PEU }
+        2308 = { remove_core = PEU }
+        clr_country_flag = cds_tacna_open
+        set_country_flag = cds_tacna_resolved
+        PEU = { casus_belli = { target = CHL type = cds_tacna_revanche months = 600 } add_country_modifier = { name = cds_peruvian_revanchism duration = -1 } }
+        ai_chance = { factor = 10 }
+    }
+
+}
+
+country_event = {
+    id = 7711402
+    title = "CDS_PLEBISCITE_WON_TITLE"
+    desc = "CDS_PLEBISCITE_WON_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_PLEBISCITE_WON_A"
+        treasury = -10000
+        PEU = { treasury = 10000 }
+        2578 = { remove_core = PEU }
+        2308 = { remove_core = PEU }
+        clr_country_flag = cds_tacna_open
+        set_country_flag = cds_tacna_resolved
+        prestige = 5
+    }
+
+}
+
+country_event = {
+    id = 7711403
+    title = "CDS_PLEBISCITE_LOST_TITLE"
+    desc = "CDS_PLEBISCITE_LOST_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_PLEBISCITE_LOST_A"
+        2578 = { secede_province = PEU }
+        2308 = { secede_province = PEU }
+        treasury = 10000
+        PEU = { treasury = -10000 }
+        clr_country_flag = cds_tacna_open
+        set_country_flag = cds_tacna_resolved
+        prestige = -5
+    }
+
+}
+
+country_event = {
+    id = 7711404
+    title = "CDS_ARBITRATION_TITLE"
+    desc = "CDS_ARBITRATION_DESC"
+    picture = "argentina_chile_border_treaty"
+
+    fire_only_once = yes
+    trigger = { tag = CHL has_country_flag = cds_tacna_open owns = 2578 year = 1920 USA = { is_greater_power = yes } }
+    mean_time_to_happen = { months = 24 }
+
+    option = {
+        name = "CDS_ARBITRATION_A"
+        2578 = { secede_province = PEU }
+        2308 = { remove_core = PEU }
+        relation = { who = PEU value = 50 }
+        relation = { who = USA value = 30 }
+        clr_country_flag = cds_tacna_open
+        set_country_flag = cds_tacna_resolved
+        ai_chance = { factor = 70 }
+    }
+
+    option = {
+        name = "CDS_ARBITRATION_B"
+        relation = { who = USA value = -50 }
+        PEU = { casus_belli = { target = CHL type = cds_tacna_revanche months = 120 } }
+        ai_chance = { factor = 30 }
+    }
+
+}

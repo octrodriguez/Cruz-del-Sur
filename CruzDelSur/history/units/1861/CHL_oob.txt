@@ -13,7 +13,7 @@ army = {
     regiment = {
         name= "1.1ra división de infantería"
         type = infantry
-        home = 2305
+        home = 2322
     }
 
     regiment = {

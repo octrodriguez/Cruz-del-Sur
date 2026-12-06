@@ -618,6 +618,7 @@ political_decisions = {
             owns = 2309
             owns = 2305
             NOT = { has_country_flag = tacna_arica_compromise }
+            NOT = { has_country_flag = cds_tacna_open } # CDS
             OR = {
                 AND = {
                     tag = CHL
@@ -723,6 +724,7 @@ political_decisions = {
                     owner = {
                         tag = CHL
                         owns = 2578
+                        NOT = { has_country_flag = cds_tacna_resolved } # CDS
                         neighbour = PEU
                     }
                 }

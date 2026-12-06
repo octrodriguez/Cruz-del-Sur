@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.7.0 — The Patagonian question and Tacna–Arica
+
+- **Patagonian race (Chile vs Argentina):** claim score `cds_pat_claim` built by
+  settlements (decision that occupies the next empty point of the coast — Chile
+  starts at the Strait from 1843, Argentina at the Río Negro from 1850),
+  expeditions, Tehuelche diplomacy (Casimiro) and seizures of ships in disputed
+  waters. 1876–80 war scare (Fierro–Sarratea pact or ultimatum).
+- **1879–90 settlement:** at war in the north → Barros Arana's instructions
+  (cede Patagonia or refuse and give Argentina a CB); at peace → partition,
+  arbitration (Chile keeps the far south with claim ≥ 10) or war. New CB
+  `cds_patagonia_war` (demand state).
+- **Manzanas:** Chile can offer protection and an alliance to MZN (1855+).
+- **Tacna–Arica:** Treaty of Ancón event; from 1894 plebiscite (won if
+  `cds_chilenizacion` ≥ 5), postponement, purchase or unilateral annexation;
+  chilenización decision; US arbitration (1920+) with the historical partition.
+  Peruvian revanchism and CB `cds_tacna_revanche`.
+- **Map regions:** new states Magallanes (`CHL_2334`) and Tacna y Arica
+  (`PEU_2578`).
+- **Fixes to HPMP:** in the 1861 start Antofagasta and Calama are Bolivian and
+  Iquique and Arica Peruvian again (HPMP gave them to Chile in 1860); HPMP event
+  97080 (automatic Chilean Patagonia) disabled; HPMP's Tacna arbitration
+  defers to the new chain.
+
 ## 0.6.0 — Pampas nations and the desert campaign
 
 - New playable unciv tags: **`SGR` Salinas Grandes** (Calfucurá; Trenque

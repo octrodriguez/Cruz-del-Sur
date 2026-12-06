@@ -12006,3 +12006,79 @@ cds_desert_campaign = {
         }
     }
 }
+
+cds_patagonia_war = {
+    sprite_index = 6
+    is_triggered_only = yes
+    months = 36
+    crisis = no
+
+    badboy_factor = 1
+    prestige_factor = 1
+    peace_cost_factor = 0.8
+    penalty_factor = 1
+
+    break_truce_prestige_factor = 1
+    break_truce_infamy_factor = 1
+    break_truce_militancy_factor = 1
+    truce_months = 60
+
+    good_relation_prestige_factor = 1
+    good_relation_infamy_factor = 1
+    good_relation_militancy_factor = 1
+
+    can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
+        exists = yes
+        number_of_states = 2
+    }
+
+    allowed_states = {
+        any_owned_province = {
+            OR = { province_id = 2333 province_id = 2334 province_id = 2335 province_id = 2392 province_id = 2396 province_id = 2397 province_id = 2398 province_id = 2399 province_id = 2400 }
+        }
+    }
+
+    po_demand_state = yes
+
+    war_name = CDS_PATAGONIA_WAR
+}
+
+cds_tacna_revanche = {
+    sprite_index = 6
+    is_triggered_only = yes
+    months = 600
+    crisis = no
+
+    badboy_factor = 1
+    prestige_factor = 1
+    peace_cost_factor = 0.8
+    penalty_factor = 1
+
+    break_truce_prestige_factor = 1
+    break_truce_infamy_factor = 1
+    break_truce_militancy_factor = 1
+    truce_months = 60
+
+    good_relation_prestige_factor = 1
+    good_relation_infamy_factor = 1
+    good_relation_militancy_factor = 1
+
+    can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
+        exists = yes
+        number_of_states = 2
+    }
+
+    allowed_states = {
+        any_owned_province = {
+            OR = { province_id = 2578 province_id = 2308 }
+        }
+    }
+
+    po_demand_state = yes
+
+    war_name = CDS_TACNA_WAR
+}

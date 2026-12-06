@@ -1179,11 +1179,13 @@ PEU_2297 = { 2302 2297 2299 2301 } #Ica
 
 PEU_2300 = { 2295 2300 2293 2296 2298 } #Lima
 
-PEU_2303 = { 2303 2304 2578 } #Arequipa
+PEU_2303 = { 2303 2304 } #Arequipa
+
+PEU_2578 = { 2578 2308 } #Tacna y Arica
 
 BOL_2305 = { 2313 2314 2312 } #Atacama
 
-BOL_2309 = { 2305 2307 2308 2309 } #Antofagasta
+BOL_2309 = { 2305 2307 2309 } #Antofagasta
 
 BOL_2317 = { 2317 2316 2318 } #Santa Cruz
 
@@ -1239,7 +1241,9 @@ NGL_2329 = { 2329 } #Cautin
 
 NGL_3324 = { 3324 } #Tolten
 
-CHL_2332 = { 2332 2333 2334 2335 2336 } #Araucania
+CHL_2332 = { 2332 2336 } #Los Lagos
+
+CHL_2334 = { 2333 2334 2335 } #Magallanes
 
 ARG_2355 = { 2348 2355 2353 2354 2350 2351 2352 2349 } #Buenos Aires
 

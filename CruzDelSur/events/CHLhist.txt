@@ -20,6 +20,7 @@ country_event = {
             2399 = { empty = yes }
             2400 = { empty = yes }
         }
+        always = no # CDS: replaced by the Patagonian question (events/CDS_South.txt)
         has_country_flag = occupation_of_araucania
     }
 
