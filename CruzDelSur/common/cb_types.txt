@@ -157,6 +157,8 @@ dismantle_cb = {
     good_relation_militancy_factor = 0
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             is_greater_power = yes
             is_secondary_power = yes
@@ -230,6 +232,8 @@ dismantle_cb_add = {
     good_relation_militancy_factor = 0
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         NOT = { has_country_modifier = neutrality_modifier }
         NOT = { has_country_flag = dismantle_declared }
@@ -299,6 +303,8 @@ dismantle_cb_add_new = {
     good_relation_militancy_factor = 0
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         NOT = { has_country_flag = dismantle_declared }
         NOT = { has_country_modifier = neutrality_modifier }
@@ -370,6 +376,8 @@ great_war_penalty_cb = {
     war_name = WAR_NAME
 
     #can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
     #    NOT = { is_our_vassal = THIS }
     #    is_disarmed = no
     #}
@@ -406,6 +414,8 @@ acquire_core_state = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -496,6 +506,8 @@ acquire_all_cores = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         always = no
         NOT = { is_our_vassal = THIS }
         number_of_states = 2 # annex if you want their last state
@@ -573,6 +585,8 @@ restore_austrian_empire = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         THIS = {
             OR = {
@@ -688,6 +702,8 @@ colonial_reconquest_cb = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             AND = {
                 THIS = {
@@ -788,6 +804,8 @@ restore_america = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         war_policy = jingoism
         NOT = { is_our_vassal = THIS }
         THIS = {
@@ -874,6 +892,8 @@ claim_holy_land = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         THIS = {
             is_greater_power = yes
@@ -981,6 +1001,8 @@ unification_casus_belli = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         is_vassal = no
         NOT = { is_our_vassal = THIS }
         NOT = { tag = PRU }
@@ -1067,6 +1089,8 @@ civil_war = {
     crisis = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         always = no
     }
@@ -1122,6 +1146,8 @@ unification_annex_casus_belli = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         is_vassal = no
         NOT = { is_our_vassal = THIS }
         THIS = {
@@ -1195,6 +1221,8 @@ annex_core_country = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -1265,6 +1293,8 @@ add_to_sphere = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -1375,6 +1405,8 @@ liberate_puppet = {
 	
 	
 	can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
 		NOT = {
 			is_our_vassal = THIS
 			has_country_modifier = neutrality
@@ -1610,6 +1642,8 @@ liberate_puppet_state = {
 	
 	
 	can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
 		NOT = {
 			is_our_vassal = THIS
 			has_country_modifier = neutrality
@@ -1979,6 +2013,8 @@ unification_humiliate_cb = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         THIS = {
             culture_has_union_tag = yes
@@ -2045,6 +2081,8 @@ unification_GP_humiliate = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         NOT = { tag = KUK }
         NOT = { tag = UBD }
@@ -2124,6 +2162,8 @@ unification_release_puppet_cb = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         num_of_vassals_no_substates = 1
         THIS = {
@@ -2197,6 +2237,8 @@ unification_add_to_sphere = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         is_greater_power = no
         is_vassal = no
@@ -2260,6 +2302,8 @@ take_from_sphere = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -2366,6 +2410,8 @@ free_peoples = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -2740,6 +2786,8 @@ liberate_country = {
 
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -3051,6 +3099,8 @@ free_allied_cores = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -3166,6 +3216,8 @@ free_balkans = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         is_vassal = no
         number_of_states = 2
@@ -3309,6 +3361,8 @@ monroe_doctrine = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         THIS = {
             tag = USA
             government = democracy
@@ -3462,6 +3516,8 @@ oriental_crisis = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         is_vassal = no
         number_of_states = 2
@@ -3538,6 +3594,8 @@ release_puppet = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -3614,6 +3672,8 @@ release_puppet_AI = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -3706,6 +3766,8 @@ gunboat = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         OR = {
             has_country_modifier = in_bankrupcy
@@ -3767,6 +3829,8 @@ cut_down_to_size = {
     war_name = CUT_DOWN_TO_SIZE_WAR_NAME
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -3918,6 +3982,8 @@ great_game_cb = {
     war_name = WAR_PUPPET_NAME
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         is_vassal = no
         civilized = no
         NOT = {
@@ -4019,6 +4085,8 @@ restore_british_raj = {
     war_name = WAR_BRITISH_RAJ_NAME
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         is_vassal = no
         is_disarmed = no
         civilized = no
@@ -4105,6 +4173,8 @@ humiliate = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -4216,6 +4286,8 @@ place_in_the_sun = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -4418,6 +4490,8 @@ acquire_state = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -4674,6 +4748,8 @@ china_acquire_state = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         neighbour = THIS
         OR = {
@@ -4806,6 +4882,8 @@ sahel_jihad_cb = {
     good_relation_militancy_factor = 0
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             AND = {
                 THIS = { total_amount_of_ships = 5 }
@@ -4890,6 +4968,8 @@ demand_concession_casus_belli = {
     always = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -5100,6 +5180,8 @@ demand_concession_NI_casus_belli = {
     always = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -5305,6 +5387,8 @@ demand_concession_BC_casus_belli = {
     always = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -5504,6 +5588,8 @@ rude_boy = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         badboy = 1
         is_disarmed = no
@@ -5545,6 +5631,8 @@ conquest = {
     crisis = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -5780,6 +5868,8 @@ annex_africa = {
     good_relation_militancy_factor = 0
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             AND = {
                 THIS = { total_amount_of_ships = 5 }
@@ -6795,6 +6885,8 @@ annex_africa_full = {
     good_relation_militancy_factor = 0
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             AND = {
                 THIS = { total_amount_of_ships = 5 }
@@ -7338,6 +7430,8 @@ establish_protectorate_casus_belli = {
     always = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -7517,6 +7611,8 @@ establish_protectorate_NI_casus_belli = {
     always = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -7689,6 +7785,8 @@ establish_protectorate_BC_casus_belli = {
     always = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -7846,6 +7944,8 @@ status_quo = {
     constructing_cb = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         always = no
     }
@@ -7882,6 +7982,8 @@ cut_down_to_size_boxer = {
     crisis = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         tag = QNG
         civilized = no
         has_country_flag = boxers_appeared
@@ -7944,6 +8046,8 @@ make_puppet = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -8041,6 +8145,8 @@ become_independent = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         is_our_vassal = THIS
         THIS = { is_substate = no }
         NOT = { has_country_modifier = neutrality_modifier }
@@ -8101,6 +8207,8 @@ uninstall_communist_gov_cb = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         THIS = { NOT = { ruling_party_ideology = communist } }
         government = proletarian_dictatorship
         is_vassal = no
@@ -8157,6 +8265,8 @@ great_war_install_democracy = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         THIS = {
             has_country_flag = in_great_war
             is_greater_power = yes
@@ -8217,6 +8327,8 @@ great_war_install_fascism = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         THIS = {
             has_country_flag = in_great_war
             is_greater_power = yes
@@ -8271,6 +8383,8 @@ great_war_install_communism = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         THIS = {
             has_country_flag = in_great_war
             is_greater_power = yes
@@ -8325,6 +8439,8 @@ install_democracy = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         THIS = {
             NOT = { has_country_flag = in_great_war }
             is_greater_power = yes
@@ -8410,6 +8526,8 @@ install_fascism = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         THIS = {
             NOT = { has_country_flag = in_great_war }
             government = fascist_dictatorship
@@ -8488,6 +8606,8 @@ install_communism = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         THIS = {
             NOT = { has_country_flag = in_great_war }
             government = proletarian_dictatorship
@@ -8570,6 +8690,8 @@ acquire_substate_region = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         num_of_substates = 1 # if has any substate
         THIS = { ai = no }
@@ -8675,6 +8797,8 @@ dismantle_forts = {
 
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -8773,6 +8897,8 @@ call_allies_cb = {
     good_relation_militancy_factor = 0
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         THIS = { ai = yes }
         always = no
     }
@@ -8808,6 +8934,8 @@ acquire_any_state = {
     good_relation_militancy_factor = 0
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         is_vassal = no
         NOT = { is_our_vassal = THIS }
         always = no
@@ -8859,6 +8987,8 @@ conquest_any = {
     crisis = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         is_vassal = no
         always = no
@@ -8933,6 +9063,8 @@ treaty_port_casus_belli = {
     always = no
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         THIS = {
             civilized = yes
@@ -9076,6 +9208,8 @@ install_fascism_make_puppet = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         is_vassal = no
     }
@@ -9117,6 +9251,8 @@ install_communism_make_puppet = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         is_vassal = no
     }
@@ -9158,6 +9294,8 @@ install_democracy_make_puppet = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         is_vassal = no
     }
@@ -9200,6 +9338,8 @@ colonial_conquest = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             AND = {
                 THIS = { total_amount_of_ships = 5 }
@@ -9665,6 +9805,8 @@ colonial_conquest_full = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             AND = {
                 THIS = { total_amount_of_ships = 5 }
@@ -9974,6 +10116,8 @@ war_reparations = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -10070,6 +10214,8 @@ claim_colonial_region = {
     good_relation_militancy_factor = 0
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         NOT = { has_country_flag = post_colonial_country }
         number_of_states = 2
@@ -10743,6 +10889,8 @@ claim_colonial_region_full = {
     always = yes
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         NOT = { is_our_vassal = THIS }
         NOT = { has_country_flag = post_colonial_country }
         NOT = { number_of_states = 2 }
@@ -11117,6 +11265,8 @@ steal_puppet = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         OR = {
             NOT = { has_country_modifier = war_focus }
             THIS = {
@@ -11239,6 +11389,8 @@ steal_puppet = {
     # good_relation_militancy_factor = 0
 
     # can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         # NOT = { is_our_vassal = THIS }
         # NOT = { in_sphere = THIS }
         # OR = {
@@ -11303,6 +11455,8 @@ negotiated_transfer = {
     construction_speed = 2.0
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
         number_of_states = 2 # annex if you want their last state
         is_independant = yes
         ai = no
@@ -11349,6 +11503,8 @@ take_capital = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
 		#AI wont use this to prevent them from spamming it and creating border gore
 		THIS = { ai = no }
         OR = {
@@ -11474,6 +11630,8 @@ demand_concession_capital = {
     good_relation_militancy_factor = 1
 
     can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
 		#AI wont use this to prevent them from spamming it and creating border gore
 		THIS = { ai = no }
         OR = {
@@ -11689,6 +11847,8 @@ demand_concession_capital = {
 #	good_relation_militancy_factor = 1
 #
 #	can_use = {
+        # CDS: Tapihue guard
+        NOT = { AND = { has_country_flag = tapihue_treaty THIS = { has_country_flag = bound_by_tapihue } } }
 #		NOT = {
 #			OR = {
 #				has_country_flag = neutral
@@ -11720,3 +11880,90 @@ demand_concession_capital = {
 #		}
 #	}
 #}
+
+# ---------------------------------------------------------------------------
+# Cruz del Sur - Occupation of Araucania (triggered by events/CDS_Araucania.txt)
+# ---------------------------------------------------------------------------
+cds_frontier_advance = {
+    sprite_index = 6
+    is_triggered_only = yes
+    months = 36
+    crisis = no
+
+    badboy_factor = 0.5
+    prestige_factor = 1
+    peace_cost_factor = 0.5
+    penalty_factor = 1
+
+    break_truce_prestige_factor = 1
+    break_truce_infamy_factor = 1
+    break_truce_militancy_factor = 1
+    truce_months = 36
+
+    good_relation_prestige_factor = 1
+    good_relation_infamy_factor = 1
+    good_relation_militancy_factor = 1
+
+    can_use = {
+        exists = yes
+        number_of_states = 2
+    }
+
+    allowed_states = {
+        any_owned_province = {
+            OR = {
+                province_id = 3323
+                AND = { province_id = 2329 THIS = { owns = 3323 } }
+            }
+        }
+    }
+
+    po_demand_state = yes
+
+    war_name = CDS_FRONTIER_WAR
+
+    on_add = {
+        move_issue_percentage = {
+            from = pacifism
+            to = pro_military
+            value = 0.1
+        }
+    }
+}
+
+cds_frontier_final = {
+    sprite_index = 6
+    is_triggered_only = yes
+    months = 36
+    crisis = no
+
+    badboy_factor = 0.5
+    prestige_factor = 1
+    peace_cost_factor = 0.5
+    penalty_factor = 1
+
+    break_truce_prestige_factor = 1
+    break_truce_infamy_factor = 1
+    break_truce_militancy_factor = 1
+    truce_months = 36
+
+    good_relation_prestige_factor = 1
+    good_relation_infamy_factor = 1
+    good_relation_militancy_factor = 1
+
+    can_use = {
+        exists = yes
+    }
+
+    po_annex = yes
+
+    war_name = CDS_FRONTIER_WAR
+
+    on_add = {
+        move_issue_percentage = {
+            from = pacifism
+            to = pro_military
+            value = 0.1
+        }
+    }
+}

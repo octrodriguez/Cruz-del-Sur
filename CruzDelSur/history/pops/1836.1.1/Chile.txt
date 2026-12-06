@@ -546,50 +546,6 @@
     }
 }
 #Temuco (36000/9000 POPS)
-2329 = {
-    aristocrats = {
-        culture = mapuche
-        religion = animist
-        size = 500
-    }
-
-    clergymen = {
-        culture = mapuche
-        religion = animist
-        size = 250
-    }
-
-    artisans = {
-        culture = mapuche
-        religion = animist
-        size = 700
-    }
-
-    soldiers = {
-        culture = mapuche
-        religion = animist
-        size = 9000
-    }
-
-    farmers = {
-        culture = mapuche
-        religion = animist
-        size = 15000
-    }
-
-    artisans = {
-        culture = south_andean
-        religion = catholic
-        size = 150
-    }
-
-    farmers = {
-        culture = south_andean
-        religion = catholic
-        size = 800
-    }
-
-}
 #Cauquenes (68000/17000 POPS)
 2330 = {
     aristocrats = {
@@ -858,3 +814,127 @@
     }
 
 }
+
+3323 = {
+    aristocrats = {
+        culture = mapuche
+        religion = animist
+        size = 150
+    }
+
+    clergymen = {
+        culture = mapuche
+        religion = animist
+        size = 80
+    }
+
+    artisans = {
+        culture = mapuche
+        religion = animist
+        size = 200
+    }
+
+    soldiers = {
+        culture = mapuche
+        religion = animist
+        size = 3000
+    }
+
+    farmers = {
+        culture = mapuche
+        religion = animist
+        size = 5000
+    }
+
+    artisans = {
+        culture = south_andean
+        religion = catholic
+        size = 120
+    }
+
+    farmers = {
+        culture = south_andean
+        religion = catholic
+        size = 700
+    }
+
+}
+
+2329 = {
+    aristocrats = {
+        culture = mapuche
+        religion = animist
+        size = 200
+    }
+
+    clergymen = {
+        culture = mapuche
+        religion = animist
+        size = 100
+    }
+
+    artisans = {
+        culture = mapuche
+        religion = animist
+        size = 300
+    }
+
+    soldiers = {
+        culture = mapuche
+        religion = animist
+        size = 3500
+    }
+
+    farmers = {
+        culture = mapuche
+        religion = animist
+        size = 5500
+    }
+
+    artisans = {
+        culture = south_andean
+        religion = catholic
+        size = 30
+    }
+
+    farmers = {
+        culture = south_andean
+        religion = catholic
+        size = 100
+    }
+
+}
+
+3324 = {
+    aristocrats = {
+        culture = mapuche
+        religion = animist
+        size = 150
+    }
+
+    clergymen = {
+        culture = mapuche
+        religion = animist
+        size = 70
+    }
+
+    artisans = {
+        culture = mapuche
+        religion = animist
+        size = 200
+    }
+
+    soldiers = {
+        culture = mapuche
+        religion = animist
+        size = 2500
+    }
+
+    farmers = {
+        culture = mapuche
+        religion = animist
+        size = 4500
+    }
+
+}
+

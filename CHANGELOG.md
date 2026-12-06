@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.4.0 — Tapihue and the occupation of Araucanía
+
+- **Map:** Temuco split into three provinces/states: Malleco (3323), Cautín
+  (2329) and Toltén (3324), all Ngulumapu in 1836 and 1861. Delete the map
+  cache after updating.
+- **Treaty of Tapihue:** while Ngulumapu holds `tapihue_treaty`, Chile
+  (`bound_by_tapihue`) cannot use any casus belli against it. The guard is
+  inserted in every `can_use` by `tools/apply_tapihue_guard.py` (re-run after
+  upstream merges). Chile may repudiate the treaty (infamy, prestige loss,
+  Mapuche morale bonus).
+- **Phased occupation** (`decisions/CDS_Araucania.txt`, `events/CDS_Araucania.txt`):
+  Malleco line (1858+), Cautín (1866+), Toltén–Villarrica (1876+). Each phase:
+  parliament with compensation (Ngulumapu may accept or refuse) or advance by
+  force (breaks Tapihue, triggered CB). 1881-style general uprising if force was
+  used; final "land question" event with generous or reduced radicación.
+- New CBs `cds_frontier_advance` (demand state, phased) and `cds_frontier_final`
+  (annex); new event modifiers; localisation in `000_CDS_araucania.csv`.
+- HPMP's `occupation_of_araucania` decision (far-south colonisation) renamed
+  "Colonise the Far South".
+
 ## 0.3.0 — Mapuche, step 1
 
 - Culture `patagonian` renamed to `mapuche`; new cultures `tehuelche`, `selknam`

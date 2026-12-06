@@ -1231,7 +1231,13 @@ ENG_2132 = { 2132 2129 2130 } #South Atlantic Islands
 
 CHL_2322 = { 2324 2322 2323 2326 2325 } #Santiago
 
-CHL_2327 = { 2329 2327 2330 2331 2328 } #Los Rios
+CHL_2327 = { 2327 2330 2331 2328 } #Los Rios
+
+NGL_3323 = { 3323 } #Malleco
+
+NGL_2329 = { 2329 } #Cautin
+
+NGL_3324 = { 3324 } #Tolten
 
 CHL_2332 = { 2332 2333 2334 2335 2336 } #Araucania
 

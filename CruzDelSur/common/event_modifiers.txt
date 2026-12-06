@@ -2806,3 +2806,48 @@ new_capital_modifier = {
 	icon = 19
 }
 
+#### Cruz del Sur - Araucania
+cds_tapihue_betrayed = {
+    land_organisation = 0.15
+    org_regain = 0.15
+    mobilisation_size = 0.05
+    icon = 3
+}
+
+cds_weichan = {
+    land_organisation = 0.1
+    mobilisation_size = 0.05
+    icon = 3
+}
+
+cds_frontier_cooldown = {
+    icon = 3
+}
+
+cds_parliament_compensation = {
+    prestige = -0.02
+    icon = 3
+}
+
+cds_unresolved_land_question = {
+    non_accepted_pop_militancy_modifier = 0.02
+    administrative_efficiency_modifier = -0.02
+    icon = 3
+}
+
+cds_generous_radicacion = {
+    non_accepted_pop_militancy_modifier = -0.01
+    icon = 3
+}
+
+cds_araucania_colonisation = {
+    immigrant_attract = 0.2
+    farm_rgo_size = 0.1
+    icon = 3
+}
+
+cds_mapuche_reservations = {
+    pop_militancy_modifier = 0.02
+    life_rating = -0.1
+    icon = 3
+}

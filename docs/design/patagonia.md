@@ -159,10 +159,8 @@ clash with UI localisation keys.)
 | `PTG` | Kingdom of Araucanía and Patagonia | Formable *(alt)* | Constitutional monarchy, **unciv** unless reformed |
 
 Notes:
-- With the current map, Ngulumapu is a one-province nation. **Phase 2 (map
-  work):** split Temuco into Arauco/Angol–Malleco (nagche) and Cautín–Toltén
-  (wenteche/lafkenche) so the occupation can advance line by line. Until then,
-  frontier "lines" are modelled with flags and forts.
+- **Implemented (0.4.0):** Temuco split into Malleco (3323), Cautín (2329) and
+  Toltén (3324), one state each, so the occupation advances line by line.
 - 1861 bookmark: Temuco still `NGL`; Punta Arenas Chilean; Pampas tags alive.
 
 ### 3.3 Fix the HPMP hacks
@@ -229,7 +227,9 @@ player, and a releasable `NGL` if militancy explodes.
 ## 5. Chile: the frontier
 
 ### 5.1 The occupation as a phased campaign
-Replaces decision `occupation_of_araucania` / event 97080. Unlock after ~1858
+**Implemented (0.4.0)** in `decisions/CDS_Araucania.txt` and
+`events/CDS_Araucania.txt`; Tapihue blocks Chilean CBs until repudiated or a
+frontier CB is fired. Unlock after ~1858
 (Saavedra's plan, 1861). Each phase needs forts (province buildings), money and
 troops on the border, and triggers Mapuche responses:
 

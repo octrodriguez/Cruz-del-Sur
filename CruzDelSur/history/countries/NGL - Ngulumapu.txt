@@ -35,6 +35,7 @@ citizens_rights = primary_culture_only
 border_policy = open_borders
 
 set_country_flag = animist_country
+set_country_flag = tapihue_treaty
 # No lacking_writing_system: Mapuche lonkos kept diplomatic correspondence
 # through scribes (19th-century Mapuche epistolary corpus), so the unciv
 # reform path stays open.

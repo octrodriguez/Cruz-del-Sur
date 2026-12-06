@@ -20,7 +20,7 @@ army = {
     regiment = {
         name = "1st Wenteche Lancers"
         type = cavalry
-        home = 2329
+        home = 3323
     }
     regiment = {
         name = "2nd Nagche Lancers"
@@ -30,6 +30,6 @@ army = {
     regiment = {
         name = "1st Lafkenche Konas"
         type = irregular
-        home = 2329
+        home = 3324
     }
 }

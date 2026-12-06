@@ -1,0 +1,115 @@
+# Cruz del Sur - Treaty of Tapihue and the occupation of Araucania
+# See docs/design/patagonia.md (sections 4-5).
+
+political_decisions = {
+
+    # Chile formally renounces the Treaty of Tapihue (1825).
+    cds_repudiate_tapihue = {
+        picture = conquest_of_the_desert
+        potential = {
+            has_country_flag = bound_by_tapihue
+            NGL = { exists = yes has_country_flag = tapihue_treaty }
+        }
+
+        allow = {
+            war = no
+        }
+
+        effect = {
+            clr_country_flag = bound_by_tapihue
+            badboy = 3
+            prestige = -10
+            NGL = {
+                clr_country_flag = tapihue_treaty
+                add_country_modifier = { name = cds_tapihue_betrayed duration = 3650 }
+                country_event = 7711010
+            }
+        }
+
+        ai_will_do = { factor = 0 }
+    }
+
+    # Phase I - the Malleco line (Saavedra's plan, 1861)
+    cds_frontier_malleco = {
+        picture = conquest_of_the_desert
+        potential = {
+            tag = CHL
+            owns = 2331
+            NGL = { exists = yes owns = 3323 }
+            NOT = { has_country_modifier = cds_frontier_cooldown }
+        }
+
+        allow = {
+            war = no
+            year = 1858
+            money = 15000
+        }
+
+        effect = {
+            treasury = -10000
+            add_country_modifier = { name = cds_frontier_cooldown duration = 1825 }
+            country_event = 7711001
+        }
+
+        ai_will_do = {
+            factor = 1
+            modifier = { factor = 0 NOT = { year = 1861 } }
+        }
+    }
+
+    # Phase II - Cautin (Quilapan's war, Traiguen line, 1867-1871)
+    cds_frontier_cautin = {
+        picture = conquest_of_the_desert
+        potential = {
+            tag = CHL
+            owns = 3323
+            NGL = { exists = yes owns = 2329 }
+            NOT = { has_country_modifier = cds_frontier_cooldown }
+        }
+
+        allow = {
+            war = no
+            year = 1866
+            money = 20000
+        }
+
+        effect = {
+            treasury = -12000
+            add_country_modifier = { name = cds_frontier_cooldown duration = 1825 }
+            country_event = 7711003
+        }
+
+        ai_will_do = {
+            factor = 1
+            modifier = { factor = 0 NOT = { year = 1868 } }
+        }
+    }
+
+    # Phase III - Tolten and Villarrica (final offensive, 1879-1883)
+    cds_frontier_tolten = {
+        picture = conquest_of_the_desert
+        potential = {
+            tag = CHL
+            owns = 2329
+            NGL = { exists = yes owns = 3324 }
+            NOT = { has_country_modifier = cds_frontier_cooldown }
+        }
+
+        allow = {
+            war = no
+            year = 1876
+            money = 20000
+        }
+
+        effect = {
+            treasury = -12000
+            add_country_modifier = { name = cds_frontier_cooldown duration = 1825 }
+            country_event = 7711005
+        }
+
+        ai_will_do = {
+            factor = 1
+            modifier = { factor = 0 NOT = { year = 1879 } }
+        }
+    }
+}

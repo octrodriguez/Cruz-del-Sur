@@ -43,6 +43,8 @@ After updating, delete the map and gfx cache in
 - Check `Documents\Paradox Interactive\Victoria II\CruzDelSur\logs\error.log`
   after every test launch.
 
+- `tools/apply_tapihue_guard.py` re-inserts the Tapihue guard into
+  `common/cb_types.txt` (idempotent); run it after merging upstream HPMP changes.
 - `tools/gen_setup_events.py` regenerates the setup events from the option
   decisions. Do not edit `events/CDS_GameSetup.txt` by hand.
 
