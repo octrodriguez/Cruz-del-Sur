@@ -516,31 +516,31 @@
     }
 
     aristocrats = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 100
     }
 
     clergymen = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 50
     }
 
     artisans = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 300
     }
 
     soldiers = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 75
     }
 
     farmers = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 5475
     }
@@ -548,64 +548,47 @@
 #Temuco (36000/9000 POPS)
 2329 = {
     aristocrats = {
-        culture = south_andean
-        religion = catholic
-        size = 125
+        culture = mapuche
+        religion = animist
+        size = 500
     }
 
     clergymen = {
-        culture = south_andean
-        religion = catholic
-        size = 50
-    }
-
-    artisans = {
-        culture = south_andean
-        religion = catholic
+        culture = mapuche
+        religion = animist
         size = 250
     }
 
+    artisans = {
+        culture = mapuche
+        religion = animist
+        size = 700
+    }
+
     soldiers = {
-        culture = south_andean
-        religion = catholic
-        size = 50
+        culture = mapuche
+        religion = animist
+        size = 9000
     }
 
     farmers = {
-        culture = south_andean
-        religion = catholic
-        size = 4525
-    }
-
-    aristocrats = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
-        size = 50
-    }
-
-    clergymen = {
-        culture = patagonian
-        religion = animist
-        size = 75
+        size = 15000
     }
 
     artisans = {
-        culture = patagonian
-        religion = animist
-        size = 200
-    }
-
-    soldiers = {
-        culture = patagonian
-        religion = animist
-        size = 50
+        culture = south_andean
+        religion = catholic
+        size = 150
     }
 
     farmers = {
-        culture = patagonian
-        religion = animist
-        size = 3625
+        culture = south_andean
+        religion = catholic
+        size = 800
     }
+
 }
 #Cauquenes (68000/17000 POPS)
 2330 = {
@@ -672,31 +655,31 @@
     }
 
     aristocrats = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 25
     }
 
     clergymen = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 50
     }
 
     artisans = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 100
     }
 
     soldiers = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 25
     }
 
     farmers = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 1800
     }
@@ -748,31 +731,31 @@
     }
 
     aristocrats = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 75
     }
 
     clergymen = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 75
     }
 
     artisans = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 200
     }
 
     soldiers = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 50
     }
 
     farmers = {
-        culture = patagonian
+        culture = mapuche
         religion = animist
         size = 3600
     }
@@ -781,31 +764,31 @@
 #Puerto Aisen (12000/3000 POPS)
 2333 = {
     aristocrats = {
-        culture = patagonian
+        culture = fuegian
         religion = animist
         size = 50
     }
 
     clergymen = {
-        culture = patagonian
+        culture = fuegian
         religion = animist
         size = 75
     }
 
     artisans = {
-        culture = patagonian
+        culture = fuegian
         religion = animist
         size = 150
     }
 
     soldiers = {
-        culture = patagonian
+        culture = fuegian
         religion = animist
         size = 25
     }
 
     farmers = {
-        culture = patagonian
+        culture = fuegian
         religion = animist
         size = 2700
     }
@@ -813,31 +796,31 @@
 #Punta Arenas (8000/2000 POPS)
 2334 = {
     aristocrats = {
-        culture = patagonian
+        culture = tehuelche
         religion = animist
         size = 25
     }
 
     clergymen = {
-        culture = patagonian
+        culture = tehuelche
         religion = animist
         size = 50
     }
 
     artisans = {
-        culture = patagonian
+        culture = tehuelche
         religion = animist
         size = 100
     }
 
     soldiers = {
-        culture = patagonian
+        culture = tehuelche
         religion = animist
         size = 25
     }
 
     farmers = {
-        culture = patagonian
+        culture = tehuelche
         religion = animist
         size = 1800
     }
@@ -845,31 +828,31 @@
 #Porvenir (4000/1000 POPS)
 2335 = {
     aristocrats = {
-        culture = patagonian
+        culture = selknam
         religion = animist
         size = 10
     }
 
     clergymen = {
-        culture = patagonian
+        culture = selknam
         religion = animist
         size = 25
     }
 
     artisans = {
-        culture = patagonian
+        culture = selknam
         religion = animist
         size = 50
     }
 
     soldiers = {
-        culture = patagonian
+        culture = selknam
         religion = animist
         size = 15
     }
 
     farmers = {
-        culture = patagonian
+        culture = selknam
         religion = animist
         size = 900
     }

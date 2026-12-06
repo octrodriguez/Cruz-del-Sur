@@ -170,8 +170,8 @@ political_decisions = {
                 owner = { add_accepted_culture = amazonian }
             }
             random_owned = {
-                limit = { is_core = THIS any_pop = { has_pop_culture = patagonian } NOT = { owner = { accepted_culture = patagonian } } }
-                owner = { add_accepted_culture = patagonian }
+                limit = { is_core = THIS any_pop = { has_pop_culture = mapuche } NOT = { owner = { accepted_culture = mapuche } } }
+                owner = { add_accepted_culture = mapuche }
             }
             random_owned = {
                 limit = { is_core = THIS any_pop = { has_pop_culture = tupinamba } NOT = { owner = { accepted_culture = tupinamba } } }

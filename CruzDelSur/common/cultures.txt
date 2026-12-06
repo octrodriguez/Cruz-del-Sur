@@ -1769,7 +1769,7 @@ native_american = {
         last_names = { Arawá Arawak Bororo Garifuna Gê Guayaná Jeikó Kaingang Kalinago Kamakán
         Karajá Kayapó Matsés Maxakalí Purí Timbira Xavante Xerente Xokieng Yanomamö }
     }
-    patagonian = {
+    mapuche = {
         color = {88 99 133}
         first_names = { Agustín Antonio Aquiles Arturo Aurelio Bernardo Carlos Claudio Diego Facundo
         Félix Fernando Francisco Gerardo Gregorio Hugo Ignacio José Juan Luis
@@ -1778,6 +1778,24 @@ native_american = {
         last_names = { Aliwen Amuylifko Aukan Ayllapan Chiguay Cumin Curumilla Epulewfu Foyelkay Guaiquil
         Huichaman Ilwen Kayupi Kumlafken Kvlapi Leviñanco Lincoman Marifil Melifilu Millakoyam
         Millapani Nahuel Ñanku Paillacar Pillancar Quelin Remultray Unquen Waikimill Yankvleufu }
+    }
+    tehuelche = {
+        color = {150 118 70}
+        first_names = { Antonio Casimiro Francisco Jackechan José Juan Manuel Martín Pedro Santiago
+        Tomás Domingo Samuel Gregorio Gabriel Luis }
+
+        last_names = { Biguá Orkeke Kankel Papon Mulato Chiquichano Quilchamal Yeuque Sacamata Kongre
+        Patáttel Nahuelquir Chacay Kalakapa Manquel }
+    }
+    selknam = {
+        color = {170 60 40}
+        first_names = { Lola Ángela Federico José Luis Pedro Tomás Juan }
+        last_names = { Kiepja Tenenesk Halimink Loij Kostelen Toin Minkiyolh Kautenk Ishtohn }
+    }
+    fuegian = {
+        color = {60 120 150}
+        first_names = { Cristina Jemmy Thomas Juan José Rosa Ursula Pedro }
+        last_names = { Orundellico Calderón Yokcushlu Cushpij Zapata Messier Tonko Kawes Alacaluf }
     }
     tupinamba = {
         color = {43 212 67}

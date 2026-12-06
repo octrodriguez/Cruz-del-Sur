@@ -1,6 +1,6 @@
-owner = CHL
-controller = CHL
-add_core = CHL
+owner = NGL
+controller = NGL
+add_core = NGL
 add_core = PTG
 trade_goods = wool
 terrain = montane_forest

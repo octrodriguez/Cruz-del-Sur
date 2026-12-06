@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.0 — Mapuche, step 1
+
+- Culture `patagonian` renamed to `mapuche`; new cultures `tehuelche`, `selknam`
+  and `fuegian` (Kawésqar-Yagán). Southern Patagonian and Fuegian pops
+  reassigned accordingly (1836 and 1861).
+- New playable unciv tag **`NGL` (Ngulumapu)** owning Temuco/Araucanía (2329) in
+  1836 and 1861; Chile loses its core there. Temuco pops rebuilt as a Mapuche
+  majority with a small Chilean frontier population.
+- OOBs with Mañil (1836) and Quilapán (1861); flags based on the guñelve star.
+- See `docs/design/patagonia.md` for the full plan.
+
 ## 0.2.0 — Game setup events
 
 - New start-of-game setup chain (`events/CDS_GameSetup.txt`, IDs 7710000–7710099):

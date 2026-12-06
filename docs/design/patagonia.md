@@ -144,14 +144,15 @@ Split `patagonian` into a new **`southern_cone_native`** group (or keep
 | `fuegian` | Kawésqar/Yagán, western channels | small pops |
 
 Ranqueles and Salineros are Mapuche-ised Pampas groups: `mapuche` culture,
-separate tags.
+separate tags. (`MAP` and `SLG` were avoided: `SLG` is Selangor and `MAP` may
+clash with UI localisation keys.)
 
 ### 3.2 Tags (1836)
 
 | Tag | Name | Provinces (current map) | Type |
 |---|---|---|---|
-| `MAP` | **Ngulumapu** / Wallmapu (Araucanía) | Temuco (2329) | Unciv, playable |
-| `SLG` | **Salinas Grandes** (Calfucurá's confederation) | Curacó (2395), Trenque Lauquen (2353) | Unciv, playable |
+| `NGL` | **Ngulumapu** / Wallmapu (Araucanía) | Temuco (2329) | Unciv, playable — **implemented (0.3.0)** |
+| `SGR` | **Salinas Grandes** (Calfucurá's confederation) | Curacó (2395), Trenque Lauquen (2353) | Unciv, playable |
 | `RNK` | **Ranquel** (Leuvucó) | Telén (2393), Renancó (2382) | Unciv, playable |
 | `MZN` | **País de las Manzanas** (Sayhueque) | Neuquén (2391), Bariloche (2394) | Unciv, optional |
 | — | Tehuelche, Selk'nam, Fuegian | Southern Patagonia, Tierra del Fuego | Pops only (nomadic), colonisable |
@@ -162,7 +163,7 @@ Notes:
   work):** split Temuco into Arauco/Angol–Malleco (nagche) and Cautín–Toltén
   (wenteche/lafkenche) so the occupation can advance line by line. Until then,
   frontier "lines" are modelled with flags and forts.
-- 1861 bookmark: Temuco still `MAP`; Punta Arenas Chilean; Pampas tags alive.
+- 1861 bookmark: Temuco still `NGL`; Punta Arenas Chilean; Pampas tags alive.
 
 ### 3.3 Fix the HPMP hacks
 - Replace "secede empty province + literacy −0.99" with **war/treaty-based
@@ -173,14 +174,14 @@ Notes:
 
 ---
 
-## 4. Playing the Mapuche (MAP)
+## 4. Playing the Mapuche (NGL)
 
 ### 4.1 Core loop: *Koyagtun* (parliaments)
 Hub decision → event menu, once per few years:
 - **Renew the treaty with Chile/Argentina:** stability, trade income; Chile
   loses its CB while the treaty holds; breaking it costs Chile infamy and
   prestige (Tapihue as a live mechanic).
-- **Frontier trade:** cattle, horses, salt, textiles. Bonus if allied with SLG
+- **Frontier trade:** cattle, horses, salt, textiles. Bonus if allied with SGR
   (the trans-Andean cattle route to Chilean markets).
 - **Demand rations/subsidies** (Rosas-era policy): money now, dependency later.
 - **Invite missionaries/schools** (Capuchins, Anglican mission at Quepe):
@@ -221,7 +222,7 @@ Hub decision → event menu, once per few years:
 Content shifts to the **land question** inside Chile: radicación choices
 (§5.2), then Sociedad Caupolicán (1910), Federación Araucana (1921/22),
 Manquilef in Congress (1926), the 1927 division law — events for the Chilean
-player, and a releasable `MAP` if militancy explodes.
+player, and a releasable `NGL` if militancy explodes.
 
 ---
 
@@ -266,7 +267,7 @@ A **claim score** per side (country variables via flags/modifier tiers), built b
 - **Expeditions:** Chilean naval surveys (Simpson in Aysén, strait charting) vs
   Argentine (Piedra Buena, Moreno). Decisions with cost and risk.
 - **Indigenous diplomacy:** treaties with Tehuelche caciques (Casimiro switched
-  to Argentina in 1866) and with SLG/RNK/MZN.
+  to Argentina in 1866) and with SGR/RNK/MZN.
 - **Naval presence:** seizure events (*Jeanne Amélie*, *Devonshire*): prestige
   and claim vs war tension.
 
@@ -330,11 +331,11 @@ with a chain from 1884:
 
 ## 8. Roadmap
 
-1. Cultures split + `MAP` tag + Temuco history change (1836/1861) — playable
+1. Cultures split + `NGL` tag + Temuco history change (1836/1861) — playable
    minimal Mapuche.
 2. Replace the occupation decision with the phased frontier (§5.1).
 3. Parliaments, factions and malón (§4).
-4. Pampas tags (SLG, RNK, MZN) and Argentina's conquest rework.
+4. Pampas tags (SGR, RNK, MZN) and Argentina's conquest rework.
 5. Patagonian question (§6) and Tacna–Arica (§7).
 6. Map split of Temuco (phase 2).
 

@@ -1,0 +1,35 @@
+CHL = {
+    value = 10
+}
+
+ARC = {
+    value = 0
+}
+
+leader = {
+    name = "Mañil"
+    type = land
+    date = 1800.1.1
+    personality = defiant
+    background = expert_raider
+}
+
+army = {
+    name = "Weichafe of Ngulumapu"
+    location = 2329
+    regiment = {
+        name = "1st Wenteche Lancers"
+        type = cavalry
+        home = 2329
+    }
+    regiment = {
+        name = "2nd Nagche Lancers"
+        type = cavalry
+        home = 2329
+    }
+    regiment = {
+        name = "1st Lafkenche Konas"
+        type = irregular
+        home = 2329
+    }
+}
