@@ -174,7 +174,7 @@ Notes:
 
 ## 4. Playing the Mapuche (NGL)
 
-### 4.1 Core loop: *Koyagtun* (parliaments)
+### 4.1 Core loop: *Koyagtun* (parliaments) — implemented (0.5.0)
 Hub decision → event menu, once per few years:
 - **Renew the treaty with Chile/Argentina:** stability, trade income; Chile
   loses its CB while the treaty holds; breaking it costs Chile infamy and
@@ -185,7 +185,7 @@ Hub decision → event menu, once per few years:
 - **Invite missionaries/schools** (Capuchins, Anglican mission at Quepe):
   literacy, research, slow cultural change.
 
-### 4.2 Internal politics: *wenteche* vs *nagche*
+### 4.2 Internal politics: *wenteche* vs *nagche* — implemented (0.5.0)
 - A **faction balance** (country flags/modifiers): pro-treaty nagche (trade,
   stability, Chilean goodwill) vs resistance wenteche (military morale, unity in
   war). Events (Mañilwenu vs Kolüpi, Quilapán vs Colipí/Coñoepán) push it.

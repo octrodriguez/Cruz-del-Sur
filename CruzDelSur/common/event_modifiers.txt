@@ -2851,3 +2851,70 @@ cds_mapuche_reservations = {
     life_rating = -0.1
     icon = 3
 }
+
+#### Cruz del Sur - Ngulumapu
+cds_koyagtun_cooldown = {
+    icon = 3
+}
+
+cds_frontier_peace = {
+    global_pop_militancy_modifier = -0.01
+    tax_efficiency = 0.03
+    icon = 3
+}
+
+cds_frontier_trade = {
+    tax_efficiency = 0.05
+    rgo_output = 0.05
+    icon = 3
+}
+
+cds_rations_dependency = {
+    mobilisation_size = -0.03
+    prestige = -0.01
+    icon = 3
+}
+
+cds_mission_schools = {
+    research_points_modifier = 0.1
+    education_efficiency_modifier = 0.1
+    icon = 3
+}
+
+cds_nagche_ascendant = {
+    tax_efficiency = 0.05
+    research_points_modifier = 0.05
+    mobilisation_size = -0.03
+    icon = 3
+}
+
+cds_wenteche_ascendant = {
+    land_organisation = 0.05
+    mobilisation_size = 0.05
+    tax_efficiency = -0.03
+    icon = 3
+}
+
+cds_malon_cooldown = {
+    icon = 3
+}
+
+cds_toqui = {
+    land_organisation = 0.1
+    org_regain = 0.1
+    mobilisation_size = 0.05
+    icon = 3
+}
+
+cds_wichanmapu = {
+    mobilisation_size = 0.1
+    land_organisation = 0.05
+    icon = 3
+}
+
+cds_orelie_kingdom = {
+    diplomatic_points_modifier = 0.1
+    prestige = 0.01
+    icon = 3
+}
+

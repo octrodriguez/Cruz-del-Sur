@@ -1,0 +1,71 @@
+# Cruz del Sur - Ngulumapu decisions
+political_decisions = {
+
+    cds_koyagtun = {
+        picture = conquest_of_the_desert
+        potential = {
+            tag = NGL
+            NOT = { has_country_modifier = cds_koyagtun_cooldown }
+        }
+        allow = { war = no }
+        effect = { country_event = 7711100 }
+        ai_will_do = { factor = 1 }
+    }
+
+    cds_malon = {
+        picture = conquest_of_the_desert
+        potential = {
+            tag = NGL
+            neighbour = CHL
+            NOT = { has_country_modifier = cds_malon_cooldown }
+        }
+        allow = { war = no }
+        effect = {
+            add_country_modifier = { name = cds_malon_cooldown duration = 730 }
+            treasury = 4000
+            prestige = 1
+            change_variable = { which = cds_nagche_power value = -1 }
+            CHL = { country_event = 7711120 }
+        }
+        ai_will_do = {
+            factor = 0.2
+            modifier = { factor = 0 has_country_modifier = cds_nagche_ascendant }
+        }
+    }
+
+    cds_elect_toqui = {
+        picture = conquest_of_the_desert
+        potential = {
+            tag = NGL
+            war = yes
+            NOT = { has_country_modifier = cds_toqui }
+        }
+        allow = {
+            NOT = { has_country_modifier = cds_nagche_ascendant }
+        }
+        effect = {
+            add_country_modifier = { name = cds_toqui duration = 730 }
+            prestige = 2
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    cds_wichanmapu = {
+        picture = conquest_of_the_desert
+        potential = {
+            tag = NGL
+            NOT = { has_country_flag = cds_wichanmapu }
+        }
+        allow = {
+            money = 3000
+            NOT = { has_country_modifier = cds_nagche_ascendant }
+            NOT = { has_country_modifier = cds_wenteche_ascendant }
+        }
+        effect = {
+            treasury = -3000
+            set_country_flag = cds_wichanmapu
+            add_country_modifier = { name = cds_wichanmapu duration = -1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+}

@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.5.0 — Ngulumapu: parliaments, factions and war
+
+- **Koyagtun** (decision + event menu, 3-year cooldown): seek peace (can ask
+  Chile to swear Tapihue again if it was broken), open frontier markets, ask for
+  rations, allow mission schools, or prepare for war.
+- **Factions:** variable `cds_nagche_power` (starts at 5). ≥7 gives *Nagche
+  Ascendancy* (trade, research, smaller levies), ≤3 *Wenteche Ascendancy*
+  (organisation, mobilisation). Shifted by parliaments, cessions, refusals,
+  malones and lineage feuds.
+- **Malón** decision: money and prestige, but hands Chile a frontier CB.
+- **Toqui** (war only, not under nagche dominance) and **Wichanmapu** alliances
+  (requires balanced parliaments).
+- **Orélie-Antoine (1860–63):** proclaim him king, use him as envoy to France,
+  or send him back; Chile may arrest him and gain a frontier CB.
+
 ## 0.4.0 — Tapihue and the occupation of Araucanía
 
 - **Map:** Temuco split into three provinces/states: Malleco (3323), Cautín

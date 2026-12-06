@@ -1,0 +1,266 @@
+# Cruz del Sur - Ngulumapu: parliaments, factions, war and diplomacy
+# Design: docs/design/patagonia.md section 4
+
+country_event = {
+    id = 7711100
+    title = "CDS_KOYAGTUN_TITLE"
+    desc = "CDS_KOYAGTUN_DESC"
+    picture = "occupation_of_araucania"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_KOYAGTUN_A"
+        add_country_modifier = { name = cds_koyagtun_cooldown duration = 1095 }
+        relation = { who = CHL value = 30 }
+        add_country_modifier = { name = cds_frontier_peace duration = 1825 }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = tapihue_treaty } } CHL = { exists = yes } } owner = { CHL = { country_event = 7711101 } } }
+        change_variable = { which = cds_nagche_power value = 1 }
+        ai_chance = { factor = 30 }
+    }
+
+    option = {
+        name = "CDS_KOYAGTUN_B"
+        add_country_modifier = { name = cds_koyagtun_cooldown duration = 1095 }
+        treasury = 3000
+        add_country_modifier = { name = cds_frontier_trade duration = 1825 }
+        change_variable = { which = cds_nagche_power value = 1 }
+        ai_chance = { factor = 30 }
+    }
+
+    option = {
+        name = "CDS_KOYAGTUN_C"
+        add_country_modifier = { name = cds_koyagtun_cooldown duration = 1095 }
+        treasury = 5000
+        add_country_modifier = { name = cds_rations_dependency duration = 1825 }
+        change_variable = { which = cds_nagche_power value = 1 }
+        ai_chance = { factor = 15 }
+    }
+
+    option = {
+        name = "CDS_KOYAGTUN_D"
+        add_country_modifier = { name = cds_koyagtun_cooldown duration = 1095 }
+        add_country_modifier = { name = cds_mission_schools duration = 3650 }
+        any_pop = { limit = { has_pop_culture = mapuche } literacy = 0.02 }
+        change_variable = { which = cds_nagche_power value = 1 }
+        ai_chance = { factor = 15 }
+    }
+
+    option = {
+        name = "CDS_KOYAGTUN_E"
+        add_country_modifier = { name = cds_koyagtun_cooldown duration = 1095 }
+        add_country_modifier = { name = cds_weichan duration = 1095 }
+        change_variable = { which = cds_nagche_power value = -2 }
+        ai_chance = { factor = 10 }
+    }
+
+}
+
+country_event = {
+    id = 7711101
+    title = "CDS_RESTORE_TAPIHUE_TITLE"
+    desc = "CDS_RESTORE_TAPIHUE_DESC"
+    picture = "occupation_of_araucania"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_RESTORE_TAPIHUE_A"
+        set_country_flag = bound_by_tapihue
+        prestige = 3
+        badboy = -1
+        NGL = { set_country_flag = tapihue_treaty remove_country_modifier = cds_tapihue_betrayed }
+        ai_chance = { factor = 30 }
+    }
+
+    option = {
+        name = "CDS_RESTORE_TAPIHUE_B"
+        relation = { who = NGL value = -20 }
+        ai_chance = { factor = 70 }
+    }
+
+}
+
+country_event = {
+    id = 7711110
+    title = "CDS_FACTIONS_INIT_TITLE"
+    desc = "CDS_FACTIONS_INIT_DESC"
+    picture = "occupation_of_araucania"
+
+    fire_only_once = yes
+    trigger = { tag = NGL NOT = { has_country_flag = cds_factions_init } }
+    mean_time_to_happen = { days = 1 }
+
+    option = {
+        name = "CDS_FACTIONS_INIT_A"
+        set_variable = { which = cds_nagche_power value = 5 }
+        set_country_flag = cds_factions_init
+    }
+
+}
+
+country_event = {
+    id = 7711111
+    title = "CDS_NAGCHE_UP_TITLE"
+    desc = "CDS_NAGCHE_UP_DESC"
+    picture = "occupation_of_araucania"
+
+    trigger = {
+        tag = NGL
+        has_country_flag = cds_factions_init
+        check_variable = { which = cds_nagche_power value = 7 }
+        NOT = { has_country_modifier = cds_nagche_ascendant }
+    }
+    mean_time_to_happen = { months = 1 }
+
+    option = {
+        name = "CDS_NAGCHE_UP_A"
+        add_country_modifier = { name = cds_nagche_ascendant duration = -1 }
+        remove_country_modifier = cds_wenteche_ascendant
+    }
+
+}
+
+country_event = {
+    id = 7711112
+    title = "CDS_WENTECHE_UP_TITLE"
+    desc = "CDS_WENTECHE_UP_DESC"
+    picture = "occupation_of_araucania"
+
+    trigger = {
+        tag = NGL
+        has_country_flag = cds_factions_init
+        NOT = { check_variable = { which = cds_nagche_power value = 4 } }
+        NOT = { has_country_modifier = cds_wenteche_ascendant }
+    }
+    mean_time_to_happen = { months = 1 }
+
+    option = {
+        name = "CDS_WENTECHE_UP_A"
+        add_country_modifier = { name = cds_wenteche_ascendant duration = -1 }
+        remove_country_modifier = cds_nagche_ascendant
+    }
+
+}
+
+country_event = {
+    id = 7711113
+    title = "CDS_FACTION_BALANCE_TITLE"
+    desc = "CDS_FACTION_BALANCE_DESC"
+    picture = "occupation_of_araucania"
+
+    trigger = {
+        tag = NGL
+        check_variable = { which = cds_nagche_power value = 4 }
+        NOT = { check_variable = { which = cds_nagche_power value = 7 } }
+        OR = { has_country_modifier = cds_nagche_ascendant has_country_modifier = cds_wenteche_ascendant }
+    }
+    mean_time_to_happen = { months = 1 }
+
+    option = {
+        name = "CDS_FACTION_BALANCE_A"
+        remove_country_modifier = cds_nagche_ascendant
+        remove_country_modifier = cds_wenteche_ascendant
+    }
+
+}
+
+country_event = {
+    id = 7711114
+    title = "CDS_RIVALRY_TITLE"
+    desc = "CDS_RIVALRY_DESC"
+    picture = "occupation_of_araucania"
+
+    trigger = { tag = NGL has_country_flag = cds_factions_init war = no }
+    mean_time_to_happen = { months = 60 }
+
+    option = {
+        name = "CDS_RIVALRY_A"
+        change_variable = { which = cds_nagche_power value = 2 }
+        relation = { who = CHL value = 15 }
+        ai_chance = { factor = 50 }
+    }
+
+    option = {
+        name = "CDS_RIVALRY_B"
+        change_variable = { which = cds_nagche_power value = -2 }
+        add_country_modifier = { name = cds_weichan duration = 365 }
+        ai_chance = { factor = 50 }
+    }
+
+}
+
+country_event = {
+    id = 7711120
+    title = "CDS_MALON_CHL_TITLE"
+    desc = "CDS_MALON_CHL_DESC"
+    picture = "occupation_of_araucania"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_MALON_CHL_A"
+        relation = { who = NGL value = -30 }
+        casus_belli = { target = NGL type = cds_frontier_advance months = 24 }
+    }
+
+}
+
+country_event = {
+    id = 7711130
+    title = "CDS_ORELIE_TITLE"
+    desc = "CDS_ORELIE_DESC"
+    picture = "occupation_of_araucania"
+
+    fire_only_once = yes
+    trigger = { tag = NGL year = 1860 NOT = { year = 1864 } owns = 2329 }
+    mean_time_to_happen = { months = 18 }
+
+    option = {
+        name = "CDS_ORELIE_A"
+        add_country_modifier = { name = cds_orelie_kingdom duration = -1 }
+        relation = { who = FRA value = 40 }
+        change_variable = { which = cds_nagche_power value = -1 }
+        CHL = { country_event = 7711131 }
+        ai_chance = { factor = 30 }
+    }
+
+    option = {
+        name = "CDS_ORELIE_B"
+        relation = { who = FRA value = 25 }
+        prestige = 2
+        ai_chance = { factor = 50 }
+    }
+
+    option = {
+        name = "CDS_ORELIE_C"
+        relation = { who = CHL value = 20 }
+        change_variable = { which = cds_nagche_power value = 1 }
+        ai_chance = { factor = 20 }
+    }
+
+}
+
+country_event = {
+    id = 7711131
+    title = "CDS_ORELIE_CHL_TITLE"
+    desc = "CDS_ORELIE_CHL_DESC"
+    picture = "occupation_of_araucania"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_ORELIE_CHL_A"
+        prestige = 2
+        relation = { who = FRA value = -15 }
+        casus_belli = { target = NGL type = cds_frontier_advance months = 24 }
+        ai_chance = { factor = 70 }
+    }
+
+    option = {
+        name = "CDS_ORELIE_CHL_B"
+        prestige = -2
+        ai_chance = { factor = 30 }
+    }
+
+}

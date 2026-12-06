@@ -24,7 +24,7 @@ country_event = {
         badboy = 2
         NGL = {
             clr_country_flag = tapihue_treaty
-            add_country_modifier = { name = cds_weichan duration = 1825 }
+            add_country_modifier = { name = cds_weichan duration = 1825 } change_variable = { which = cds_nagche_power value = -1 }
         }
         casus_belli = { target = NGL type = cds_frontier_advance months = 36 }
         ai_chance = {
@@ -47,7 +47,7 @@ country_event = {
         3323 = { secede_province = CHL add_core = CHL }
         treasury = 5000
         CHL = { treasury = -5000 country_event = 7711020 }
-        set_country_flag = cds_nagche_leaning
+        set_country_flag = cds_nagche_leaning change_variable = { which = cds_nagche_power value = 1 }
         ai_chance = {
             factor = 40
             modifier = { factor = 2 has_country_flag = cds_nagche_leaning }
@@ -59,7 +59,7 @@ country_event = {
     option = {
         name = "CDS_MALLECO_NGL_B"
         CHL = { casus_belli = { target = THIS type = cds_frontier_advance months = 36 } country_event = 7711021 }
-        add_country_modifier = { name = cds_weichan duration = 1825 }
+        add_country_modifier = { name = cds_weichan duration = 1825 } change_variable = { which = cds_nagche_power value = -1 }
         ai_chance = {
             factor = 60
         }
@@ -90,7 +90,7 @@ country_event = {
         badboy = 2
         NGL = {
             clr_country_flag = tapihue_treaty
-            add_country_modifier = { name = cds_weichan duration = 1825 }
+            add_country_modifier = { name = cds_weichan duration = 1825 } change_variable = { which = cds_nagche_power value = -1 }
         }
         casus_belli = { target = NGL type = cds_frontier_advance months = 36 }
         ai_chance = {
@@ -113,7 +113,7 @@ country_event = {
         2329 = { secede_province = CHL add_core = CHL }
         treasury = 5000
         CHL = { treasury = -5000 country_event = 7711020 }
-        set_country_flag = cds_nagche_leaning
+        set_country_flag = cds_nagche_leaning change_variable = { which = cds_nagche_power value = 1 }
         ai_chance = {
             factor = 40
             modifier = { factor = 2 has_country_flag = cds_nagche_leaning }
@@ -125,7 +125,7 @@ country_event = {
     option = {
         name = "CDS_CAUTIN_NGL_B"
         CHL = { casus_belli = { target = THIS type = cds_frontier_advance months = 36 } country_event = 7711021 }
-        add_country_modifier = { name = cds_weichan duration = 1825 }
+        add_country_modifier = { name = cds_weichan duration = 1825 } change_variable = { which = cds_nagche_power value = -1 }
         ai_chance = {
             factor = 60
         }
@@ -156,7 +156,7 @@ country_event = {
         badboy = 2
         NGL = {
             clr_country_flag = tapihue_treaty
-            add_country_modifier = { name = cds_weichan duration = 1825 }
+            add_country_modifier = { name = cds_weichan duration = 1825 } change_variable = { which = cds_nagche_power value = -1 }
         }
         casus_belli = { target = NGL type = cds_frontier_final months = 36 }
         ai_chance = {
@@ -188,7 +188,7 @@ country_event = {
     option = {
         name = "CDS_TOLTEN_NGL_B"
         CHL = { casus_belli = { target = THIS type = cds_frontier_final months = 36 } country_event = 7711021 }
-        add_country_modifier = { name = cds_weichan duration = 1825 }
+        add_country_modifier = { name = cds_weichan duration = 1825 } change_variable = { which = cds_nagche_power value = -1 }
         ai_chance = {
             factor = 60
         }
