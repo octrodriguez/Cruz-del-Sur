@@ -1,4 +1,5 @@
 import pathlib, re
+from cds_common import raise_reform as RR, lower_reform as LR, at_least
 R = pathlib.Path(__file__).resolve().parents[2] / 'CruzDelSur'
 def rd(p): return p.read_bytes().decode('cp1252')
 def wr(p, s): p.write_bytes(s.encode('cp1252'))
@@ -6,7 +7,7 @@ def wr(p, s): p.write_bytes(s.encode('cp1252'))
 def rail(pids):
     return '\n'.join(f'            random_owned = {{ limit = {{ province_id = {p} }} infrastructure = 1 }}' for p in pids)
 
-REFORM_TAIL = '''            change_variable = { which = cds_modern_state value = 1 }'''
+REFORM_TAIL = ''
 
 # --------------------------------------------------------------- what-if
 WHATIF_DECISIONS = {
@@ -15,7 +16,7 @@ WHATIF_DECISIONS = {
  'cds_bal_longitudinal': dict(cost=5000, year=1892, extra='has_country_flag = cds_bal_public_works', effect=f'''            prestige = 3
 {rail([2307, 2305, 2327, 2328, 2330, 2331, 2332, 3323, 2329])}'''),
  'cds_bal_nitrate': dict(cost=3000, year=1892, extra='OR = { owns = 2307 owns = 2305 }', effect='''            country_event = 7711805'''),
- 'cds_bal_teaching_state': dict(cost=3000, year=1891, effect='''            add_country_modifier = { name = cds_teaching_state duration = 10950 }'''),
+ 'cds_bal_teaching_state': dict(cost=3000, year=1891, effect='''            add_country_modifier = { name = cds_teaching_state duration = 10950 }\n''' + RR('school_reforms', 'acceptable_schools', 12)),
  'cds_bal_civil_service': dict(cost=2000, year=1893, effect='''            add_country_modifier = { name = cds_civil_service duration = -1 }'''),
  'cds_bal_industry': dict(cost=3000, year=1894, extra='has_country_flag = cds_bal_public_works', effect='''            add_country_modifier = { name = cds_industrial_protection duration = 10950 }'''),
 }
@@ -41,7 +42,6 @@ def whatif_decisions():
             treasury = -{d['cost']}
             set_country_flag = {name}
 {d['effect']}
-{REFORM_TAIL}
         }}
         ai_will_do = {{ factor = 1 }}
     }}
@@ -72,7 +72,6 @@ country_event = {
     option = {
         name = "CDS_VICUNA_A"
         set_country_flag = cds_balmaceda_wins
-        set_variable = { which = cds_modern_state value = 0 }
         any_pop = { limit = { type = aristocrats } militancy = 2 }
         ai_chance = { factor = 100 }
     }
@@ -111,7 +110,7 @@ country_event = {
     trigger = {
         tag = CHL
         has_country_flag = cds_balmaceda_wins
-        check_variable = { which = cds_modern_state value = 2 }
+        @AT2@
     }
     mean_time_to_happen = { months = 12 }
 
@@ -173,7 +172,7 @@ country_event = {
     trigger = {
         tag = CHL
         has_country_flag = cds_balmaceda_wins
-        check_variable = { which = cds_modern_state value = 4 }
+        @AT4@
     }
     mean_time_to_happen = { months = 3 }
 
@@ -182,6 +181,7 @@ country_event = {
         prestige = 10
         set_country_flag = cds_modern_state
         add_country_modifier = { name = cds_modern_state duration = -1 }
+'''+RR('health_care','low_health_care')+'''
         ai_chance = { factor = 100 }
     }
 }
@@ -282,6 +282,7 @@ country_event = {
         treasury = -2000
         set_country_flag = cds_early_social_laws
         add_country_modifier = { name = cds_early_social_laws duration = 7300 }
+'''+RR('work_hours','fourteen_hours')+'\n'+RR('safety_regulations','trinket_safety')+'''
         ai_chance = { factor = 40 }
     }
     option = {
@@ -355,6 +356,7 @@ country_event = {
         name = "CDS_SANTA_MARIA_B"
         treasury = -2500
         add_country_modifier = { name = cds_early_social_laws duration = 5475 }
+'''+RR('wage_reform','trinket_wage')+'''
         ai_chance = { factor = 40 }
     }
 }
@@ -493,6 +495,7 @@ country_event = {
         clr_country_flag = cds_parliamentary_republic
         remove_country_modifier = cds_parliamentary_republic
         add_country_modifier = { name = cds_constitution_1925 duration = -1 }
+'''+RR('work_hours','eight_hours')+'\n'+RR('trade_unions','state_controlled')+'\n'+RR('health_care','low_health_care')+'\n'+RR('pensions','trinket_pensions')+'\n'+RR('safety_regulations','low_safety')+'''
         ai_chance = { factor = 70 }
     }
     option = {
@@ -523,6 +526,7 @@ country_event = {
         name = "CDS_IBANEZ_A"
         set_country_flag = cds_ibanez_regime
         add_country_modifier = { name = cds_ibanez_regime duration = 1460 }
+'''+LR('press_rights','censored_press')+'''
         ai_chance = { factor = 60 }
     }
     option = {
@@ -563,6 +567,7 @@ country_event = {
         }
         clr_country_flag = cds_depression_done
         remove_country_modifier = cds_ibanez_regime
+'''+RR('unemployment_subsidies','trinket_subsidies')+'''
         ai_chance = { factor = 100 }
     }
 }
@@ -597,12 +602,15 @@ country_event = {
         name = "CDS_SOCIALIST_REPUBLIC_B"
         set_country_flag = cds_socialist_republic
         upper_house = { ideology = socialist value = 0.15 }
+'''+RR('wage_reform','low_minimum_wage')+'\n'+RR('unemployment_subsidies','low_subsidies')+'''
         any_pop = { limit = { type = aristocrats } militancy = 4 }
         any_pop = { limit = { type = labourers } militancy = -2 }
         ai_chance = { factor = 30 }
     }
 }
 '''
+
+EVENTS = EVENTS.replace('@AT2@', at_least(['cds_bal_public_works','cds_bal_longitudinal','cds_bal_nitrate','cds_bal_teaching_state','cds_bal_civil_service','cds_bal_industry'], 2)).replace('@AT4@', at_least(['cds_bal_public_works','cds_bal_longitudinal','cds_bal_nitrate','cds_bal_teaching_state','cds_bal_civil_service','cds_bal_industry'], 4))
 
 MODIFIERS = '''#### Cruz del Sur - Chile 1891-1936
 cds_ministry_public_works = {

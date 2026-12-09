@@ -1,5 +1,6 @@
 """Pass D: Chilean institutions, science, women's education, Magallanes."""
 import pathlib, re
+from cds_common import raise_reform as RR
 R = pathlib.Path(__file__).resolve().parents[2] / 'CruzDelSur'
 def rd(p): return p.read_bytes().decode('cp1252')
 def wr(p, s): p.write_bytes(s.encode('cp1252'))
@@ -10,10 +11,10 @@ def ev(eid, key, trigger, months, pic, options, once=True):
     EV.append((eid, key, trigger, months, pic, options, once))
 
 ev(7713300, 'NORMAL_SCHOOL', 'tag = CHL\n        year = 1842\n        NOT = { year = 1847 }', 4, 'deliberation', [
-    ('A', 'treasury = -500\n        add_country_modifier = { name = cds_normal_school duration = 10950 }', 80),
+    ('A', 'treasury = -500\n        set_country_flag = cds_escuela_normal\n        add_country_modifier = { name = cds_normal_school duration = 10950 }\n' + RR('school_reforms', 'low_schools'), 80),
     ('B', 'prestige = -1', 20)])
 ev(7713301, 'UNIVERSITY', 'tag = CHL\n        year = 1842\n        NOT = { year = 1848 }', 8, 'deliberation', [
-    ('A', 'treasury = -1000\n        set_country_flag = cds_university_of_chile\n        add_country_modifier = { name = cds_university_of_chile duration = -1 }', 85),
+    ('A', 'treasury = -1000\n        set_country_flag = cds_university_of_chile\n        add_country_modifier = { name = cds_university_of_chile duration = -1 }\n' + RR('school_reforms', 'low_schools') + '\n        random_owned = { limit = { owner = { has_country_flag = cds_escuela_normal school_reforms = low_schools } } owner = { social_reform = acceptable_schools } }', 85),
     ('B', 'add_country_modifier = { name = cds_teaching_body duration = 7300 }', 15)])
 ev(7713302, 'CLAUDIO_GAY', 'tag = CHL\n        year = 1844\n        NOT = { year = 1856 }', 18, 'deliberation', [
     ('A', 'treasury = -500\n        prestige = 2\n        add_country_modifier = { name = cds_gay_survey duration = 9125 }', 70),
@@ -45,16 +46,19 @@ ev(7713320, 'AMUNATEGUI', 'tag = CHL\n        year = 1876\n        NOT = { year 
     ('A', 'set_country_flag = cds_amunategui\n        add_country_modifier = { name = cds_women_university duration = -1 }\n        any_pop = { consciousness = 1 }', 70),
     ('B', 'upper_house = { ideology = conservative value = 0.03 }', 30)])
 ev(7713321, 'ELOISA_DIAZ', 'tag = CHL\n        has_country_flag = cds_amunategui\n        year = 1887', 3, 'deliberation', [
-    ('A', 'prestige = 2', 100)])
+    ('A', 'prestige = 2\n' + RR('health_care', 'trinket_health_care'), 100)])
 ev(7713322, 'PRIMARY_LAW', 'tag = CHL\n        year = 1920\n        NOT = { year = 1926 }', 6, 'deliberation', [
-    ('A', 'treasury = -2000\n        add_country_modifier = { name = cds_compulsory_schooling duration = -1 }', 70),
+    ('A', 'treasury = -2000\n        add_country_modifier = { name = cds_compulsory_schooling duration = -1 }\n' + RR('school_reforms', 'good_schools') + '\n' + RR('child_labor', 'child_labor_restricted'), 70),
     ('B', '', 30)])
+ev(7713332, 'ELECTORAL_1874', 'tag = CHL\n        year = 1874\n        NOT = { year = 1880 }', 8, 'deliberation', [
+    ('A', 'upper_house = { ideology = liberal value = 0.05 }\n' + RR('vote_franschise', 'wealth_voting'), 70),
+    ('B', 'upper_house = { ideology = conservative value = 0.03 }', 30)])
 # labour and local government
 ev(7713330, 'GENERAL_STRIKE', 'tag = CHL\n        owns = 2307\n        year = 1890\n        NOT = { year = 1893 }', 6, 'demonstration', [
     ('A', '2307 = { any_pop = { militancy = 3 } }\n        any_pop = { limit = { type = labourers } consciousness = 1 }', 60),
-    ('B', 'treasury = -1500\n        2307 = { any_pop = { militancy = -2 } }', 40)])
+    ('B', 'treasury = -1500\n        2307 = { any_pop = { militancy = -2 } }\n' + RR('wage_reform', 'trinket_wage'), 40)])
 ev(7713331, 'AUTONOMOUS_COMMUNE', 'tag = CHL\n        has_country_flag = cds_parliamentary_republic\n        year = 1891\n        NOT = { year = 1896 }', 4, 'deliberation', [
-    ('A', 'add_country_modifier = { name = cds_autonomous_commune duration = 10950 }', 100)])
+    ('A', 'add_country_modifier = { name = cds_autonomous_commune duration = 10950 }\n' + RR('political_parties', 'non_secret_ballots'), 100)])
 # Magallanes
 ev(7713340, 'CAMBIAZO', 'tag = CHL\n        owns = 2334\n        year = 1851\n        NOT = { year = 1853 }', 6, 'demonstration', [
     ('A', 'treasury = -1000\n        2334 = { any_pop = { militancy = -2 } }', 70),
@@ -195,7 +199,7 @@ LOC = [
  ("CDS_NORMAL_SCHOOL_B", "Primary schools can wait."),
  ("CDS_UNIVERSITY_TITLE", "The Universidad de Chile"),
  ("CDS_UNIVERSITY_DESC", "The organic law of 19 November 1842 creates the Universidad de Chile, both a university and the supervisor of all public education. Its first rector, the Venezuelan scholar Andrés Bello, installed it on 17 September 1843 with five faculties, among them Physical Sciences and Mathematics. Today that faculty is known by the street where it stands, Beauchef."),
- ("CDS_UNIVERSITY_A", "A university in the full sense, under Bello."),
+ ("CDS_UNIVERSITY_A", "A university in the full sense, under Bello. (Raises school reform, more if the Escuela Normal exists.)"),
  ("CDS_UNIVERSITY_B", "Only a body to supervise the schools."),
  ("CDS_CLAUDIO_GAY_TITLE", "Claudio Gay's Natural History"),
  ("CDS_CLAUDIO_GAY_DESC", "The French naturalist Claudio Gay spent years travelling the country for the government, collecting plants, animals and maps. His Historia física y política de Chile, published in Paris in 30 volumes between 1844 and 1871, was the first great inventory of the nation's nature and history."),
@@ -243,6 +247,10 @@ LOC = [
  ("CDS_PRIMARY_LAW_DESC", "After decades of debate, a law to make primary education compulsory is before Congress. Historically it was passed in August 1920, after a long campaign by teachers and reformers."),
  ("CDS_PRIMARY_LAW_A", "Every child to school."),
  ("CDS_PRIMARY_LAW_B", "Leave it to the families."),
+ ("CDS_ELECTORAL_1874_TITLE", "The Electoral Reform of 1874"),
+ ("CDS_ELECTORAL_1874_DESC", "Until now only men with property or a certain income could vote, and the government drew up the electoral rolls and largely decided the results. The reform of 1874 presumed that any man who could read and write had the required income, and moved the rolls out of the government's hands. The electorate tripled within a few years."),
+ ("CDS_ELECTORAL_1874_A", "Literate men shall vote."),
+ ("CDS_ELECTORAL_1874_B", "Keep the property qualification."),
  ("CDS_GENERAL_STRIKE_TITLE", "The General Strike of 1890"),
  ("CDS_GENERAL_STRIKE_DESC", "In July 1890 the dockers and nitrate workers of Iquique stopped work, demanding wages in money instead of company tokens. The movement spread to the pampa and other ports in what is remembered as the first general strike in Chile."),
  ("CDS_GENERAL_STRIKE_A", "Send the troops."),

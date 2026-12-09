@@ -15,7 +15,7 @@ political_decisions = {
             treasury = -1000
             set_country_flag = cds_ngl_schools
             add_country_modifier = { name = cds_ngl_schools duration = -1 }
-            change_variable = { which = cds_wallmapu_modern value = 1 }
+            economic_reform = yes_education_reform
         }
         ai_will_do = { factor = 1 }
     }
@@ -34,7 +34,7 @@ political_decisions = {
             set_country_flag = cds_ngl_rifles
             years_of_research = 0.5
             add_country_modifier = { name = cds_ngl_rifles duration = 7300 }
-            change_variable = { which = cds_wallmapu_modern value = 1 }
+            military_reform = yes_foreign_weapons
         }
         ai_will_do = { factor = 1 }
     }
@@ -52,7 +52,7 @@ political_decisions = {
             treasury = -1000
             set_country_flag = cds_ngl_registry
             add_country_modifier = { name = cds_ngl_registry duration = -1 }
-            change_variable = { which = cds_wallmapu_modern value = 1 }
+            economic_reform = yes_admin_reform
         }
         ai_will_do = { factor = 1 }
     }
@@ -63,9 +63,14 @@ political_decisions = {
             OR = { tag = NGL tag = WLM }
             has_country_flag = tapihue_treaty
             civilized = no
-            check_variable = { which = cds_wallmapu_modern value = 3 }
         }
-        allow = { war = no year = 1885 }
+        allow = {
+            war = no
+            year = 1885
+            has_country_flag = cds_ngl_schools
+            has_country_flag = cds_ngl_rifles
+            has_country_flag = cds_ngl_registry
+        }
         effect = {
             civilized = yes
             prestige = 10
@@ -129,15 +134,7 @@ political_decisions = {
         }
         effect = {
             set_country_flag = cds_federal_union_done
-            set_country_flag = cds_araucania_integrated
-            set_variable = { which = cds_land_tension value = 0 }
-            add_accepted_culture = mapuche
-            prestige = 5
-            random_country = { limit = { tag = NGL exists = yes } annex_to = CHL }
-            random_country = { limit = { tag = WLM exists = yes } annex_to = CHL }
-            random_owned = { limit = { province_id = 3323 } add_core = CHL add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
-            random_owned = { limit = { province_id = 2329 } add_core = CHL add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
-            random_owned = { limit = { province_id = 3324 } add_core = CHL add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
+            country_event = 7713230
         }
         ai_will_do = { factor = 1 }
     }

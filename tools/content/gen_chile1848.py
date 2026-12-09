@@ -1,4 +1,5 @@
 import pathlib, re
+from cds_common import raise_reform as RR, lower_reform as LR
 R = pathlib.Path(__file__).resolve().parents[2] / 'CruzDelSur'
 
 EVENTS = r'''# Cruz del Sur - Chile 1848-1878: export boom and tensions
@@ -196,6 +197,7 @@ country_event = {
         name = "CDS_REV1851_A"
         set_country_flag = cds_montt_hardline
         add_country_modifier = { name = cds_decade_of_montt duration = 3650 }
+'''+LR('public_meetings','no_meeting')+'''
         upper_house = { ideology = conservative value = 0.05 }
         ai_chance = { factor = 60 }
     }
@@ -205,6 +207,7 @@ country_event = {
         2330 = { any_pop = { militancy = -3 } }
         upper_house = { ideology = liberal value = 0.1 }
         any_pop = { consciousness = 1 }
+'''+RR('public_meetings','yes_meeting')+'\n'+RR('press_rights','censored_press')+'''
         ai_chance = { factor = 40 }
     }
 }
@@ -278,6 +281,7 @@ country_event = {
         name = "CDS_REV1859_B"
         2322 = { any_pop = { militancy = -4 } }
         set_country_flag = cds_radicals_early
+'''+RR('press_rights','free_press')+'\n'+RR('public_meetings','yes_meeting')+'''
         upper_house = { ideology = liberal value = 0.1 }
         ai_chance = { factor = 40 }
     }

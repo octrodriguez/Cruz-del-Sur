@@ -193,6 +193,7 @@ country_event = {
         name = "CDS_REV1851_A"
         set_country_flag = cds_montt_hardline
         add_country_modifier = { name = cds_decade_of_montt duration = 3650 }
+        random_owned = { limit = { owner = { public_meetings = yes_meeting } } owner = { political_reform = no_meeting } }
         upper_house = { ideology = conservative value = 0.05 }
         ai_chance = { factor = 60 }
     }
@@ -202,6 +203,8 @@ country_event = {
         2330 = { any_pop = { militancy = -3 } }
         upper_house = { ideology = liberal value = 0.1 }
         any_pop = { consciousness = 1 }
+        random_owned = { limit = { owner = { public_meetings = no_meeting } } owner = { political_reform = yes_meeting } }
+        random_owned = { limit = { owner = { press_rights = state_press } } owner = { political_reform = censored_press } }
         ai_chance = { factor = 40 }
     }
 }
@@ -275,6 +278,9 @@ country_event = {
         name = "CDS_REV1859_B"
         2322 = { any_pop = { militancy = -4 } }
         set_country_flag = cds_radicals_early
+        random_owned = { limit = { owner = { press_rights = state_press } } owner = { political_reform = free_press } }
+        random_owned = { limit = { owner = { press_rights = censored_press } } owner = { political_reform = free_press } }
+        random_owned = { limit = { owner = { public_meetings = no_meeting } } owner = { political_reform = yes_meeting } }
         upper_house = { ideology = liberal value = 0.1 }
         ai_chance = { factor = 40 }
     }

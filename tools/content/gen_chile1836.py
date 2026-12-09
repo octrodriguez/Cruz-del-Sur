@@ -1,4 +1,5 @@
 import pathlib, re
+from cds_common import raise_reform as RR, lower_reform as LR
 R = pathlib.Path(__file__).resolve().parents[2] / 'CruzDelSur'
 
 EVENTS = r'''# Cruz del Sur - Chile 1836-1850: consolidation
@@ -31,6 +32,7 @@ country_event = {
         name = "CDS_QUILLOTA_B"
         set_country_flag = cds_portalian_hardline
         add_country_modifier = { name = cds_portalian_order duration = 3650 }
+'''+LR('public_meetings','no_meeting')+'''
         ai_chance = { factor = 30 }
     }
 }
@@ -299,6 +301,7 @@ political_decisions = {
             set_country_flag = cds_german_colonisation
             add_country_modifier = { name = cds_colonisation_agency duration = 7300 }
             country_event = 7711520
+'''+RR('citizens_rights','culture_voting_only',12)+'''
         }
         ai_will_do = { factor = 1 }
     }

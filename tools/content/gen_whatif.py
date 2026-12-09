@@ -1,5 +1,6 @@
 """Pass C: what-ifs for Araucania and the indigenous peoples."""
 import pathlib, re, shutil
+from cds_common import raise_reform as RR
 R = pathlib.Path(__file__).resolve().parents[2] / 'CruzDelSur'
 def rd(p): return p.read_bytes().decode('cp1252')
 def wr(p, s): p.write_bytes(s.encode('cp1252'))
@@ -25,7 +26,7 @@ political_decisions = {
             treasury = -1000
             set_country_flag = cds_ngl_schools
             add_country_modifier = { name = cds_ngl_schools duration = -1 }
-            change_variable = { which = cds_wallmapu_modern value = 1 }
+            economic_reform = yes_education_reform
         }
         ai_will_do = { factor = 1 }
     }
@@ -44,7 +45,7 @@ political_decisions = {
             set_country_flag = cds_ngl_rifles
             years_of_research = 0.5
             add_country_modifier = { name = cds_ngl_rifles duration = 7300 }
-            change_variable = { which = cds_wallmapu_modern value = 1 }
+            military_reform = yes_foreign_weapons
         }
         ai_will_do = { factor = 1 }
     }
@@ -62,7 +63,7 @@ political_decisions = {
             treasury = -1000
             set_country_flag = cds_ngl_registry
             add_country_modifier = { name = cds_ngl_registry duration = -1 }
-            change_variable = { which = cds_wallmapu_modern value = 1 }
+            economic_reform = yes_admin_reform
         }
         ai_will_do = { factor = 1 }
     }
@@ -73,9 +74,14 @@ political_decisions = {
             OR = { tag = NGL tag = WLM }
             has_country_flag = tapihue_treaty
             civilized = no
-            check_variable = { which = cds_wallmapu_modern value = 3 }
         }
-        allow = { war = no year = 1885 }
+        allow = {
+            war = no
+            year = 1885
+            has_country_flag = cds_ngl_schools
+            has_country_flag = cds_ngl_rifles
+            has_country_flag = cds_ngl_registry
+        }
         effect = {
             civilized = yes
             prestige = 10
@@ -139,18 +145,12 @@ political_decisions = {
         }
         effect = {
             set_country_flag = cds_federal_union_done
-            set_country_flag = cds_araucania_integrated
-            set_variable = { which = cds_land_tension value = 0 }
-            add_accepted_culture = mapuche
-            prestige = 5
-            random_country = { limit = { tag = NGL exists = yes } annex_to = CHL }
-            random_country = { limit = { tag = WLM exists = yes } annex_to = CHL }
-@ARAU_UNION@
+            country_event = 7713230
         }
         ai_will_do = { factor = 1 }
     }
 }
-'''.replace('@ARAU_UNION@', on_arau('add_core = CHL add_province_modifier = { name = cds_indigenous_autonomy duration = -1 }'))
+'''
 
 EVENTS = r'''# Cruz del Sur - What-ifs for Araucania and the indigenous peoples
 # Design: docs/design/araucania_after_1883.md pass C
@@ -215,6 +215,29 @@ country_event = {
     }
 }
 
+# Union with the Araucania (WHAT IF?, fired by decision cds_federal_union)
+country_event = {
+    id = 7713230
+    title = "CDS_FEDERAL_UNION_TITLE"
+    desc = "CDS_FEDERAL_UNION_DESC"
+    picture = "deliberation"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_FEDERAL_UNION_A"
+        set_country_flag = cds_araucania_integrated
+        set_variable = { which = cds_land_tension value = 0 }
+        add_accepted_culture = mapuche
+        prestige = 5
+        random_country = { limit = { tag = NGL exists = yes } annex_to = CHL }
+        random_country = { limit = { tag = WLM exists = yes } annex_to = CHL }
+@ARAU_UNION@
+@CITIZENS@
+        ai_chance = { factor = 100 }
+    }
+}
+
 # An autonomy statute for the Araucania (WHAT IF?)
 country_event = {
     id = 7713220
@@ -238,6 +261,7 @@ country_event = {
         change_variable = { which = cds_land_tension value = -3 }
         any_pop = { limit = { type = aristocrats } militancy = 3 }
 @ARAU_STATUTE@
+@CITIZENS@
         ai_chance = { factor = 50 }
     }
     option = {
@@ -246,7 +270,7 @@ country_event = {
         ai_chance = { factor = 50 }
     }
 }
-'''.replace('@ARAU_STATUTE@', on_arau('add_province_modifier = { name = cds_indigenous_autonomy duration = -1 }').replace('            random', '        random'))
+'''.replace('@CITIZENS@', RR('citizens_rights', 'culture_voting_only')).replace('@ARAU_UNION@', on_arau('add_core = CHL add_province_modifier = { name = cds_indigenous_autonomy duration = -1 }').replace('            random', '        random')).replace('@ARAU_STATUTE@', on_arau('add_province_modifier = { name = cds_indigenous_autonomy duration = -1 }').replace('            random', '        random'))
 
 MODIFIERS = '''#### Cruz del Sur - What-ifs
 cds_ngl_schools = {
@@ -293,13 +317,6 @@ cds_rapanui_council = {
 LOC = [
  ("WLM", "Wallmapu"),
  ("WLM_ADJ", "Mapuche"),
- ("WLM_conservative", "Lonko Council"),
- ("WLM_liberal", "Treaty Faction"),
- ("WLM_reactionary", "Weichan Faction"),
- ("WLM_anarcho_liberal", "Traders' Faction"),
- ("WLM_socialist", "Communal Faction"),
- ("WLM_communist", "Communist Faction"),
- ("WLM_fascist", "Toqui Faction"),
  ("cds_ngl_schools_title", "Schools of the Lonkos"),
  ("cds_ngl_schools_desc", "WHAT IF? Mapuche lonkos already kept written diplomatic correspondence through secretaries. Open schools for the sons and daughters of the lof, teaching reading in Castilian and Mapudungun."),
  ("cds_ngl_rifles_title", "Rifles from the Frontier"),
@@ -325,6 +342,9 @@ LOC = [
  ("CDS_AUTONOMY_STATUTE_DESC", "WHAT IF? Aburto Panguilef's Federación Araucana backed the left in 1932, and the government opened a dialogue about his Indigenous Republic. With the Socialist Republic still standing, a statute could give the communities their own councils, protect their land from division and recognise Mapudungun."),
  ("CDS_AUTONOMY_STATUTE_A", "Grant the statute."),
  ("CDS_AUTONOMY_STATUTE_B", "The Republic cannot be divided."),
+ ("CDS_FEDERAL_UNION_TITLE", "Union with the Araucanía"),
+ ("CDS_FEDERAL_UNION_DESC", "WHAT IF? After decades of treaties and peace, the lonkos and the government sign an act of union. The Araucanía becomes part of the Republic by agreement, not by conquest: its communities keep their land, their own authorities and their language, and Mapuche become full citizens."),
+ ("CDS_FEDERAL_UNION_A", "Welcome the Araucanía into the Republic."),
  ("CDS_ANGATA_C", "WHAT IF? Annul the lease and return the land to the Rapa Nui."),
  ("cds_ngl_schools", "Schools of the Lonkos"),
  ("cds_ngl_rifles", "Modern Rifles"),
@@ -344,7 +364,7 @@ def add_tag():
         wr(p, s)
     c = rd(R/'common/countries/Ngulumapu.txt').replace('"NGL_', '"WLM_')
     wr(R/'common/countries/Wallmapu.txt', c)
-    h = rd(R/'history/countries/NGL - Ngulumapu.txt')
+    h = rd(R/'history/countries/NGL - Ngulumapu.txt').replace('ruling_party = NGL_', 'ruling_party = WLM_')
     wr(R/'history/countries/WLM - Wallmapu.txt', h)
     for suf in ('', '_communist', '_fascist', '_monarchy', '_republic'):
         shutil.copyfile(R/f'gfx/flags/NGL{suf}.tga', R/f'gfx/flags/WLM{suf}.tga')

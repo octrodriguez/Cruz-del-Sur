@@ -13,17 +13,7 @@ political_decisions = {
         effect = {
             treasury = -4000
             add_country_modifier = { name = cds_settlement_cooldown duration = 1095 }
-            change_variable = { which = cds_pat_claim value = 2 }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2334 = { empty = yes } } 2334 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2335 = { empty = yes } } 2335 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2333 = { empty = yes } } 2333 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2399 = { empty = yes } } 2399 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2400 = { empty = yes } } 2400 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2398 = { empty = yes } } 2398 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2397 = { empty = yes } } 2397 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2396 = { empty = yes } } 2396 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2392 = { empty = yes } } 2392 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            clr_country_flag = cds_settled_now
+            country_event = 7711340
         }
         ai_will_do = { factor = 1 }
     }
@@ -39,16 +29,7 @@ political_decisions = {
         effect = {
             treasury = -4000
             add_country_modifier = { name = cds_settlement_cooldown duration = 1095 }
-            change_variable = { which = cds_pat_claim value = 2 }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2392 = { empty = yes } } 2392 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2396 = { empty = yes } } 2396 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2397 = { empty = yes } } 2397 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2398 = { empty = yes } } 2398 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2399 = { empty = yes } } 2399 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2400 = { empty = yes } } 2400 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2335 = { empty = yes } } 2335 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2334 = { empty = yes } } 2334 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
-            clr_country_flag = cds_settled_now
+            country_event = 7711341
         }
         ai_will_do = { factor = 1 }
     }
@@ -65,9 +46,8 @@ political_decisions = {
         allow = { money = 3000 }
         effect = {
             treasury = -2000
-            prestige = 1
             add_country_modifier = { name = cds_expedition_cooldown duration = 730 }
-            change_variable = { which = cds_pat_claim value = 1 }
+            country_event = 7711342
         }
         ai_will_do = { factor = 0.5 }
     }
@@ -113,9 +93,7 @@ political_decisions = {
         effect = {
             treasury = -4000
             add_country_modifier = { name = cds_chilenizacion_cooldown duration = 1095 }
-            change_variable = { which = cds_chilenizacion value = 1 }
-            relation = { who = PEU value = -10 }
-            2578 = { any_pop = { militancy = 1 } }
+            country_event = 7711343
         }
         ai_will_do = { factor = 0.5 }
     }

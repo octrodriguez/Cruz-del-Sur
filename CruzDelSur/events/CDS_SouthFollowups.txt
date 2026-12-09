@@ -1,0 +1,90 @@
+# Cruz del Sur - Patagonia and Tacna decision follow-ups (moved out of decisions so their tooltips stay clean)
+
+country_event = {
+    id = 7711340
+    title = "CDS_SETTLERS_SOUTH_TITLE"
+    desc = "CDS_SETTLERS_SOUTH_DESC"
+    picture = "conquest_of_the_desert"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_SETTLERS_SOUTH_A"
+        change_variable = { which = cds_pat_claim value = 2 }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2334 = { empty = yes } } 2334 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2335 = { empty = yes } } 2335 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2333 = { empty = yes } } 2333 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2399 = { empty = yes } } 2399 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2400 = { empty = yes } } 2400 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2398 = { empty = yes } } 2398 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2397 = { empty = yes } } 2397 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2396 = { empty = yes } } 2396 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2392 = { empty = yes } } 2392 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        clr_country_flag = cds_settled_now
+        ai_chance = { factor = 100 }
+    }
+}
+
+country_event = {
+    id = 7711341
+    title = "CDS_SETTLERS_SOUTH_ARG_TITLE"
+    desc = "CDS_SETTLERS_SOUTH_ARG_DESC"
+    picture = "conquest_of_the_desert"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_SETTLERS_SOUTH_ARG_A"
+        change_variable = { which = cds_pat_claim value = 2 }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2392 = { empty = yes } } 2392 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2396 = { empty = yes } } 2396 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2397 = { empty = yes } } 2397 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2398 = { empty = yes } } 2398 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2399 = { empty = yes } } 2399 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2400 = { empty = yes } } 2400 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2335 = { empty = yes } } 2335 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_settled_now } } 2334 = { empty = yes } } 2334 = { secede_province = THIS } owner = { set_country_flag = cds_settled_now } }
+        clr_country_flag = cds_settled_now
+        ai_chance = { factor = 100 }
+    }
+}
+
+country_event = {
+    id = 7711342
+    title = "CDS_EXPEDITION_RETURNS_TITLE"
+    desc = "CDS_EXPEDITION_RETURNS_DESC"
+    picture = "conquest_of_the_desert"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_EXPEDITION_RETURNS_A"
+        prestige = 1
+        change_variable = { which = cds_pat_claim value = 1 }
+        ai_chance = { factor = 100 }
+    }
+}
+
+country_event = {
+    id = 7711343
+    title = "CDS_CHILENIZACION_CAMPAIGN_TITLE"
+    desc = "CDS_CHILENIZACION_CAMPAIGN_DESC"
+    picture = "conquest_of_the_desert"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_CHILENIZACION_CAMPAIGN_A"
+        change_variable = { which = cds_chilenizacion value = 1 }
+        relation = { who = PEU value = -10 }
+        2578 = { any_pop = { militancy = 1 } }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_CHILENIZACION_CAMPAIGN_B"
+        change_variable = { which = cds_chilenizacion value = 2 }
+        2578 = { any_pop = { militancy = 2 } }
+        random_country = { limit = { tag = PEU exists = yes } relation = { who = CHL value = -25 } }
+        ai_chance = { factor = 40 }
+    }
+}

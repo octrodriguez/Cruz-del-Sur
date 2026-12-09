@@ -18,6 +18,7 @@ political_decisions = {
             set_country_flag = cds_german_colonisation
             add_country_modifier = { name = cds_colonisation_agency duration = 7300 }
             country_event = 7711520
+            random_owned = { limit = { owner = { citizens_rights = primary_culture_only } } owner = { social_reform = culture_voting_only } }
         }
         ai_will_do = { factor = 1 }
     }

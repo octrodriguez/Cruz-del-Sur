@@ -208,7 +208,7 @@ country_event = {
         has_country_flag = cds_araucania_integrated
         year = 1934
         NOT = { year = 1937 }
-        check_variable = { which = cds_land_tension value = 3 }
+        check_variable = { which = cds_land_tension value = 2.5 }
     }
     mean_time_to_happen = { months = 6 }
 
@@ -238,12 +238,12 @@ country_event = {
     trigger = {
         tag = CHL
         has_country_flag = cds_araucania_integrated
-        check_variable = { which = cds_land_tension value = 6 }
+        check_variable = { which = cds_land_tension value = 5.5 }
         NOT = { has_country_modifier = cds_land_unrest_cooldown }
     }
     mean_time_to_happen = {
         months = 36
-        modifier = { factor = 0.6 check_variable = { which = cds_land_tension value = 9 } }
+        modifier = { factor = 0.6 check_variable = { which = cds_land_tension value = 8.5 } }
     }
 
     immediate = { add_country_modifier = { name = cds_land_unrest_cooldown duration = 1825 } }
@@ -273,7 +273,7 @@ country_event = {
         tag = CHL
         has_country_flag = cds_araucania_integrated
         year = 1915
-        NOT = { check_variable = { which = cds_land_tension value = 2 } }
+        NOT = { check_variable = { which = cds_land_tension value = 1.5 } }
     }
     mean_time_to_happen = { months = 24 }
 

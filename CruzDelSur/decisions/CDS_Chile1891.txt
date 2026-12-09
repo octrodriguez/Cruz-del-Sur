@@ -21,7 +21,6 @@ political_decisions = {
             random_owned = { limit = { province_id = 2322 } infrastructure = 1 }
             random_owned = { limit = { province_id = 2323 } infrastructure = 1 }
             random_owned = { limit = { province_id = 2325 } infrastructure = 1 }
-            change_variable = { which = cds_modern_state value = 1 }
         }
         ai_will_do = { factor = 1 }
     }
@@ -53,7 +52,6 @@ political_decisions = {
             random_owned = { limit = { province_id = 2332 } infrastructure = 1 }
             random_owned = { limit = { province_id = 3323 } infrastructure = 1 }
             random_owned = { limit = { province_id = 2329 } infrastructure = 1 }
-            change_variable = { which = cds_modern_state value = 1 }
         }
         ai_will_do = { factor = 1 }
     }
@@ -76,7 +74,6 @@ political_decisions = {
             treasury = -3000
             set_country_flag = cds_bal_nitrate
             country_event = 7711805
-            change_variable = { which = cds_modern_state value = 1 }
         }
         ai_will_do = { factor = 1 }
     }
@@ -98,7 +95,8 @@ political_decisions = {
             treasury = -3000
             set_country_flag = cds_bal_teaching_state
             add_country_modifier = { name = cds_teaching_state duration = 10950 }
-            change_variable = { which = cds_modern_state value = 1 }
+            random_owned = { limit = { owner = { school_reforms = no_schools } } owner = { social_reform = acceptable_schools } }
+            random_owned = { limit = { owner = { school_reforms = low_schools } } owner = { social_reform = acceptable_schools } }
         }
         ai_will_do = { factor = 1 }
     }
@@ -120,7 +118,6 @@ political_decisions = {
             treasury = -2000
             set_country_flag = cds_bal_civil_service
             add_country_modifier = { name = cds_civil_service duration = -1 }
-            change_variable = { which = cds_modern_state value = 1 }
         }
         ai_will_do = { factor = 1 }
     }
@@ -143,7 +140,6 @@ political_decisions = {
             treasury = -3000
             set_country_flag = cds_bal_industry
             add_country_modifier = { name = cds_industrial_protection duration = 10950 }
-            change_variable = { which = cds_modern_state value = 1 }
         }
         ai_will_do = { factor = 1 }
     }

@@ -61,6 +61,31 @@ country_event = {
     }
 }
 
+# Union with the Araucania (WHAT IF?, fired by decision cds_federal_union)
+country_event = {
+    id = 7713230
+    title = "CDS_FEDERAL_UNION_TITLE"
+    desc = "CDS_FEDERAL_UNION_DESC"
+    picture = "deliberation"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_FEDERAL_UNION_A"
+        set_country_flag = cds_araucania_integrated
+        set_variable = { which = cds_land_tension value = 0 }
+        add_accepted_culture = mapuche
+        prestige = 5
+        random_country = { limit = { tag = NGL exists = yes } annex_to = CHL }
+        random_country = { limit = { tag = WLM exists = yes } annex_to = CHL }
+        random_owned = { limit = { province_id = 3323 } add_core = CHL add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
+        random_owned = { limit = { province_id = 2329 } add_core = CHL add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
+        random_owned = { limit = { province_id = 3324 } add_core = CHL add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
+        random_owned = { limit = { owner = { citizens_rights = primary_culture_only } } owner = { social_reform = culture_voting_only } }
+        ai_chance = { factor = 100 }
+    }
+}
+
 # An autonomy statute for the Araucania (WHAT IF?)
 country_event = {
     id = 7713220
@@ -86,6 +111,7 @@ country_event = {
         random_owned = { limit = { province_id = 3323 } add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
         random_owned = { limit = { province_id = 2329 } add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
         random_owned = { limit = { province_id = 3324 } add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
+        random_owned = { limit = { owner = { citizens_rights = primary_culture_only } } owner = { social_reform = culture_voting_only } }
         ai_chance = { factor = 50 }
     }
     option = {

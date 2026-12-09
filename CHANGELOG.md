@@ -1,5 +1,44 @@
 # Changelog
 
+## 0.20.0 — Laws follow history, historical parties, bug fixes
+
+**Laws change with the events** (a raise never lowers an existing reform):
+- Education: Escuela Normal and Universidad de Chile (low schools; acceptable
+  if both), compulsory primary education 1920 (good schools, child labour
+  restricted), Balmaceda's teaching state, Fomento schools II/III.
+- Politics: the Portalian hard line and the crushing of 1851 ban public
+  meetings; concessions in 1851/1859 restore them and free the press; the
+  Congress victory of 1891 frees press and meetings; the 1874 electoral reform
+  (new event) widens the vote; the autonomous commune ends open-ballot
+  harassment; Ibáñez censors the press.
+- Social: early social laws (work hours, safety), Santa María negotiation and
+  the 1890 strike (wages in money), the 1924 labour laws (eight hours, legal
+  unions, health care, pensions, safety), Depression relief, the Socialist
+  Republic, Eloísa Díaz (first health care), the Modern State (health care).
+- Citizenship and migration: German colonisation, the Araucanía autonomy
+  statute and the federal union widen citizens' rights.
+- Wallmapu's modernisation decisions now also pass the matching unciv reforms
+  (education, foreign weapons, administration).
+
+**Historical parties:** Chile now has Estanqueros, Pelucones, Pipiolos,
+Liberales, Sociedad de la Igualdad, Conservadores, Nacionales (Monttvaristas),
+Radicales, Liberales Doctrinarios, Demócratas, Balmacedistas, the Partido
+Obrero Socialista, Communists, Nacistas and Socialists, each with its dates and
+policies. Ngulumapu and Wallmapu get Abajino and Arribano factions, the
+Parliament party, frontier traders, the Sociedad Caupolicán, the Federación
+Araucana and the Toqui faction.
+
+**Fixes:**
+- Fomento: choosing schools at level III did nothing; it now funds
+  scholarships abroad (research) and the levels raise school reform.
+- Decisions no longer change variables directly (the tooltip showed a raw
+  uppercase key). Patagonian settlement, expeditions and chilenización now
+  fire a short follow-up event; the Balmaceda and Wallmapu counters use flags.
+- Variable thresholds now use N-0.5, because Vic2 compares with "greater
+  than": the Tacna plebiscite, Ngulumapu factions, land tension and the
+  Patagonian claim now trigger at the intended values.
+- `tools/check_mod.py` enforces both conventions.
+
 ## 0.19.0 — Polish (pass E)
 
 - Older Araucanía, Ngulumapu, Pampas, Patagonia/Tacna and Fomento events now

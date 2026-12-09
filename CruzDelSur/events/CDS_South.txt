@@ -193,7 +193,7 @@ country_event = {
 
     option = {
         name = "CDS_PATAGONIA_SETTLEMENT_B"
-        random_owned = { limit = { owner = { check_variable = { which = cds_pat_claim value = 10 } } } owner = { 2398 = { secede_province = CHL } 2399 = { secede_province = CHL } 2400 = { secede_province = CHL } } }
+        random_owned = { limit = { owner = { check_variable = { which = cds_pat_claim value = 9.5 } } } owner = { 2398 = { secede_province = CHL } 2399 = { secede_province = CHL } 2400 = { secede_province = CHL } } }
         ARG = { random_owned = { limit = { province_id = 2333 } secede_province = CHL } }
         ARG = { random_owned = { limit = { province_id = 2334 } secede_province = CHL } }
         ARG = { random_owned = { limit = { province_id = 2335 } secede_province = CHL } }
@@ -267,8 +267,8 @@ country_event = {
 
     option = {
         name = "CDS_TACNA_DECISION_A"
-        random_owned = { limit = { owner = { check_variable = { which = cds_chilenizacion value = 5 } } } owner = { country_event = 7711402 } }
-        random_owned = { limit = { owner = { NOT = { check_variable = { which = cds_chilenizacion value = 5 } } } } owner = { country_event = 7711403 } }
+        random_owned = { limit = { owner = { check_variable = { which = cds_chilenizacion value = 4.5 } } } owner = { country_event = 7711402 } }
+        random_owned = { limit = { owner = { NOT = { check_variable = { which = cds_chilenizacion value = 4.5 } } } } owner = { country_event = 7711403 } }
         ai_chance = { factor = 30 }
     }
 

@@ -40,7 +40,7 @@ set_country_flag = tapihue_treaty
 # through scribes (19th-century Mapuche epistolary corpus), so the unciv
 # reform path stays open.
 
-ruling_party = NGL_conservative
+ruling_party = WLM_abajinos
 upper_house = {
     fascist = 0
     liberal = 0

@@ -399,9 +399,12 @@ country_event = {
         name = "CDS_FOM_HUB_C"
         add_country_modifier = { name = cds_fomento_cooldown duration = 1095 }
         treasury = -3000
-        random_owned = { limit = { owner = { has_country_modifier = cds_human_capital_2 } } owner = { add_country_modifier = { name = cds_human_capital_3 duration = -1 } remove_country_modifier = cds_human_capital_2 set_country_flag = cds_fom_done } }
+        random_owned = { limit = { owner = { has_country_modifier = cds_human_capital_3 } } owner = { years_of_research = 0.25 prestige = 1 set_country_flag = cds_fom_done } }
+        random_owned = { limit = { owner = { has_country_modifier = cds_human_capital_2 NOT = { has_country_flag = cds_fom_done } } } owner = { add_country_modifier = { name = cds_human_capital_3 duration = -1 } remove_country_modifier = cds_human_capital_2 set_country_flag = cds_fom_done } }
         random_owned = { limit = { owner = { has_country_modifier = cds_human_capital_1 NOT = { has_country_flag = cds_fom_done } } } owner = { add_country_modifier = { name = cds_human_capital_2 duration = -1 } remove_country_modifier = cds_human_capital_1 set_country_flag = cds_fom_done } }
         random_owned = { limit = { owner = { NOT = { has_country_modifier = cds_human_capital_3 } NOT = { has_country_flag = cds_fom_done } } } owner = { add_country_modifier = { name = cds_human_capital_1 duration = -1 } } }
+        random_owned = { limit = { owner = { has_country_modifier = cds_human_capital_2 school_reforms = no_schools } } owner = { social_reform = low_schools } }
+        random_owned = { limit = { owner = { has_country_modifier = cds_human_capital_3 OR = { school_reforms = no_schools school_reforms = low_schools } } } owner = { social_reform = acceptable_schools } }
         clr_country_flag = cds_fom_done
         any_pop = { literacy = 0.01 }
         ai_chance = { factor = 30 }

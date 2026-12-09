@@ -28,6 +28,7 @@ country_event = {
         name = "CDS_QUILLOTA_B"
         set_country_flag = cds_portalian_hardline
         add_country_modifier = { name = cds_portalian_order duration = 3650 }
+        random_owned = { limit = { owner = { public_meetings = yes_meeting } } owner = { political_reform = no_meeting } }
         ai_chance = { factor = 30 }
     }
 }

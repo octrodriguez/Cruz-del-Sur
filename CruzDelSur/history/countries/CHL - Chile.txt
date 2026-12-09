@@ -38,7 +38,7 @@ border_policy = open_borders
 
 set_country_flag = catholic_country
 
-ruling_party = CHL_conservative
+ruling_party = CHL_pelucones
 last_election = 1831.1.1
 upper_house = {
     fascist = 0
@@ -91,7 +91,7 @@ set_country_flag = bound_by_tapihue
 }
 1861.1.1 = {
 
-    ruling_party = CHL_conservative_3
+    ruling_party = CHL_conservador
     set_country_flag = occupation_of_araucania
 
 # Technologies

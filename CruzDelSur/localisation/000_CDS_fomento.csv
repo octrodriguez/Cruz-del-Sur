@@ -42,7 +42,7 @@ CDS_FOM_HUB_TITLE;Ministerio de Fomento;;;;;;;;;;;;;
 CDS_FOM_HUB_DESC;The ministry presents its options to bring modern technology to the country. Imported arms work at once but leave debts. Foreign experts teach as well as build, if our people can read. Schools and scholarships take a generation. Foreign capital builds railways and banks immediately, at the price of tax exemptions and foreign influence.;;;;;;;;;;;;;
 CDS_FOM_HUB_A;Buy arms abroad;;;;;;;;;;;;;
 CDS_FOM_HUB_B;Hire foreign experts;;;;;;;;;;;;;
-CDS_FOM_HUB_C;Found schools and send scholars abroad;;;;;;;;;;;;;
+CDS_FOM_HUB_C;Found schools and send scholars abroad (Schools and Scholarships I-III, then scholarships abroad);;;;;;;;;;;;;
 CDS_FOM_HUB_D;Grant a concession to foreign capital;;;;;;;;;;;;;
 cds_ministerio_de_fomento_title;Ministerio de Fomento;;;;;;;;;;;;;
 cds_ministerio_de_fomento_desc;Use the ministry to import foreign technology: arms, experts, schools or foreign capital. Only for countries that are not Great Powers. Technologies can only be acquired if some Great Power already has them.;;;;;;;;;;;;;

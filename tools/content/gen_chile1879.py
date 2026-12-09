@@ -1,4 +1,5 @@
 import pathlib, re
+from cds_common import raise_reform as RR, lower_reform as LR
 R = pathlib.Path(__file__).resolve().parents[2] / 'CruzDelSur'
 def rd(p): return p.read_bytes().decode('cp1252')
 def wr(p, s): p.write_bytes(s.encode('cp1252'))
@@ -453,6 +454,7 @@ country_event = {
         treasury = -3000
         set_country_flag = cds_development_state
         add_country_modifier = { name = cds_balmaceda_program duration = 5475 }
+'''+RR('school_reforms','low_schools')+'''
         ai_chance = { factor = 35 }
     }
     option = {
@@ -504,6 +506,7 @@ country_event = {
         name = "CDS_CIVIL_WAR_1891_A"
         set_country_flag = cds_parliamentary_republic
         remove_country_modifier = cds_balmaceda_program
+'''+RR('press_rights','free_press')+'\n'+RR('public_meetings','yes_meeting')+'''
         add_country_modifier = { name = cds_parliamentary_republic duration = 12410 }
         upper_house = { ideology = conservative value = 0.1 }
         ai_chance = { factor = 60 }

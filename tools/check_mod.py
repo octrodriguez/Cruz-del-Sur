@@ -8,6 +8,8 @@ Reports:
   - modifiers added by CDS files that event_modifiers.txt does not define
   - country flags / variables checked by CDS files but never set anywhere
   - country_event targets that do not exist
+  - integer check_variable thresholds (Vic2 compares with >, so use N-0.5)
+  - set/change_variable inside decisions (broken tooltip)
 
 Usage: python tools/check_mod.py
 """
@@ -94,6 +96,14 @@ def main():
         for v in sorted(set(re.findall(r"check_variable\s*=\s*\{\s*which\s*=\s*([A-Za-z0-9_]+)", s))):
             if v not in set_vars:
                 problems.append(f"variable never set: {v} ({p.name})")
+
+    # conventions: half-integer thresholds and no variables in decision effects
+    for p in cds:
+        s = all_text[p]
+        for m in re.finditer(r"check_variable\s*=\s*\{\s*which\s*=\s*(\w+)\s*value\s*=\s*(-?\d+)\s*\}", s):
+            problems.append(f"integer threshold (use N-0.5): {m.group(1)} {m.group(2)} ({p.name})")
+        if p.parent.name == "decisions" and re.search(r"(set|change)_variable", s):
+            problems.append(f"variable effect inside a decision (shows a broken tooltip): {p.name}")
 
     # country_event targets
     for p in cds:

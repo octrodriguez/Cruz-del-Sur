@@ -18,7 +18,9 @@ country_event = {
     option = {
         name = "CDS_NORMAL_SCHOOL_A"
         treasury = -500
+        set_country_flag = cds_escuela_normal
         add_country_modifier = { name = cds_normal_school duration = 10950 }
+        random_owned = { limit = { owner = { school_reforms = no_schools } } owner = { social_reform = low_schools } }
         ai_chance = { factor = 80 }
     }
     option = {
@@ -47,6 +49,8 @@ country_event = {
         treasury = -1000
         set_country_flag = cds_university_of_chile
         add_country_modifier = { name = cds_university_of_chile duration = -1 }
+        random_owned = { limit = { owner = { school_reforms = no_schools } } owner = { social_reform = low_schools } }
+        random_owned = { limit = { owner = { has_country_flag = cds_escuela_normal school_reforms = low_schools } } owner = { social_reform = acceptable_schools } }
         ai_chance = { factor = 85 }
     }
     option = {
@@ -334,6 +338,7 @@ country_event = {
     option = {
         name = "CDS_ELOISA_DIAZ_A"
         prestige = 2
+        random_owned = { limit = { owner = { health_care = no_health_care } } owner = { social_reform = trinket_health_care } }
         ai_chance = { factor = 100 }
     }
 }
@@ -356,10 +361,43 @@ country_event = {
         name = "CDS_PRIMARY_LAW_A"
         treasury = -2000
         add_country_modifier = { name = cds_compulsory_schooling duration = -1 }
+        random_owned = { limit = { owner = { school_reforms = no_schools } } owner = { social_reform = good_schools } }
+        random_owned = { limit = { owner = { school_reforms = low_schools } } owner = { social_reform = good_schools } }
+        random_owned = { limit = { owner = { school_reforms = acceptable_schools } } owner = { social_reform = good_schools } }
+        random_owned = { limit = { owner = { child_labor = child_labor_legal } } owner = { social_reform = child_labor_restricted } }
         ai_chance = { factor = 70 }
     }
     option = {
         name = "CDS_PRIMARY_LAW_B"
+        ai_chance = { factor = 30 }
+    }
+}
+
+country_event = {
+    id = 7713332
+    title = "CDS_ELECTORAL_1874_TITLE"
+    desc = "CDS_ELECTORAL_1874_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1874
+        NOT = { year = 1880 }
+    }
+    mean_time_to_happen = { months = 8 }
+
+    option = {
+        name = "CDS_ELECTORAL_1874_A"
+        upper_house = { ideology = liberal value = 0.05 }
+        random_owned = { limit = { owner = { vote_franschise = none_voting } } owner = { political_reform = wealth_voting } }
+        random_owned = { limit = { owner = { vote_franschise = landed_voting } } owner = { political_reform = wealth_voting } }
+        random_owned = { limit = { owner = { vote_franschise = wealth_weighted_voting } } owner = { political_reform = wealth_voting } }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_ELECTORAL_1874_B"
+        upper_house = { ideology = conservative value = 0.03 }
         ai_chance = { factor = 30 }
     }
 }
@@ -389,6 +427,7 @@ country_event = {
         name = "CDS_GENERAL_STRIKE_B"
         treasury = -1500
         2307 = { any_pop = { militancy = -2 } }
+        random_owned = { limit = { owner = { wage_reform = no_minimum_wage } } owner = { social_reform = trinket_wage } }
         ai_chance = { factor = 40 }
     }
 }
@@ -411,6 +450,9 @@ country_event = {
     option = {
         name = "CDS_AUTONOMOUS_COMMUNE_A"
         add_country_modifier = { name = cds_autonomous_commune duration = 10950 }
+        random_owned = { limit = { owner = { political_parties = underground_parties } } owner = { political_reform = non_secret_ballots } }
+        random_owned = { limit = { owner = { political_parties = harassment } } owner = { political_reform = non_secret_ballots } }
+        random_owned = { limit = { owner = { political_parties = gerrymandering } } owner = { political_reform = non_secret_ballots } }
         ai_chance = { factor = 100 }
     }
 }

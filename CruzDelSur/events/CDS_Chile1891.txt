@@ -21,7 +21,6 @@ country_event = {
     option = {
         name = "CDS_VICUNA_A"
         set_country_flag = cds_balmaceda_wins
-        set_variable = { which = cds_modern_state value = 0 }
         any_pop = { limit = { type = aristocrats } militancy = 2 }
         ai_chance = { factor = 100 }
     }
@@ -60,7 +59,7 @@ country_event = {
     trigger = {
         tag = CHL
         has_country_flag = cds_balmaceda_wins
-        check_variable = { which = cds_modern_state value = 2 }
+        OR = { AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_longitudinal } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_nitrate } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_teaching_state } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_civil_service } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_nitrate } AND = { has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_teaching_state } AND = { has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_civil_service } AND = { has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_teaching_state } AND = { has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_civil_service } AND = { has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_teaching_state has_country_flag = cds_bal_civil_service } AND = { has_country_flag = cds_bal_teaching_state has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_civil_service has_country_flag = cds_bal_industry } }
     }
     mean_time_to_happen = { months = 12 }
 
@@ -122,7 +121,7 @@ country_event = {
     trigger = {
         tag = CHL
         has_country_flag = cds_balmaceda_wins
-        check_variable = { which = cds_modern_state value = 4 }
+        OR = { AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_teaching_state } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_civil_service } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_teaching_state has_country_flag = cds_bal_civil_service } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_teaching_state has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_civil_service has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_teaching_state has_country_flag = cds_bal_civil_service } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_teaching_state has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_civil_service has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_public_works has_country_flag = cds_bal_teaching_state has_country_flag = cds_bal_civil_service has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_teaching_state has_country_flag = cds_bal_civil_service } AND = { has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_teaching_state has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_civil_service has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_longitudinal has_country_flag = cds_bal_teaching_state has_country_flag = cds_bal_civil_service has_country_flag = cds_bal_industry } AND = { has_country_flag = cds_bal_nitrate has_country_flag = cds_bal_teaching_state has_country_flag = cds_bal_civil_service has_country_flag = cds_bal_industry } }
     }
     mean_time_to_happen = { months = 3 }
 
@@ -131,6 +130,8 @@ country_event = {
         prestige = 10
         set_country_flag = cds_modern_state
         add_country_modifier = { name = cds_modern_state duration = -1 }
+        random_owned = { limit = { owner = { health_care = no_health_care } } owner = { social_reform = low_health_care } }
+        random_owned = { limit = { owner = { health_care = trinket_health_care } } owner = { social_reform = low_health_care } }
         ai_chance = { factor = 100 }
     }
 }
@@ -231,6 +232,8 @@ country_event = {
         treasury = -2000
         set_country_flag = cds_early_social_laws
         add_country_modifier = { name = cds_early_social_laws duration = 7300 }
+        random_owned = { limit = { owner = { work_hours = no_work_hour_limit } } owner = { social_reform = fourteen_hours } }
+        random_owned = { limit = { owner = { safety_regulations = no_safety } } owner = { social_reform = trinket_safety } }
         ai_chance = { factor = 40 }
     }
     option = {
@@ -304,6 +307,7 @@ country_event = {
         name = "CDS_SANTA_MARIA_B"
         treasury = -2500
         add_country_modifier = { name = cds_early_social_laws duration = 5475 }
+        random_owned = { limit = { owner = { wage_reform = no_minimum_wage } } owner = { social_reform = trinket_wage } }
         ai_chance = { factor = 40 }
     }
 }
@@ -442,6 +446,16 @@ country_event = {
         clr_country_flag = cds_parliamentary_republic
         remove_country_modifier = cds_parliamentary_republic
         add_country_modifier = { name = cds_constitution_1925 duration = -1 }
+        random_owned = { limit = { owner = { work_hours = no_work_hour_limit } } owner = { social_reform = eight_hours } }
+        random_owned = { limit = { owner = { work_hours = fourteen_hours } } owner = { social_reform = eight_hours } }
+        random_owned = { limit = { owner = { work_hours = twelve_hours } } owner = { social_reform = eight_hours } }
+        random_owned = { limit = { owner = { work_hours = ten_hours } } owner = { social_reform = eight_hours } }
+        random_owned = { limit = { owner = { trade_unions = no_trade_unions } } owner = { political_reform = state_controlled } }
+        random_owned = { limit = { owner = { health_care = no_health_care } } owner = { social_reform = low_health_care } }
+        random_owned = { limit = { owner = { health_care = trinket_health_care } } owner = { social_reform = low_health_care } }
+        random_owned = { limit = { owner = { pensions = no_pensions } } owner = { social_reform = trinket_pensions } }
+        random_owned = { limit = { owner = { safety_regulations = no_safety } } owner = { social_reform = low_safety } }
+        random_owned = { limit = { owner = { safety_regulations = trinket_safety } } owner = { social_reform = low_safety } }
         ai_chance = { factor = 70 }
     }
     option = {
@@ -472,6 +486,7 @@ country_event = {
         name = "CDS_IBANEZ_A"
         set_country_flag = cds_ibanez_regime
         add_country_modifier = { name = cds_ibanez_regime duration = 1460 }
+        random_owned = { limit = { owner = { press_rights = free_press } } owner = { political_reform = censored_press } }
         ai_chance = { factor = 60 }
     }
     option = {
@@ -512,6 +527,7 @@ country_event = {
         }
         clr_country_flag = cds_depression_done
         remove_country_modifier = cds_ibanez_regime
+        random_owned = { limit = { owner = { unemployment_subsidies = no_subsidies } } owner = { social_reform = trinket_subsidies } }
         ai_chance = { factor = 100 }
     }
 }
@@ -546,6 +562,10 @@ country_event = {
         name = "CDS_SOCIALIST_REPUBLIC_B"
         set_country_flag = cds_socialist_republic
         upper_house = { ideology = socialist value = 0.15 }
+        random_owned = { limit = { owner = { wage_reform = no_minimum_wage } } owner = { social_reform = low_minimum_wage } }
+        random_owned = { limit = { owner = { wage_reform = trinket_wage } } owner = { social_reform = low_minimum_wage } }
+        random_owned = { limit = { owner = { unemployment_subsidies = no_subsidies } } owner = { social_reform = low_subsidies } }
+        random_owned = { limit = { owner = { unemployment_subsidies = trinket_subsidies } } owner = { social_reform = low_subsidies } }
         any_pop = { limit = { type = aristocrats } militancy = 4 }
         any_pop = { limit = { type = labourers } militancy = -2 }
         ai_chance = { factor = 30 }
