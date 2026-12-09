@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.18.0 — Chilean institutions, science and culture (pass D)
+
+18 new events (`events/CDS_Institutions.txt`, 7713300–7713342), each with the
+real dates and people:
+- Escuela Normal de Preceptores and the Universidad de Chile (1842), Claudio
+  Gay, Bello's Civil Code, the end of the mayorazgos.
+- **Astronomy:** Gilliss on the Santa Lucía, the National Observatory (1852),
+  Ristenpart at Lo Espejo, **Beauchef 850 (1922)** and the observatory joining
+  the Universidad de Chile (1927).
+- Decreto Amunátegui and the first women doctors (Eloísa Díaz, Ernestina
+  Pérez); compulsory primary education (1920).
+- The general strike of 1890 and the autonomous commune (1891).
+- Magallanes: Cambiazo's mutiny, Falklands sheep and the free port, the
+  artillery mutiny.
+
 ## 0.17.0 — What-ifs for Araucanía and the indigenous peoples (pass C)
 
 - **Wallmapu survives:** three modernisation decisions for Ngulumapu while

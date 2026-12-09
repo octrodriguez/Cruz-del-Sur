@@ -1,0 +1,470 @@
+# Cruz del Sur - Chilean institutions, science and culture
+# Design: docs/design/araucania_after_1883.md pass D
+
+country_event = {
+    id = 7713300
+    title = "CDS_NORMAL_SCHOOL_TITLE"
+    desc = "CDS_NORMAL_SCHOOL_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1842
+        NOT = { year = 1847 }
+    }
+    mean_time_to_happen = { months = 4 }
+
+    option = {
+        name = "CDS_NORMAL_SCHOOL_A"
+        treasury = -500
+        add_country_modifier = { name = cds_normal_school duration = 10950 }
+        ai_chance = { factor = 80 }
+    }
+    option = {
+        name = "CDS_NORMAL_SCHOOL_B"
+        prestige = -1
+        ai_chance = { factor = 20 }
+    }
+}
+
+country_event = {
+    id = 7713301
+    title = "CDS_UNIVERSITY_TITLE"
+    desc = "CDS_UNIVERSITY_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1842
+        NOT = { year = 1848 }
+    }
+    mean_time_to_happen = { months = 8 }
+
+    option = {
+        name = "CDS_UNIVERSITY_A"
+        treasury = -1000
+        set_country_flag = cds_university_of_chile
+        add_country_modifier = { name = cds_university_of_chile duration = -1 }
+        ai_chance = { factor = 85 }
+    }
+    option = {
+        name = "CDS_UNIVERSITY_B"
+        add_country_modifier = { name = cds_teaching_body duration = 7300 }
+        ai_chance = { factor = 15 }
+    }
+}
+
+country_event = {
+    id = 7713302
+    title = "CDS_CLAUDIO_GAY_TITLE"
+    desc = "CDS_CLAUDIO_GAY_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1844
+        NOT = { year = 1856 }
+    }
+    mean_time_to_happen = { months = 18 }
+
+    option = {
+        name = "CDS_CLAUDIO_GAY_A"
+        treasury = -500
+        prestige = 2
+        add_country_modifier = { name = cds_gay_survey duration = 9125 }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_CLAUDIO_GAY_B"
+        ai_chance = { factor = 30 }
+    }
+}
+
+country_event = {
+    id = 7713303
+    title = "CDS_CIVIL_CODE_TITLE"
+    desc = "CDS_CIVIL_CODE_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1853
+        NOT = { year = 1860 }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_CIVIL_CODE_A"
+        prestige = 3
+        add_country_modifier = { name = cds_civil_code duration = -1 }
+        ai_chance = { factor = 100 }
+    }
+}
+
+country_event = {
+    id = 7713304
+    title = "CDS_MAYORAZGOS_TITLE"
+    desc = "CDS_MAYORAZGOS_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1850
+        NOT = { year = 1856 }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_MAYORAZGOS_A"
+        upper_house = { ideology = liberal value = 0.05 }
+        any_pop = { limit = { type = aristocrats } militancy = 1 }
+        add_country_modifier = { name = cds_no_mayorazgos duration = 7300 }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_MAYORAZGOS_B"
+        upper_house = { ideology = conservative value = 0.05 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+country_event = {
+    id = 7713310
+    title = "CDS_GILLISS_TITLE"
+    desc = "CDS_GILLISS_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1849
+        NOT = { year = 1853 }
+        owns = 2324
+    }
+    mean_time_to_happen = { months = 4 }
+
+    option = {
+        name = "CDS_GILLISS_A"
+        set_country_flag = cds_gilliss
+        random_country = { limit = { tag = USA exists = yes } relation = { who = CHL value = 25 } }
+        ai_chance = { factor = 90 }
+    }
+    option = {
+        name = "CDS_GILLISS_B"
+        ai_chance = { factor = 10 }
+    }
+}
+
+country_event = {
+    id = 7713311
+    title = "CDS_OAN_TITLE"
+    desc = "CDS_OAN_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_gilliss
+        year = 1852
+    }
+    mean_time_to_happen = { months = 3 }
+
+    option = {
+        name = "CDS_OAN_A"
+        treasury = -1000
+        set_country_flag = cds_oan
+        add_country_modifier = { name = cds_national_observatory duration = -1 }
+        ai_chance = { factor = 80 }
+    }
+    option = {
+        name = "CDS_OAN_B"
+        ai_chance = { factor = 20 }
+    }
+}
+
+country_event = {
+    id = 7713312
+    title = "CDS_RISTENPART_TITLE"
+    desc = "CDS_RISTENPART_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_oan
+        year = 1908
+        NOT = { year = 1915 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_RISTENPART_A"
+        treasury = -1500
+        add_country_modifier = { name = cds_ristenpart duration = 7300 }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_RISTENPART_B"
+        ai_chance = { factor = 40 }
+    }
+}
+
+country_event = {
+    id = 7713313
+    title = "CDS_BEAUCHEF_TITLE"
+    desc = "CDS_BEAUCHEF_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1922
+        NOT = { year = 1927 }
+    }
+    mean_time_to_happen = { months = 4 }
+
+    option = {
+        name = "CDS_BEAUCHEF_A"
+        prestige = 2
+        set_country_flag = cds_beauchef
+        add_country_modifier = { name = cds_beauchef duration = -1 }
+        ai_chance = { factor = 100 }
+    }
+}
+
+country_event = {
+    id = 7713314
+    title = "CDS_OAN_UCHILE_TITLE"
+    desc = "CDS_OAN_UCHILE_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_oan
+        year = 1927
+    }
+    mean_time_to_happen = { months = 4 }
+
+    option = {
+        name = "CDS_OAN_UCHILE_A"
+        remove_country_modifier = cds_national_observatory
+        add_country_modifier = { name = cds_oan_university duration = -1 }
+        ai_chance = { factor = 100 }
+    }
+}
+
+country_event = {
+    id = 7713320
+    title = "CDS_AMUNATEGUI_TITLE"
+    desc = "CDS_AMUNATEGUI_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1876
+        NOT = { year = 1882 }
+    }
+    mean_time_to_happen = { months = 8 }
+
+    option = {
+        name = "CDS_AMUNATEGUI_A"
+        set_country_flag = cds_amunategui
+        add_country_modifier = { name = cds_women_university duration = -1 }
+        any_pop = { consciousness = 1 }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_AMUNATEGUI_B"
+        upper_house = { ideology = conservative value = 0.03 }
+        ai_chance = { factor = 30 }
+    }
+}
+
+country_event = {
+    id = 7713321
+    title = "CDS_ELOISA_DIAZ_TITLE"
+    desc = "CDS_ELOISA_DIAZ_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_amunategui
+        year = 1887
+    }
+    mean_time_to_happen = { months = 3 }
+
+    option = {
+        name = "CDS_ELOISA_DIAZ_A"
+        prestige = 2
+        ai_chance = { factor = 100 }
+    }
+}
+
+country_event = {
+    id = 7713322
+    title = "CDS_PRIMARY_LAW_TITLE"
+    desc = "CDS_PRIMARY_LAW_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1920
+        NOT = { year = 1926 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_PRIMARY_LAW_A"
+        treasury = -2000
+        add_country_modifier = { name = cds_compulsory_schooling duration = -1 }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_PRIMARY_LAW_B"
+        ai_chance = { factor = 30 }
+    }
+}
+
+country_event = {
+    id = 7713330
+    title = "CDS_GENERAL_STRIKE_TITLE"
+    desc = "CDS_GENERAL_STRIKE_DESC"
+    picture = "demonstration"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2307
+        year = 1890
+        NOT = { year = 1893 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_GENERAL_STRIKE_A"
+        2307 = { any_pop = { militancy = 3 } }
+        any_pop = { limit = { type = labourers } consciousness = 1 }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_GENERAL_STRIKE_B"
+        treasury = -1500
+        2307 = { any_pop = { militancy = -2 } }
+        ai_chance = { factor = 40 }
+    }
+}
+
+country_event = {
+    id = 7713331
+    title = "CDS_AUTONOMOUS_COMMUNE_TITLE"
+    desc = "CDS_AUTONOMOUS_COMMUNE_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_parliamentary_republic
+        year = 1891
+        NOT = { year = 1896 }
+    }
+    mean_time_to_happen = { months = 4 }
+
+    option = {
+        name = "CDS_AUTONOMOUS_COMMUNE_A"
+        add_country_modifier = { name = cds_autonomous_commune duration = 10950 }
+        ai_chance = { factor = 100 }
+    }
+}
+
+country_event = {
+    id = 7713340
+    title = "CDS_CAMBIAZO_TITLE"
+    desc = "CDS_CAMBIAZO_DESC"
+    picture = "demonstration"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2334
+        year = 1851
+        NOT = { year = 1853 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_CAMBIAZO_A"
+        treasury = -1000
+        2334 = { any_pop = { militancy = -2 } }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_CAMBIAZO_B"
+        change_variable = { which = cds_pat_claim value = -1 }
+        ai_chance = { factor = 30 }
+    }
+}
+
+country_event = {
+    id = 7713341
+    title = "CDS_MAGALLANES_WOOL_TITLE"
+    desc = "CDS_MAGALLANES_WOOL_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2334
+        year = 1877
+        NOT = { year = 1895 }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_MAGALLANES_WOOL_A"
+        2334 = { add_province_modifier = { name = cds_magallanes_wool duration = -1 } }
+        add_country_modifier = { name = cds_free_port duration = 9125 }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_MAGALLANES_WOOL_B"
+        2334 = { add_province_modifier = { name = cds_magallanes_wool duration = -1 } }
+        ai_chance = { factor = 30 }
+    }
+}
+
+country_event = {
+    id = 7713342
+    title = "CDS_ARTILLERY_MUTINY_TITLE"
+    desc = "CDS_ARTILLERY_MUTINY_DESC"
+    picture = "demonstration"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2334
+        year = 1877
+        NOT = { year = 1880 }
+    }
+    mean_time_to_happen = { months = 8 }
+
+    option = {
+        name = "CDS_ARTILLERY_MUTINY_A"
+        treasury = -800
+        2334 = { any_pop = { militancy = -2 } }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_ARTILLERY_MUTINY_B"
+        2334 = { any_pop = { militancy = 2 } }
+        ai_chance = { factor = 40 }
+    }
+}

@@ -3460,3 +3460,85 @@ cds_rapanui_council = {
     icon = 3
 }
 #### Cruz del Sur - What-ifs end
+
+#### Cruz del Sur - Institutions
+cds_normal_school = {
+    education_efficiency_modifier = 0.05
+    icon = 3
+}
+
+cds_university_of_chile = {
+    research_points_modifier = 0.03
+    education_efficiency_modifier = 0.03
+    icon = 3
+}
+
+cds_teaching_body = {
+    education_efficiency_modifier = 0.03
+    icon = 3
+}
+
+cds_gay_survey = {
+    research_points_modifier = 0.02
+    icon = 3
+}
+
+cds_civil_code = {
+    administrative_efficiency = 0.03
+    icon = 3
+}
+
+cds_no_mayorazgos = {
+    farm_rgo_eff = 0.03
+    icon = 3
+}
+
+cds_national_observatory = {
+    research_points_modifier = 0.02
+    icon = 3
+}
+
+cds_ristenpart = {
+    research_points_modifier = 0.02
+    icon = 3
+}
+
+cds_beauchef = {
+    research_points_modifier = 0.03
+    factory_throughput = 0.02
+    icon = 3
+}
+
+cds_oan_university = {
+    research_points_modifier = 0.04
+    icon = 3
+}
+
+cds_women_university = {
+    research_points_modifier = 0.02
+    education_efficiency_modifier = 0.02
+    icon = 3
+}
+
+cds_compulsory_schooling = {
+    education_efficiency_modifier = 0.1
+    icon = 3
+}
+
+cds_autonomous_commune = {
+    administrative_efficiency = -0.02
+    global_pop_militancy_modifier = -0.01
+    icon = 3
+}
+
+cds_magallanes_wool = {
+    local_RGO_output = 0.3
+    immigrant_attract = 0.3
+    icon = 3
+}
+
+cds_free_port = {
+    tax_efficiency = 0.02
+    icon = 3
+}
+#### Cruz del Sur - Institutions end

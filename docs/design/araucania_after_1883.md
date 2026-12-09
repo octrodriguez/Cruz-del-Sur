@@ -14,7 +14,7 @@ so the mod also teaches.
 | A | The land question in Araucanía, 1883–1936 | **implemented (0.15.0)** |
 | B | Other indigenous peoples: Huilliche, Rapa Nui, Selk'nam, Andean north | **implemented (0.16.0)** |
 | C | What-ifs for Araucanía and the indigenous peoples | **implemented (0.17.0)** |
-| D | Chilean institutions, science and culture (incl. astronomy and Beauchef) | planned |
+| D | Chilean institutions, science and culture (incl. astronomy and Beauchef) | **implemented (0.18.0)** |
 | E | Polish: outcomes in every text, Ngulumapu AI, docs | planned |
 
 ## A. The land question (implemented)
@@ -117,7 +117,29 @@ Original plan:
 6. **A real Selk'nam reserve:** protection instead of the mission; costs wool
    income and conflict with the estancieros.
 
-## D. Chilean institutions, science and culture (planned)
+## D. Chilean institutions, science and culture (implemented)
+
+`events/CDS_Institutions.txt` (7713300–7713342), 18 events, mostly modest
+permanent research, education or administration bonuses so the history is
+present without unbalancing the game:
+
+- Escuela Normal de Preceptores (decree 18 Jan 1842, opened 14 Jun 1842,
+  Sarmiento), Universidad de Chile (law 19 Nov 1842, installed 17 Sep 1843,
+  Bello), Claudio Gay's *Historia física y política*, Bello's Civil Code
+  (1855/1857), abolition of the mayorazgos (1852).
+- Astronomy chain: Gilliss on the Santa Lucía (1849) → National Observatory
+  (17 Aug 1852, Montt, at Domeyko's urging) → Ristenpart and Lo Espejo (1908)
+  → **Beauchef 850** (9 Apr 1922, Minerva, Justicia Espada Acuña) → the
+  observatory joins the Universidad de Chile under the FCFM (1927).
+- Decreto Amunátegui (6 Feb 1877, petition of Antonia Tarragó and Isabel Le
+  Brun) → Eloísa Díaz (3 Jan 1887) and Ernestina Pérez (10 Jan 1887);
+  compulsory primary education (1920).
+- General strike of 1890; autonomous commune law (1891, after a Congress
+  victory).
+- Magallanes: Cambiazo's mutiny (1851), sheep from the Falklands and the free
+  port (1877+), the artillery mutiny (11 Nov 1877).
+
+Original plan:
 
 - 1842 Universidad de Chile (Bello) and Escuela Normal de Preceptores
   (Sarmiento); 1852 abolition of mayorazgos; 1855 Civil Code.
