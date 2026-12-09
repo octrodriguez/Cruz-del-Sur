@@ -288,7 +288,7 @@
         size = 25
     }
 
-    farmers = {
+    labourers = {
         culture = south_andean
         religion = catholic
         size = 2050
@@ -306,7 +306,7 @@
         size = 1350
     }
 
-    farmers = {
+    labourers = {
         culture = aimara
         religion = catholic
         size = 25525

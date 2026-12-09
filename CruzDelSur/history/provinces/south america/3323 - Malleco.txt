@@ -2,6 +2,6 @@ owner = NGL
 controller = NGL
 add_core = NGL
 add_core = PTG
-trade_goods = cattle
+trade_goods = grain
 terrain = hills
 life_rating = 32

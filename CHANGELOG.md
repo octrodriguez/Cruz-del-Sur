@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.9.0 — Historical RGOs for the Southern Cone
+
+- `tools/rebalance_rgo.py`: 25 provinces of Chile, Araucania, Bolivia, Peru and
+  the Rio de la Plata get the trade good of their historical economy, and the
+  1836/1861 pop histories now put farmers or labourers where the RGO needs them.
+  - Chile: Copiapo silver (Chanarcillo), La Serena copper (as iron), Cauquenes
+    coal (Lota/Coronel), Chillan wheat, Valdivia and Aysen timber, Osorno
+    cattle, Punta Arenas wool.
+  - Araucania: Malleco wheat, Cautin cattle.
+  - Nitrate and guano (as sulphur): Antofagasta, Iquique, Ica. Calama copper,
+    Potosi silver.
+  - Peru: Lima and Trujillo sugar (as fruit), Piura cotton, Puno and Arequipa
+    wool, Tacna vineyards.
+  - Rosario wheat, Carmen de Patagones cattle, Iguatemi yerba mate (as tea).
+
 ## 0.8.2 — Araucania as one state
 
 - Malleco, Cautin and Tolten are now a single state, *Araucania*

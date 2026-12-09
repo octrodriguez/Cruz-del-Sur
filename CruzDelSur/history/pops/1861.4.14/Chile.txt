@@ -38,7 +38,7 @@
         size = 75
     }
 
-    farmers = {
+    labourers = {
         culture = south_andean
         religion = catholic
         size = 6900
@@ -62,7 +62,7 @@
         size = 125
     }
 
-    farmers = {
+    labourers = {
         culture = aimara
         religion = catholic
         size = 11225
@@ -94,7 +94,7 @@
         size = 50
     }
 
-    farmers = {
+    labourers = {
         culture = south_andean
         religion = catholic
         size = 2575
@@ -118,7 +118,7 @@
         size = 50
     }
 
-    farmers = {
+    labourers = {
         culture = aimara
         religion = catholic
         size = 4700
@@ -151,7 +151,7 @@
         size = 25
     }
 
-    farmers = {
+    labourers = {
         culture = south_andean
         religion = catholic
         size = 1650
@@ -175,7 +175,7 @@
         size = 75
     }
 
-    farmers = {
+    labourers = {
         culture = aimara
         religion = catholic
         size = 5575
@@ -265,7 +265,7 @@
         size = 1125
     }
 
-    farmers = {
+    labourers = {
         culture = south_andean
         religion = catholic
         size = 21825
@@ -309,7 +309,7 @@
         size = 175
     }
 
-    farmers = {
+    labourers = {
         culture = south_andean
         religion = catholic
         size = 18450
@@ -509,7 +509,7 @@
         size = 1100
     }
 
-    farmers = {
+    labourers = {
         culture = south_andean
         religion = catholic
         size = 14550
@@ -539,7 +539,7 @@
         size = 75
     }
 
-    farmers = {
+    labourers = {
         culture = mapuche
         religion = animist
         size = 5475
@@ -572,7 +572,7 @@
         size = 1100
     }
 
-    farmers = {
+    labourers = {
         culture = south_andean
         religion = catholic
         size = 14650
@@ -743,7 +743,7 @@
         size = 25
     }
 
-    farmers = {
+    labourers = {
         culture = fuegian
         religion = animist
         size = 2700

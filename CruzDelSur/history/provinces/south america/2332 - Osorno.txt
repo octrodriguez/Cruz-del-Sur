@@ -2,6 +2,6 @@ owner = CHL
 controller = CHL
 add_core = CHL
 add_core = PTG
-trade_goods = fish
+trade_goods = cattle
 terrain = montane_forest
 life_rating = 35

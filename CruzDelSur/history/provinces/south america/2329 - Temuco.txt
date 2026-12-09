@@ -2,6 +2,6 @@ owner = NGL
 controller = NGL
 add_core = NGL
 add_core = PTG
-trade_goods = wool
+trade_goods = cattle
 terrain = montane_forest
 life_rating = 35

@@ -887,7 +887,7 @@
         size = 100
     }
 
-    farmers = {
+    labourers = {
         culture = south_andean
         religion = catholic
         size = 3250
@@ -911,7 +911,7 @@
         size = 100
     }
 
-    farmers = {
+    labourers = {
         culture = quechua
         religion = catholic
         size = 10000
@@ -935,7 +935,7 @@
         size = 100
     }
 
-    farmers = {
+    labourers = {
         culture = afro_caribeno
         religion = catholic
         size = 300
