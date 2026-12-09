@@ -69,20 +69,20 @@ FLAVOUR = {
     "CHL": {
         "expert_military": [
             (1885, 1914, "KORNER", "The Körner Mission",
-             "Captain Emil Körner, third of his class at the Berlin Kriegsakademie, has arrived to transform the army on the Prussian model. A war academy, a general staff and German instructors follow.",
+             "Captain Emil Körner, third of his class at the Berlin Kriegsakademie, has arrived to transform the army on the Prussian model. A war academy, a general staff and German instructors follow. Historically Körner arrived in 1885, and the Academia de Guerra opened in 1886.",
              ["add_country_modifier = { name = cds_prussian_reform duration = 3650 }"]),
         ],
         "expert_engineering": [
             (1840, 1872, "WHEELWRIGHT", "Wheelwright's Railway",
-             "William Wheelwright, the American who brought steam navigation to the Pacific, proposes to link the silver mines of Copiapó with the port of Caldera by rail, and Valparaíso with Santiago after that.",
+             "William Wheelwright, the American who brought steam navigation to the Pacific, proposes to link the silver mines of Copiapó with the port of Caldera by rail, and Valparaíso with Santiago after that. Historically the Caldera-Copiapó railway opened in 1851, one of the first in South America.",
              []),
         ],
         "expert_science": [
             (1837, 1855, "DOMEYKO", "Ignacio Domeyko",
-             "The Polish exile Ignacio Domeyko, trained at the École des Mines, has accepted a chair of chemistry and mineralogy. He will survey our mines, reform the university and train a generation of engineers.",
+             "The Polish exile Ignacio Domeyko, trained at the École des Mines, has accepted a chair of chemistry and mineralogy. He will survey our mines, reform the university and train a generation of engineers. Historically he arrived in La Serena in 1838 and was rector of the Universidad de Chile from 1867 to 1883.",
              [], ["chemistry", "metallurgy"]),
             (1855, 1866, "COURCELLE", "Courcelle-Seneuil",
-             "The French economist Jean-Gustave Courcelle-Seneuil has been hired to teach political economy and advise the Treasury. His liberal doctrines will shape banking and trade policy for decades.",
+             "The French economist Jean-Gustave Courcelle-Seneuil has been hired to teach political economy and advise the Treasury. His liberal doctrines will shape banking and trade policy for decades. Historically he was hired in 1855, and his ideas shaped the banking law of 1860.",
              [], ["economics", "banking"]),
         ],
     },

@@ -55,6 +55,18 @@ After updating, delete the map and gfx cache in
   to add named experts for other countries).
 - `tools/gen_setup_events.py` regenerates the setup events from the option
   decisions. Do not edit `events/CDS_GameSetup.txt` by hand.
+- `tools/rebalance_rgo.py` sets historical trade goods and the matching RGO
+  workforce for the Southern Cone (idempotent).
+- `tools/check_mod.py` runs static checks on all `CDS_*` content: braces,
+  duplicate event ids, missing localisation keys and modifiers, flags or
+  variables that are checked but never set, and missing event targets. Run it
+  before every commit.
+- `tools/content/` holds the generators for the Chilean and indigenous content
+  (`gen_chile1836.py` ... `gen_chile1891.py`, `gen_chincha.py`, `gen_land.py`,
+  `gen_peoples.py`, `gen_whatif.py`, `gen_institutions.py`). Each one writes its
+  event/decision file, its `000_CDS_*.csv` localisation and its own marked
+  block of `common/event_modifiers.txt`; edit the generator, not the output,
+  then run it. All are idempotent.
 
 ## Credits
 

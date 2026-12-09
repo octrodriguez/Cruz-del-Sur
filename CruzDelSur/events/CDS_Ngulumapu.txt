@@ -16,7 +16,10 @@ country_event = {
         add_country_modifier = { name = cds_frontier_peace duration = 1825 }
         random_owned = { limit = { owner = { NOT = { has_country_flag = tapihue_treaty } } CHL = { exists = yes } } owner = { CHL = { country_event = 7711101 } } }
         change_variable = { which = cds_nagche_power value = 1 }
-        ai_chance = { factor = 30 }
+        ai_chance = {
+            factor = 30
+            modifier = { factor = 2 has_country_flag = tapihue_treaty }
+        }
     }
 
     option = {
@@ -43,7 +46,10 @@ country_event = {
         add_country_modifier = { name = cds_mission_schools duration = 3650 }
         any_pop = { limit = { has_pop_culture = mapuche } literacy = 0.02 }
         change_variable = { which = cds_nagche_power value = 1 }
-        ai_chance = { factor = 15 }
+        ai_chance = {
+            factor = 15
+            modifier = { factor = 2 year = 1865 }
+        }
     }
 
     option = {
@@ -51,7 +57,11 @@ country_event = {
         add_country_modifier = { name = cds_koyagtun_cooldown duration = 1095 }
         add_country_modifier = { name = cds_weichan duration = 1095 }
         change_variable = { which = cds_nagche_power value = -2 }
-        ai_chance = { factor = 10 }
+        ai_chance = {
+            factor = 10
+            modifier = { factor = 4 NOT = { has_country_flag = tapihue_treaty } }
+            modifier = { factor = 3 war_with = CHL }
+        }
     }
 
 }

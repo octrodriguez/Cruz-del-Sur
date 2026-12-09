@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.19.0 — Polish (pass E)
+
+- Older Araucanía, Ngulumapu, Pampas, Patagonia/Tacna and Fomento events now
+  also tell what happened historically.
+- Ngulumapu AI: no raids while Tapihue protects it or while it modernises;
+  smarter choices in its parliaments.
+- New `tools/check_mod.py` static checker; content generators now live in
+  `tools/content/` (see README).
+
 ## 0.18.0 — Chilean institutions, science and culture (pass D)
 
 18 new events (`events/CDS_Institutions.txt`, 7713300–7713342), each with the

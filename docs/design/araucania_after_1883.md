@@ -15,7 +15,7 @@ so the mod also teaches.
 | B | Other indigenous peoples: Huilliche, Rapa Nui, Selk'nam, Andean north | **implemented (0.16.0)** |
 | C | What-ifs for Araucanía and the indigenous peoples | **implemented (0.17.0)** |
 | D | Chilean institutions, science and culture (incl. astronomy and Beauchef) | **implemented (0.18.0)** |
-| E | Polish: outcomes in every text, Ngulumapu AI, docs | planned |
+| E | Polish: outcomes in every text, Ngulumapu AI, docs | **implemented (0.19.0)** |
 
 ## A. The land question (implemented)
 
@@ -161,6 +161,20 @@ Original plan:
   primary education (1920).
 - Magallanes: Cambiazo mutiny (1851), artillery mutiny (1877), Croatian
   immigrants, the wool cycle.
+
+## E. Polish (implemented)
+
+- Historical outcomes ("Historically ...") added to the older Araucanía,
+  Ngulumapu, Pampas, Patagonia/Tacna and Fomento texts (Saavedra and Angol
+  1861–62, Quilapán to 1871, Villarrica 1883, Orélie-Antoine, San Carlos 1872,
+  Mansilla 1870, Fierro–Sarratea 1878, the 1881 treaty, Ancón, the plebiscite
+  that never happened, the Treaty of Lima 1929, Körner, Wheelwright, Domeyko,
+  Courcelle-Seneuil).
+- Ngulumapu AI: no malones while Tapihue protects it or once it starts
+  modernising; parliaments favour peace while the treaty holds, mission schools
+  after 1865 and war preparations once the treaty is broken.
+- `tools/check_mod.py` static checker (0 problems on all CDS files) and the
+  content generators moved into `tools/content/`.
 
 ## Sources (pass A and research for B–D)
 
