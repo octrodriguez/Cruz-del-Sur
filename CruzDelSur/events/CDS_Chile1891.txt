@@ -544,6 +544,7 @@ country_event = {
     }
     option = {
         name = "CDS_SOCIALIST_REPUBLIC_B"
+        set_country_flag = cds_socialist_republic
         upper_house = { ideology = socialist value = 0.15 }
         any_pop = { limit = { type = aristocrats } militancy = 4 }
         any_pop = { limit = { type = labourers } militancy = -2 }

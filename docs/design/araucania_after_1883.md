@@ -13,7 +13,7 @@ so the mod also teaches.
 |---|---|---|
 | A | The land question in Araucanía, 1883–1936 | **implemented (0.15.0)** |
 | B | Other indigenous peoples: Huilliche, Rapa Nui, Selk'nam, Andean north | **implemented (0.16.0)** |
-| C | What-ifs for Araucanía and the indigenous peoples | planned |
+| C | What-ifs for Araucanía and the indigenous peoples | **implemented (0.17.0)** |
 | D | Chilean institutions, science and culture (incl. astronomy and Beauchef) | planned |
 | E | Polish: outcomes in every text, Ngulumapu AI, docs | planned |
 
@@ -78,7 +78,31 @@ Original plan:
 - **Andean north:** Aymara and Quechua communities of Tarapacá and Arica under
   chilenización — needs more research before implementation.
 
-## C. What-ifs (planned)
+## C. What-ifs (implemented)
+
+`decisions/CDS_WhatIf.txt`, `events/CDS_WhatIf.txt` (7713201–7713220) and a
+new formable tag **WLM (Wallmapu)**.
+
+- **Wallmapu survives:** while Tapihue holds, Ngulumapu can take *Schools of
+  the Lonkos*, *Rifles from the Frontier* and *A Mapuche Land Registry*
+  (1865+); with all three, *The Wallmapu State* (1885+) civilises it and asks
+  where its future lies: protectorate of Chile, friendship with Argentina or
+  full independence.
+- **Wallmapu united:** with relations of 100+ and peace, Ngulumapu annexes the
+  surviving Pampas cacicazgos (SGR, RNK, MZN) and becomes Wallmapu.
+- **Federal pact (1859):** if Chile negotiated with the northern liberals and
+  Ngulumapu joined the 1859 raids, Chile may sign a federal pact; the
+  occupation decisions and the repudiation of Tapihue are then blocked.
+  From 1890, with relations of 150+, *Union with the Araucanía* annexes
+  Ngulumapu/Wallmapu peacefully: Mapuche become an accepted culture, land
+  tension is 0 and the provinces get *Indigenous Autonomy*. The Chilean
+  protectorate path unlocks the same decision.
+- **Autonomy statute (1932):** if the Socialist Republic stands and the
+  dialogue with the Federación Araucana was opened.
+- **Angata wins:** third option of the 1914 event, annulling the lease.
+- **Selk'nam reserve:** third option of the Tierra del Fuego event (pass B).
+
+Original plan:
 
 1. **Wallmapu survives:** Ngulumapu reaches 1890 with the treaty honoured →
    own modernisation (schools, rifles, titles) → protectorate of Chile or

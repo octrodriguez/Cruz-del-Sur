@@ -7,6 +7,7 @@ political_decisions = {
     cds_repudiate_tapihue = {
         picture = conquest_of_the_desert
         potential = {
+            NOT = { has_country_flag = cds_federal_araucania }
             has_country_flag = bound_by_tapihue
             NGL = { exists = yes has_country_flag = tapihue_treaty }
         }
@@ -34,6 +35,7 @@ political_decisions = {
         picture = conquest_of_the_desert
         potential = {
             tag = CHL
+            NOT = { has_country_flag = cds_federal_araucania }
             owns = 2331
             NGL = { exists = yes owns = 3323 }
             NOT = { has_country_modifier = cds_frontier_cooldown }
@@ -62,6 +64,7 @@ political_decisions = {
         picture = conquest_of_the_desert
         potential = {
             tag = CHL
+            NOT = { has_country_flag = cds_federal_araucania }
             owns = 3323
             NGL = { exists = yes owns = 2329 }
             NOT = { has_country_modifier = cds_frontier_cooldown }
@@ -90,6 +93,7 @@ political_decisions = {
         picture = conquest_of_the_desert
         potential = {
             tag = CHL
+            NOT = { has_country_flag = cds_federal_araucania }
             owns = 2329
             NGL = { exists = yes owns = 3324 }
             NOT = { has_country_modifier = cds_frontier_cooldown }

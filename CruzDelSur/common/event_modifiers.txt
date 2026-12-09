@@ -3223,6 +3223,54 @@ cds_navy_purged = {
 }
 #### Cruz del Sur - Chile 1879-1891 end
 
+
+#### Cruz del Sur - Land question
+cds_mapuche_schools = {
+    non_accepted_pop_militancy_modifier = -0.01
+    education_efficiency_modifier = 0.03
+    icon = 3
+}
+
+cds_land_market = {
+    farm_rgo_eff = 0.05
+    non_accepted_pop_militancy_modifier = 0.01
+    icon = 3
+}
+
+cds_land_unrest_cooldown = {
+    icon = 3
+}
+
+cds_land_peace = {
+    non_accepted_pop_militancy_modifier = -0.01
+    farm_rgo_eff = 0.03
+    icon = 3
+}
+#### Cruz del Sur - Land question end
+
+#### Cruz del Sur - Indigenous peoples
+cds_company_island = {
+    local_RGO_output = 0.3
+    pop_militancy_modifier = 0.02
+    icon = 3
+}
+
+cds_fuegian_estancias = {
+    local_RGO_output = 0.3
+    icon = 3
+}
+
+cds_selknam_reserve = {
+    local_RGO_output = -0.2
+    icon = 3
+}
+
+cds_ligas_patrioticas = {
+    non_accepted_pop_militancy_modifier = 0.02
+    icon = 3
+}
+#### Cruz del Sur - Indigenous peoples end
+
 #### Cruz del Sur - Chile 1891-1936
 cds_ministry_public_works = {
     administrative_efficiency = 0.05
@@ -3372,49 +3420,43 @@ cds_depression_severe = {
 }
 #### Cruz del Sur - Chile 1891-1936 end
 
-#### Cruz del Sur - Land question
-cds_mapuche_schools = {
-    non_accepted_pop_militancy_modifier = -0.01
-    education_efficiency_modifier = 0.03
+#### Cruz del Sur - What-ifs
+cds_ngl_schools = {
+    education_efficiency_modifier = 0.1
+    research_points_modifier = 0.05
     icon = 3
 }
 
-cds_land_market = {
-    farm_rgo_eff = 0.05
-    non_accepted_pop_militancy_modifier = 0.01
+cds_ngl_rifles = {
+    land_organisation = 0.05
     icon = 3
 }
 
-cds_land_unrest_cooldown = {
+cds_ngl_registry = {
+    administrative_efficiency = 0.05
+    global_pop_militancy_modifier = -0.01
     icon = 3
 }
 
-cds_land_peace = {
-    non_accepted_pop_militancy_modifier = -0.01
-    farm_rgo_eff = 0.03
-    icon = 3
-}
-#### Cruz del Sur - Land question end
-
-#### Cruz del Sur - Indigenous peoples
-cds_company_island = {
-    local_RGO_output = 0.3
-    pop_militancy_modifier = 0.02
+cds_protected_wallmapu = {
+    prestige = 0.02
+    tax_efficiency = 0.03
     icon = 3
 }
 
-cds_fuegian_estancias = {
-    local_RGO_output = 0.3
+cds_federal_autonomy = {
+    global_pop_militancy_modifier = -0.01
+    tax_efficiency = 0.02
     icon = 3
 }
 
-cds_selknam_reserve = {
-    local_RGO_output = -0.2
+cds_indigenous_autonomy = {
+    pop_militancy_modifier = -0.03
     icon = 3
 }
 
-cds_ligas_patrioticas = {
-    non_accepted_pop_militancy_modifier = 0.02
+cds_rapanui_council = {
+    pop_militancy_modifier = -0.02
     icon = 3
 }
-#### Cruz del Sur - Indigenous peoples end
+#### Cruz del Sur - What-ifs end

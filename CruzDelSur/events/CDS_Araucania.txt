@@ -292,6 +292,7 @@ country_event = {
 
     fire_only_once = yes
     trigger = {
+        NOT = { has_country_flag = cds_federal_union_done }
         tag = CHL
         owns = 3323
         owns = 2329

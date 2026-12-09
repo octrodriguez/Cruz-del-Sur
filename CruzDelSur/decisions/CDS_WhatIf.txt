@@ -1,0 +1,144 @@
+# Cruz del Sur - What-ifs for Araucania and Wallmapu
+political_decisions = {
+
+    # ---------------------------------------------- Wallmapu survives (NGL)
+    cds_ngl_schools = {
+        picture = new_life
+        potential = {
+            OR = { tag = NGL tag = WLM }
+            has_country_flag = tapihue_treaty
+            year = 1865
+            NOT = { has_country_flag = cds_ngl_schools }
+        }
+        allow = { war = no money = 1500 }
+        effect = {
+            treasury = -1000
+            set_country_flag = cds_ngl_schools
+            add_country_modifier = { name = cds_ngl_schools duration = -1 }
+            change_variable = { which = cds_wallmapu_modern value = 1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    cds_ngl_rifles = {
+        picture = new_life
+        potential = {
+            OR = { tag = NGL tag = WLM }
+            has_country_flag = tapihue_treaty
+            year = 1865
+            NOT = { has_country_flag = cds_ngl_rifles }
+        }
+        allow = { war = no money = 2000 }
+        effect = {
+            treasury = -1500
+            set_country_flag = cds_ngl_rifles
+            years_of_research = 0.5
+            add_country_modifier = { name = cds_ngl_rifles duration = 7300 }
+            change_variable = { which = cds_wallmapu_modern value = 1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    cds_ngl_registry = {
+        picture = new_life
+        potential = {
+            OR = { tag = NGL tag = WLM }
+            has_country_flag = tapihue_treaty
+            year = 1870
+            NOT = { has_country_flag = cds_ngl_registry }
+        }
+        allow = { war = no money = 1500 }
+        effect = {
+            treasury = -1000
+            set_country_flag = cds_ngl_registry
+            add_country_modifier = { name = cds_ngl_registry duration = -1 }
+            change_variable = { which = cds_wallmapu_modern value = 1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    cds_ngl_wallmapu_state = {
+        picture = new_life
+        potential = {
+            OR = { tag = NGL tag = WLM }
+            has_country_flag = tapihue_treaty
+            civilized = no
+            check_variable = { which = cds_wallmapu_modern value = 3 }
+        }
+        allow = { war = no year = 1885 }
+        effect = {
+            civilized = yes
+            prestige = 10
+            set_country_flag = cds_wallmapu_state
+            country_event = 7713201
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    # ---------------------------------------------- Wallmapu united
+    cds_wallmapu_union = {
+        picture = new_life
+        potential = {
+            tag = NGL
+            NOT = { exists = WLM }
+            OR = {
+                SGR = { exists = yes }
+                RNK = { exists = yes }
+                MZN = { exists = yes }
+            }
+        }
+        allow = {
+            war = no
+            OR = { SGR = { exists = no } relation = { who = SGR value = 100 } }
+            OR = { RNK = { exists = no } relation = { who = RNK value = 100 } }
+            OR = { MZN = { exists = no } relation = { who = MZN value = 100 } }
+            NOT = { SGR = { war = yes } }
+            NOT = { RNK = { war = yes } }
+            NOT = { MZN = { war = yes } }
+        }
+        effect = {
+            prestige = 10
+            any_country = {
+                limit = { OR = { tag = SGR tag = RNK tag = MZN } exists = yes }
+                annex_to = NGL
+            }
+            change_tag = WLM
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    # ---------------------------------------------- Peaceful union with Chile
+    cds_federal_union = {
+        picture = new_life
+        potential = {
+            tag = CHL
+            OR = {
+                has_country_flag = cds_federal_araucania
+                has_country_flag = cds_wallmapu_protectorate
+            }
+            OR = { NGL = { exists = yes } WLM = { exists = yes } }
+            NOT = { has_country_flag = cds_federal_union_done }
+        }
+        allow = {
+            war = no
+            year = 1890
+            OR = {
+                AND = { NGL = { exists = yes } relation = { who = NGL value = 150 } }
+                AND = { WLM = { exists = yes } relation = { who = WLM value = 150 } }
+            }
+        }
+        effect = {
+            set_country_flag = cds_federal_union_done
+            set_country_flag = cds_araucania_integrated
+            set_variable = { which = cds_land_tension value = 0 }
+            add_accepted_culture = mapuche
+            prestige = 5
+            random_country = { limit = { tag = NGL exists = yes } annex_to = CHL }
+            random_country = { limit = { tag = WLM exists = yes } annex_to = CHL }
+            random_owned = { limit = { province_id = 3323 } add_core = CHL add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
+            random_owned = { limit = { province_id = 2329 } add_core = CHL add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
+            random_owned = { limit = { province_id = 3324 } add_core = CHL add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
+        }
+        ai_will_do = { factor = 1 }
+    }
+}

@@ -1,0 +1,96 @@
+# Cruz del Sur - What-ifs for Araucania and the indigenous peoples
+# Design: docs/design/araucania_after_1883.md pass C
+
+# The Wallmapu state chooses its place (WHAT IF?)
+country_event = {
+    id = 7713201
+    title = "CDS_WALLMAPU_STATE_TITLE"
+    desc = "CDS_WALLMAPU_STATE_DESC"
+    picture = "deliberation"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_WALLMAPU_STATE_A"
+        CHL = { set_country_flag = cds_wallmapu_protectorate }
+        relation = { who = CHL value = 100 }
+        create_alliance = CHL
+        add_country_modifier = { name = cds_protected_wallmapu duration = -1 }
+        ai_chance = { factor = 40 }
+    }
+    option = {
+        name = "CDS_WALLMAPU_STATE_B"
+        random_owned = { limit = { owner = { ARG = { exists = yes } } } owner = { create_alliance = ARG relation = { who = ARG value = 100 } } }
+        add_country_modifier = { name = cds_protected_wallmapu duration = -1 }
+        ai_chance = { factor = 20 }
+    }
+    option = {
+        name = "CDS_WALLMAPU_STATE_C"
+        prestige = 10
+        ai_chance = { factor = 40 }
+    }
+}
+
+# A federal pact after 1859 (WHAT IF?)
+country_event = {
+    id = 7713210
+    title = "CDS_FEDERAL_PACT_TITLE"
+    desc = "CDS_FEDERAL_PACT_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_radicals_early
+        has_global_flag = cds_mapuche_raids_1859
+        NGL = { exists = yes }
+        war = no
+    }
+    mean_time_to_happen = { months = 3 }
+
+    option = {
+        name = "CDS_FEDERAL_PACT_A"
+        set_country_flag = cds_federal_araucania
+        relation = { who = NGL value = 150 }
+        NGL = { set_country_flag = cds_federal_autonomy add_country_modifier = { name = cds_federal_autonomy duration = -1 } }
+        ai_chance = { factor = 40 }
+    }
+    option = {
+        name = "CDS_FEDERAL_PACT_B"
+        ai_chance = { factor = 60 }
+    }
+}
+
+# An autonomy statute for the Araucania (WHAT IF?)
+country_event = {
+    id = 7713220
+    title = "CDS_AUTONOMY_STATUTE_TITLE"
+    desc = "CDS_AUTONOMY_STATUTE_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_araucania_integrated
+        has_country_flag = cds_indian_republic_heard
+        has_country_flag = cds_socialist_republic
+        NOT = { has_country_flag = cds_federal_union_done }
+    }
+    mean_time_to_happen = { months = 4 }
+
+    option = {
+        name = "CDS_AUTONOMY_STATUTE_A"
+        add_accepted_culture = mapuche
+        change_variable = { which = cds_land_tension value = -3 }
+        any_pop = { limit = { type = aristocrats } militancy = 3 }
+        random_owned = { limit = { province_id = 3323 } add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
+        random_owned = { limit = { province_id = 2329 } add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
+        random_owned = { limit = { province_id = 3324 } add_province_modifier = { name = cds_indigenous_autonomy duration = -1 } }
+        ai_chance = { factor = 50 }
+    }
+    option = {
+        name = "CDS_AUTONOMY_STATUTE_B"
+        change_variable = { which = cds_land_tension value = 1 }
+        ai_chance = { factor = 50 }
+    }
+}

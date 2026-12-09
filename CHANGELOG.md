@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.17.0 — What-ifs for Araucanía and the indigenous peoples (pass C)
+
+- **Wallmapu survives:** three modernisation decisions for Ngulumapu while
+  Tapihue holds (schools, rifles, land registry), then *The Wallmapu State*:
+  civilisation and a choice between a Chilean protectorate, friendship with
+  Argentina or independence.
+- **Wallmapu united:** new formable tag **WLM**; Ngulumapu annexes the Pampas
+  cacicazgos with good relations.
+- **Federal pact after 1859** and a peaceful *Union with the Araucanía* (1890+):
+  Mapuche accepted, no land tension, indigenous autonomy in the three
+  provinces; the occupation decisions are blocked meanwhile.
+- **Autonomy statute (1932)** if the Socialist Republic stands and Chile
+  listened to the Federación Araucana.
+- **Angata wins:** annul the Rapa Nui lease (third option of the 1914 event).
+
 ## 0.16.0 — Other indigenous peoples and the Andean north (pass B)
 
 New events (`events/CDS_Peoples.txt`, 7713100–7713131):

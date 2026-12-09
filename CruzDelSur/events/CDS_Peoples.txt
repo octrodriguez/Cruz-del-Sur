@@ -127,6 +127,18 @@ country_event = {
         2336 = { any_pop = { militancy = 4 } }
         ai_chance = { factor = 40 }
     }
+    option = {
+        name = "CDS_ANGATA_C"
+        treasury = -1000
+        set_country_flag = cds_rapanui_autonomy
+        clr_country_flag = cds_rapanui_company
+        2336 = {
+            remove_province_modifier = cds_company_island
+            add_province_modifier = { name = cds_rapanui_council duration = -1 }
+            any_pop = { militancy = -4 }
+        }
+        ai_chance = { factor = 0 }
+    }
 }
 
 # ======================================================== Tierra del Fuego
