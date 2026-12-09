@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.8.2 — Araucania as one state
+
+- Malleco, Cautin and Tolten are now a single state, *Araucania*
+  (`NGL_2329`). The engine still splits it automatically when the provinces
+  have different owners, so a war goal covers everything the enemy holds there.
+- `cds_frontier_advance` no longer demands a state: its peace (prestige
+  demand) cedes the northernmost province Ngulumapu still holds (Malleco,
+  then Cautin), keeping the staged advance. `cds_frontier_final` still annexes.
+- Delete the map cache after updating.
+
 ## 0.8.1 — Performance and save analyser
 
 - `tools/analyze_saves.py`: per-country statistics and charts from save games.

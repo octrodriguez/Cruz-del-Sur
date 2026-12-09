@@ -11906,21 +11906,35 @@ cds_frontier_advance = {
 
     can_use = {
         exists = yes
-        number_of_states = 2
+        tag = NGL
     }
 
-    allowed_states = {
-        any_owned_province = {
-            OR = {
-                province_id = 3323
-                AND = { province_id = 2329 THIS = { owns = 3323 } }
-            }
-        }
-    }
-
-    po_demand_state = yes
+    # CDS: Araucania is a single state (Malleco, Cautin, Tolten). The frontier
+    # advances one province per war: the peace cedes the northernmost province
+    # NGL still holds instead of demanding the whole state.
+    po_remove_prestige = yes
 
     war_name = CDS_FRONTIER_WAR
+
+    on_po_accepted = {
+        NGL = {
+            random_owned = {
+                limit = { province_id = 3323 }
+                secede_province = CHL
+                CHL = { set_country_flag = cds_frontier_ceded }
+            }
+        }
+        NGL = {
+            random_owned = {
+                limit = {
+                    province_id = 2329
+                    CHL = { NOT = { has_country_flag = cds_frontier_ceded } }
+                }
+                secede_province = CHL
+            }
+        }
+        CHL = { clr_country_flag = cds_frontier_ceded }
+    }
 
     on_add = {
         move_issue_percentage = {
