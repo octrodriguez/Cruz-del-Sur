@@ -338,9 +338,8 @@ with a chain from 1884:
 4. Pampas tags (SGR, RNK, MZN) and Argentina's conquest rework — **implemented (0.6.0)**.
 5. Patagonian question (§6) and Tacna–Arica (§7) — **implemented (0.7.0)**.
 6. Map split of Temuco (phase 2) — **done in 0.4.0**.
-7. Future: separate Chilean, Peruvian and Bolivian cultures (HPMP uses
-   `south_andean` for all three, which is why the Tacna plebiscite uses a
-   chilenización score instead of pop culture).
+7. Separate Chilean, Peruvian and Bolivian cultures — **implemented (0.10.0)**.
+   The Tacna plebiscite still uses the chilenización score.
 
 ---
 

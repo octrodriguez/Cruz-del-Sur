@@ -1377,7 +1377,7 @@ nationalist_rebels = {
         }
         modifier = {
             factor = 0
-            culture = south_andean
+            culture = bolivian
             location = { is_core = BOL }
             country = { tag = PBC }
         }

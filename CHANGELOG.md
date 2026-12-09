@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.10.0 — Chilean, Peruvian and Bolivian cultures
+
+- HPMP's shared `south_andean` culture is split into `chilean`, `peruvian`
+  and `bolivian` (same Latin American group, own colours and historical names).
+- Pops follow the province: Chile proper and Araucania Chilean, the Litoral,
+  Upper Peru and the Puna Bolivian, Tarapaca, Arica, Tacna and Peru Peruvian;
+  the small Andean pop in Neuquen is Chilean.
+- Primary cultures: CHL Chilean, PEU and SPU Peruvian, BOL Bolivian; the
+  Peru-Bolivian Confederation is Bolivian with Peruvian accepted.
+- HPMP references updated: confederation decisions (Peruvian or Bolivian),
+  Treaty of Petropolis, segregation, Spanish reconquest events (Chile now
+  joins the resistance), Latin American liberation CBs, PBC rebel modifier.
+- With `primary_culture_only` citizenship, Peruvian and Bolivian pops in
+  provinces Chile conquers are no longer full citizens.
+
 ## 0.9.0 — Historical RGOs for the Southern Cone
 
 - `tools/rebalance_rgo.py`: 25 provinces of Chile, Araucania, Bolivia, Peru and

@@ -273,7 +273,7 @@ political_decisions = {
             NOT = { has_country_flag = pbc_united }
             OR = {
                 any_neighbor_country = {
-                    primary_culture = south_andean
+                    OR = { primary_culture = peruvian primary_culture = bolivian }
                     OR = {
                         in_sphere = PBC
                         vassal_of = PBC
@@ -321,7 +321,7 @@ political_decisions = {
                      tag = PEU
                      tag = BOL
                     }
-                    primary_culture = south_andean
+                    OR = { primary_culture = peruvian primary_culture = bolivian }
                     OR = {
                         in_sphere = PBC
                         vassal_of = PBC
@@ -378,7 +378,7 @@ political_decisions = {
             badboy = 5
             any_country = {
                 limit = {
-                    primary_culture = south_andean
+                    OR = { primary_culture = peruvian primary_culture = bolivian }
                     OR = {
                         in_sphere = THIS
                         vassal_of = THIS

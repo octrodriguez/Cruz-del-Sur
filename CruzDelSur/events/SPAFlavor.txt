@@ -3517,7 +3517,9 @@ country_event = {
             limit = {
                 OR = {
                     primary_culture = north_andean
-                    primary_culture = south_andean
+                    primary_culture = chilean
+                    primary_culture = peruvian
+                    primary_culture = bolivian
                     primary_culture = platinean
                 }
             }
@@ -3588,7 +3590,9 @@ country_event = {
             limit = {
                 OR = {
                     primary_culture = north_andean
-                    primary_culture = south_andean
+                    primary_culture = chilean
+                    primary_culture = peruvian
+                    primary_culture = bolivian
                     primary_culture = platinean
                 }
             }

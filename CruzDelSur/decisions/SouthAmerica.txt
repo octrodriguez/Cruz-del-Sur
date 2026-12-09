@@ -521,7 +521,8 @@ political_decisions = {
         picture = treaty_of_petropolis_stamp
         potential = {
             OR = {
-                primary_culture = south_andean
+                primary_culture = peruvian
+                primary_culture = bolivian
                 primary_culture = brazilian
             }
             2549 = { is_core = THIS }

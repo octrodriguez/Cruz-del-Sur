@@ -2029,20 +2029,28 @@ latin_american_cultures = {
         Reyes Robles Rocafuerte Rojas Salgar Santander Soublette Urbina Villegas Zaldúa
         }
     }
-    south_andean = {
-        color = {116 156 146}
-        first_names = { Adolfo Agustín Alejandro Andrés Aníbal Antonio Bartolomé Bernardo David Diego
-        Domingo Eduardo Emiliano Emilio Enrique Esteban Eusebio Federico Felipe Francisco
-        Germán Hernando Hilarión Ignacio Isidoro Ismael Jorge José "José Miguel" Juan
-        "Juan Antonio" "Juan Francisco" Justo Ladislao Luis Manuel Mariano Miguel Narciso
-        Nicolás Pablo Patricio Pedro Ramón Rufino Ruperto Santiago Sebastián Severino Tomás
+    chilean = {
+        color = {176 72 72}
+        first_names = { Agustín Alberto Aníbal Arturo Benjamín Bernardo Carlos Diego Domingo Eleuterio Federico Francisco Ignacio Joaquín José "José Joaquín" "José Manuel" "José Miguel" "José Tomás" Juan "Juan Antonio" Luis Manuel Marcial Mariano Matías Pedro Ramón Santiago Vicente
         }
 
-        last_names = { Abaroa Ágreda Altamirano Arteaga Ballivián Baquedano Belzú Blanche Blanco Bulnes
-        Cabrera Calvo Campero Castilla Corrico Daza "de la Cruz" "de Santa Cruz" "de Velasco" "de Vidal"
-        Echenique Errázuriz Fernández Figueroa Franco Freire Gamarra Gorostiaga Grau
-        Guilarte "La Mar" Latorre Lynch Melgarejo Monje Montero Montes Montt Orbegoso
-        Pezet Rebolledo Ruíz-Tagle Salaverry "Santa María" Siles Sotomayor Toro Valencia Zañartu Zapata
+        last_names = { Alessandri Amunátegui Arteaga Balmaceda Baquedano Barros Bello Bilbao Blanco Bulnes Carrera Cochrane Condell Cousiño Edwards Errázuriz Eyzaguirre Freire Ibáñez Lastarria Larraín Latorre Lynch Matta Montt Ossa Pinto Portales Prat Prieto Rebolledo "Ruiz-Tagle" "Santa María" Sotomayor Toro Varas Vicuña Zañartu
+        }
+    }
+    peruvian = {
+        color = {116 156 146}
+        first_names = { Agustín Andrés Antonio Domingo Eduardo Felipe Francisco Guillermo Hipólito Ignacio Isaías "José Rufino" José Juan "Juan Antonio" Justo Lizardo Luis Manuel Mariano Miguel Nicolás Pedro Ramón Remigio Ricardo Santiago Simón
+        }
+
+        last_names = { Balta Billinghurst Bolognesi Cáceres Candamo Canevaro Castilla Echenique Gamarra Grau Iglesias "La Mar" "La Puerta" Leguía Montero "Morales Bermúdez" Orbegoso Pardo Pezet Piérola Prado Riva-Agüero Salaverry Távara Ugarte Vivanco
+        }
+    }
+    bolivian = {
+        color = {150 170 90}
+        first_names = { Adolfo Agustín Aniceto Andrés Bautista Eduardo Eliodoro Eusebio Gregorio Hilarión Ismael Isidoro Jorge José "José Ballivián" "José Manuel" "José María" Juan Manuel Mariano Narciso Pedro Ruperto Severo Tomás
+        }
+
+        last_names = { Abaroa Achá Alonso Arce Ballivián Baptista Belzu Campero Córdova Daza Frías Guachalla Guilarte Linares Melgarejo Montes Morales Pando Saavedra "de Santa Cruz" Siles Sucre Velasco Villazón Zárate
         }
     }
     platinean = {
