@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.16.0 — Other indigenous peoples and the Andean north (pass B)
+
+New events (`events/CDS_Peoples.txt`, 7713100–7713131):
+- **Forrahue** (Huilliche of Osorno, 1912).
+- **Rapa Nui:** the lease to Merlet and the Williamson Balfour company, Riro
+  Kainga's journey to Valparaíso, and the rebellion of María Angata (1914) with
+  the Temperamento Provisorio.
+- **Selk'nam:** gold, sheep companies and bounties in Tierra del Fuego, for
+  Chile or Argentina; the Salesian mission of Dawson Island; and a what-if
+  protected reserve. Population losses follow Gusinde's estimates.
+- **Andean north:** the expulsion of the Peruvian priests of Tacna (1910) and
+  the Patriotic Leagues (1911–22), tied to the Tacna chilenización score.
+
 ## 0.15.0 — The land question in Araucanía (pass A)
 
 New design document `docs/design/araucania_after_1883.md` (passes A–E).

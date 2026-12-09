@@ -12,7 +12,7 @@ so the mod also teaches.
 | Pass | Content | Status |
 |---|---|---|
 | A | The land question in Araucanía, 1883–1936 | **implemented (0.15.0)** |
-| B | Other indigenous peoples: Huilliche, Rapa Nui, Selk'nam, Andean north | planned |
+| B | Other indigenous peoples: Huilliche, Rapa Nui, Selk'nam, Andean north | **implemented (0.16.0)** |
 | C | What-ifs for Araucanía and the indigenous peoples | planned |
 | D | Chilean institutions, science and culture (incl. astronomy and Beauchef) | planned |
 | E | Polish: outcomes in every text, Ngulumapu AI, docs | planned |
@@ -44,7 +44,26 @@ scorched earth). Events in `events/CDS_LandQuestion.txt` (7713000–7713011):
 The radicación event now quotes the historical totals: 3,078 títulos de
 merced, 475,194 ha, 77,751 people (1884–1929), under the law of 4 Dec 1866.
 
-## B. Other indigenous peoples (planned)
+## B. Other indigenous peoples (implemented)
+
+Events in `events/CDS_Peoples.txt` (7713100–7713131):
+
+- **Forrahue** (1912): investigate and restore (−1 land tension) or back the
+  landowner (+1, Huilliche militancy in Osorno).
+- **Rapa Nui:** lease to Merlet/the company (money, militancy, company
+  modifier) or keep state administration; **Riro Kainga** in Valparaíso
+  (1898–99); **Angata** (1914): the bishop and the Temperamento Provisorio, or
+  the company's order.
+- **Selk'nam** (owner of Porvenir or Río Grande, Chile or Argentina): let the
+  estancias act (Selk'nam pops cut to 10 %), Salesian missions (to 20 %), or
+  the what-if reserve (80 %, less wool, angry estancieros); the Dawson mission
+  closes (1911). Reductions follow Gusinde's 3,500–4,000 before 1880 and 279
+  in 1919.
+- **Andean north:** expulsion of the Peruvian priests of Tacna (1910) and the
+  **Patriotic Leagues** (1911–22), which can drive most Peruvians out of
+  Tarapacá and raise the chilenización score for the Tacna plebiscite.
+
+Original plan:
 
 - **Huilliche of Osorno:** the cost of the German colonisation; **Forrahue**
   (19 Oct 1912): police evicting Huilliche farmers from land claimed by

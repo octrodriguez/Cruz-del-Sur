@@ -3395,3 +3395,26 @@ cds_land_peace = {
     icon = 3
 }
 #### Cruz del Sur - Land question end
+
+#### Cruz del Sur - Indigenous peoples
+cds_company_island = {
+    local_RGO_output = 0.3
+    pop_militancy_modifier = 0.02
+    icon = 3
+}
+
+cds_fuegian_estancias = {
+    local_RGO_output = 0.3
+    icon = 3
+}
+
+cds_selknam_reserve = {
+    local_RGO_output = -0.2
+    icon = 3
+}
+
+cds_ligas_patrioticas = {
+    non_accepted_pop_militancy_modifier = 0.02
+    icon = 3
+}
+#### Cruz del Sur - Indigenous peoples end

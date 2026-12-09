@@ -1,0 +1,261 @@
+# Cruz del Sur - Other indigenous peoples and the Andean north
+# Design: docs/design/araucania_after_1883.md pass B
+
+# ================================================================ Huilliche
+
+# Forrahue (19 October 1912)
+country_event = {
+    id = 7713100
+    title = "CDS_FORRAHUE_TITLE"
+    desc = "CDS_FORRAHUE_DESC"
+    picture = "demonstration"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2332
+        year = 1912
+        NOT = { year = 1916 }
+    }
+    mean_time_to_happen = { months = 8 }
+
+    option = {
+        name = "CDS_FORRAHUE_A"
+        treasury = -1000
+        change_variable = { which = cds_land_tension value = -1 }
+        2332 = { any_pop = { limit = { culture = mapuche } militancy = -2 } }
+        ai_chance = { factor = 40 }
+    }
+    option = {
+        name = "CDS_FORRAHUE_B"
+        change_variable = { which = cds_land_tension value = 1 }
+        2332 = { any_pop = { limit = { culture = mapuche } militancy = 3 } }
+        ai_chance = { factor = 60 }
+    }
+}
+
+# ================================================================ Rapa Nui
+
+# The island is leased (1895)
+country_event = {
+    id = 7713110
+    title = "CDS_RAPANUI_LEASE_TITLE"
+    desc = "CDS_RAPANUI_LEASE_DESC"
+    picture = "colonial_policy"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2336
+        year = 1893
+        NOT = { year = 1905 }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_RAPANUI_LEASE_A"
+        treasury = 1500
+        set_country_flag = cds_rapanui_company
+        2336 = {
+            add_province_modifier = { name = cds_company_island duration = -1 }
+            any_pop = { militancy = 2 }
+        }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_RAPANUI_LEASE_B"
+        treasury = -500
+        set_country_flag = cds_rapanui_state
+        ai_chance = { factor = 30 }
+    }
+}
+
+# Riro Kainga goes to Valparaiso (1898-1899)
+country_event = {
+    id = 7713111
+    title = "CDS_RIRO_TITLE"
+    desc = "CDS_RIRO_DESC"
+    picture = "colonial_policy"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2336
+        has_country_flag = cds_rapanui_company
+        year = 1898
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_RIRO_A"
+        set_country_flag = cds_riro_heard
+        2336 = { any_pop = { militancy = -1 } }
+        ai_chance = { factor = 30 }
+    }
+    option = {
+        name = "CDS_RIRO_B"
+        2336 = { any_pop = { militancy = 2 } }
+        ai_chance = { factor = 70 }
+    }
+}
+
+# Angata (1914)
+country_event = {
+    id = 7713112
+    title = "CDS_ANGATA_TITLE"
+    desc = "CDS_ANGATA_DESC"
+    picture = "colonial_policy"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2336
+        has_country_flag = cds_rapanui_company
+        year = 1914
+        NOT = { year = 1920 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_ANGATA_A"
+        set_country_flag = cds_temperamento_provisorio
+        2336 = { any_pop = { militancy = -2 } }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_ANGATA_B"
+        2336 = { any_pop = { militancy = 4 } }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# ======================================================== Tierra del Fuego
+
+# Gold, sheep and the Selk'nam (1885-1900)
+country_event = {
+    id = 7713120
+    title = "CDS_SELKNAM_TITLE"
+    desc = "CDS_SELKNAM_DESC"
+    picture = "colonial_policy"
+
+    fire_only_once = yes
+    trigger = {
+        OR = { tag = CHL tag = ARG tag = ARC tag = LPL }
+        OR = { owns = 2335 owns = 2400 }
+        year = 1885
+        NOT = { year = 1905 }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_SELKNAM_A"
+        set_country_flag = cds_selknam_genocide
+        treasury = 2000
+        random_owned = { limit = { province_id = 2335 } any_pop = { limit = { culture = selknam } reduce_pop = 0.1 } add_province_modifier = { name = cds_fuegian_estancias duration = -1 } }
+        random_owned = { limit = { province_id = 2400 } any_pop = { limit = { culture = selknam } reduce_pop = 0.1 } add_province_modifier = { name = cds_fuegian_estancias duration = -1 } }
+        ai_chance = { factor = 50 }
+    }
+    option = {
+        name = "CDS_SELKNAM_B"
+        set_country_flag = cds_dawson_mission
+        treasury = 1000
+        random_owned = { limit = { province_id = 2335 } any_pop = { limit = { culture = selknam } reduce_pop = 0.2 } add_province_modifier = { name = cds_fuegian_estancias duration = -1 } }
+        random_owned = { limit = { province_id = 2400 } any_pop = { limit = { culture = selknam } reduce_pop = 0.2 } add_province_modifier = { name = cds_fuegian_estancias duration = -1 } }
+        ai_chance = { factor = 40 }
+    }
+    option = {
+        name = "CDS_SELKNAM_C"
+        set_country_flag = cds_selknam_reserve
+        treasury = -2000
+        any_pop = { limit = { type = aristocrats } militancy = 2 }
+        random_owned = { limit = { province_id = 2335 } any_pop = { limit = { culture = selknam } reduce_pop = 0.8 } add_province_modifier = { name = cds_selknam_reserve duration = -1 } }
+        random_owned = { limit = { province_id = 2400 } any_pop = { limit = { culture = selknam } reduce_pop = 0.8 } add_province_modifier = { name = cds_selknam_reserve duration = -1 } }
+        ai_chance = { factor = 10 }
+    }
+}
+
+# The mission closes (1911)
+country_event = {
+    id = 7713121
+    title = "CDS_DAWSON_CLOSES_TITLE"
+    desc = "CDS_DAWSON_CLOSES_DESC"
+    picture = "colonial_policy"
+
+    fire_only_once = yes
+    trigger = {
+        has_country_flag = cds_dawson_mission
+        year = 1911
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_DAWSON_CLOSES_A"
+        ai_chance = { factor = 100 }
+    }
+}
+
+# =========================================================== Andean north
+
+# Expulsion of the Peruvian priests (1910)
+country_event = {
+    id = 7713130
+    title = "CDS_PRIESTS_TITLE"
+    desc = "CDS_PRIESTS_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2578
+        year = 1909
+        NOT = { year = 1915 }
+    }
+    mean_time_to_happen = { months = 8 }
+
+    option = {
+        name = "CDS_PRIESTS_A"
+        change_variable = { which = cds_chilenizacion value = 1 }
+        any_owned = { any_pop = { limit = { culture = peruvian } militancy = 2 } }
+        random_country = { limit = { tag = PEU exists = yes } relation = { who = CHL value = -50 } }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_PRIESTS_B"
+        random_country = { limit = { tag = PEU exists = yes } relation = { who = CHL value = 25 } }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# The Patriotic Leagues (1911-1922)
+country_event = {
+    id = 7713131
+    title = "CDS_LIGAS_TITLE"
+    desc = "CDS_LIGAS_DESC"
+    picture = "demonstration"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2307
+        year = 1911
+        NOT = { year = 1923 }
+    }
+    mean_time_to_happen = { months = 8 }
+
+    option = {
+        name = "CDS_LIGAS_A"
+        set_country_flag = cds_ligas_patrioticas
+        change_variable = { which = cds_chilenizacion value = 2 }
+        add_country_modifier = { name = cds_ligas_patrioticas duration = 3650 }
+        random_owned = { limit = { province_id = 2307 } any_pop = { limit = { culture = peruvian } reduce_pop = 0.7 } }
+        any_owned = { any_pop = { limit = { culture = peruvian } militancy = 3 } }
+        random_country = { limit = { tag = PEU exists = yes } relation = { who = CHL value = -100 } }
+        ai_chance = { factor = 50 }
+    }
+    option = {
+        name = "CDS_LIGAS_B"
+        change_variable = { which = cds_chilenizacion value = -1 }
+        any_pop = { limit = { culture = chilean } militancy = 1 }
+        ai_chance = { factor = 50 }
+    }
+}
