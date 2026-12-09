@@ -215,6 +215,36 @@ country_event = {
 }
 
 country_event = {
+    id = 7713315
+    title = "CDS_NATIONAL_LIBRARY_TITLE"
+    desc = "CDS_NATIONAL_LIBRARY_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1913
+        NOT = { year = 1918 }
+    }
+    mean_time_to_happen = { months = 4 }
+
+    option = {
+        name = "CDS_NATIONAL_LIBRARY_A"
+        treasury = -2000
+        prestige = 3
+        set_country_flag = cds_national_library
+        add_country_modifier = { name = cds_national_library duration = -1 }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_NATIONAL_LIBRARY_B"
+        treasury = -500
+        add_country_modifier = { name = cds_library_modest duration = -1 }
+        ai_chance = { factor = 30 }
+    }
+}
+
+country_event = {
     id = 7713313
     title = "CDS_BEAUCHEF_TITLE"
     desc = "CDS_BEAUCHEF_DESC"

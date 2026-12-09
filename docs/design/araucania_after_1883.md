@@ -131,6 +131,11 @@ present without unbalancing the game:
   (17 Aug 1852, Montt, at Domeyko's urging) → Ristenpart and Lo Espejo (1908)
   → **Beauchef 850** (9 Apr 1922, Minerva, Justicia Espada Acuña) → the
   observatory joins the Universidad de Chile under the FCFM (1927).
+- The **Biblioteca Nacional** (first stone 24 Aug 1913, García del Postigo,
+  opened 1925): one of the Centenary public buildings of the nitrate years,
+  contemporary with Beauchef 850 and in the same French neoclassical style
+  (different architects: Beauchef's project was first entrusted to Emilio
+  Doyère in 1903).
 - Decreto Amunátegui (6 Feb 1877, petition of Antonia Tarragó and Isabel Le
   Brun) → Eloísa Díaz (3 Jan 1887) and Ernestina Pérez (10 Jan 1887);
   compulsory primary education (1920).

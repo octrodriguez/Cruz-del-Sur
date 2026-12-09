@@ -3509,6 +3509,17 @@ cds_beauchef = {
     icon = 3
 }
 
+cds_national_library = {
+    research_points_modifier = 0.02
+    education_efficiency_modifier = 0.02
+    icon = 3
+}
+
+cds_library_modest = {
+    education_efficiency_modifier = 0.01
+    icon = 3
+}
+
 cds_oan_university = {
     research_points_modifier = 0.04
     icon = 3

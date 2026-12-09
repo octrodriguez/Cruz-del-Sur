@@ -14,6 +14,9 @@ real dates and people:
 - The general strike of 1890 and the autonomous commune (1891).
 - Magallanes: Cambiazo's mutiny, Falklands sheep and the free port, the
   artillery mutiny.
+- **The Palace of Books** (1913): the new Biblioteca Nacional by García del
+  Postigo, one of the Centenary buildings of the nitrate years, alongside
+  Beauchef 850.
 
 ## 0.17.0 — What-ifs for Araucanía and the indigenous peoples (pass C)
 
