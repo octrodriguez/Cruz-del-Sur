@@ -1,0 +1,464 @@
+# Cruz del Sur - Chile 1848-1878: export boom and tensions
+# Design: docs/design/chile.md section 3.2
+
+# California gold rush and the wheat cycle (1848-1857)
+country_event = {
+    id = 7711600
+    title = "CDS_WHEAT_BOOM_TITLE"
+    desc = "CDS_WHEAT_BOOM_DESC"
+    picture = "chilean_silver_rush"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1848
+        NOT = { year = 1853 }
+        owns = 2324
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_WHEAT_BOOM_A"
+        treasury = 2500
+        set_country_flag = cds_wheat_spent
+        add_country_modifier = { name = cds_wheat_boom duration = 2920 }
+        ai_chance = { factor = 50 }
+    }
+    option = {
+        name = "CDS_WHEAT_BOOM_B"
+        treasury = -1000
+        add_country_modifier = { name = cds_wheat_boom duration = 2920 }
+        add_country_modifier = { name = cds_wheat_mills duration = 7300 }
+        ai_chance = { factor = 50 }
+    }
+}
+
+# California feeds itself (1855-1858)
+country_event = {
+    id = 7711601
+    title = "CDS_WHEAT_BUST_TITLE"
+    desc = "CDS_WHEAT_BUST_DESC"
+    picture = "chilean_silver_rush"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1857
+        NOT = { has_country_modifier = cds_wheat_boom }
+        OR = {
+            has_country_flag = cds_wheat_spent
+            has_country_modifier = cds_wheat_mills
+        }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_WHEAT_BUST_A"
+        random_owned = {
+            limit = { owner = { has_country_flag = cds_wheat_spent } }
+            owner = { add_country_modifier = { name = cds_wheat_bust duration = 1095 } }
+        }
+        random_owned = {
+            limit = { owner = { has_country_modifier = cds_wheat_mills } }
+            owner = { treasury = 500 }
+        }
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Lota coal (1852)
+country_event = {
+    id = 7711610
+    title = "CDS_LOTA_TITLE"
+    desc = "CDS_LOTA_DESC"
+    picture = "chilean_silver_rush"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1852
+        NOT = { year = 1870 }
+        owns = 2330
+        2330 = { trade_goods = coal }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_LOTA_A"
+        2330 = { add_province_modifier = { name = cds_lota_coal duration = 21900 } }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_LOTA_B"
+        treasury = -1500
+        2330 = { add_province_modifier = { name = cds_lota_coal duration = 21900 } }
+        add_country_modifier = { name = cds_coaling_station duration = 7300 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# Copper of the world (1850s-1870s)
+country_event = {
+    id = 7711611
+    title = "CDS_COPPER_TITLE"
+    desc = "CDS_COPPER_DESC"
+    picture = "chilean_silver_rush"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1856
+        NOT = { year = 1875 }
+        owns = 2323
+    }
+    mean_time_to_happen = { months = 18 }
+
+    option = {
+        name = "CDS_COPPER_A"
+        treasury = 2000
+        ai_chance = { factor = 40 }
+    }
+    option = {
+        name = "CDS_COPPER_B"
+        treasury = -1000
+        2323 = { add_province_modifier = { name = cds_copper_smelters duration = 9125 } }
+        ai_chance = { factor = 60 }
+    }
+}
+
+# Santiago-Valparaiso railway (1852-1863)
+country_event = {
+    id = 7711612
+    title = "CDS_RAILWAY_TITLE"
+    desc = "CDS_RAILWAY_DESC"
+    picture = "chilean_silver_rush"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1855
+        NOT = { year = 1870 }
+        owns = 2324
+        owns = 2325
+        war = no
+        money = 3000
+    }
+    mean_time_to_happen = { months = 24 }
+
+    option = {
+        name = "CDS_RAILWAY_A"
+        treasury = -3000
+        prestige = 2
+        2324 = { infrastructure = 1 }
+        2325 = { infrastructure = 1 }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_RAILWAY_B"
+        ai_chance = { factor = 30 }
+    }
+}
+
+# Revolution of 1851
+country_event = {
+    id = 7711620
+    title = "CDS_REV1851_TITLE"
+    desc = "CDS_REV1851_DESC"
+    picture = "demonstration"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1851
+        NOT = { year = 1853 }
+        war = no
+        owns = 2323
+        owns = 2330
+    }
+    mean_time_to_happen = { months = 6 }
+
+    immediate = {
+        2323 = { any_pop = { militancy = 4 } }
+        2330 = { any_pop = { militancy = 4 } }
+        random_owned = {
+            limit = { owner = { has_country_flag = cds_portalian_hardline } }
+            owner = {
+                2323 = { any_pop = { militancy = 2 } }
+                2330 = { any_pop = { militancy = 2 } }
+            }
+        }
+    }
+
+    option = {
+        name = "CDS_REV1851_A"
+        set_country_flag = cds_montt_hardline
+        add_country_modifier = { name = cds_decade_of_montt duration = 3650 }
+        upper_house = { ideology = conservative value = 0.05 }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_REV1851_B"
+        2323 = { any_pop = { militancy = -3 } }
+        2330 = { any_pop = { militancy = -3 } }
+        upper_house = { ideology = liberal value = 0.1 }
+        any_pop = { consciousness = 1 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# Question of the Sacristan (1856-1857)
+country_event = {
+    id = 7711630
+    title = "CDS_SACRISTAN_TITLE"
+    desc = "CDS_SACRISTAN_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1856
+        NOT = { year = 1860 }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_SACRISTAN_A"
+        upper_house = { ideology = conservative value = 0.1 }
+        set_country_flag = cds_sided_with_church
+        ai_chance = { factor = 40 }
+    }
+    option = {
+        name = "CDS_SACRISTAN_B"
+        upper_house = { ideology = liberal value = 0.05 }
+        add_country_modifier = { name = cds_fusion duration = 5840 }
+        ai_chance = { factor = 60 }
+    }
+}
+
+# Revolution of 1859 - Pedro Leon Gallo
+country_event = {
+    id = 7711621
+    title = "CDS_REV1859_TITLE"
+    desc = "CDS_REV1859_DESC"
+    picture = "demonstration"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1859
+        NOT = { year = 1861 }
+        war = no
+        owns = 2322
+    }
+    mean_time_to_happen = { months = 4 }
+
+    immediate = {
+        2322 = { any_pop = { militancy = 5 } }
+        2330 = { any_pop = { militancy = 2 } }
+        random_owned = {
+            limit = { owner = { has_country_flag = cds_montt_hardline } }
+            owner = { 2322 = { any_pop = { militancy = 2 } } }
+        }
+        random_country = {
+            limit = { tag = NGL exists = yes }
+            country_event = 7711622
+        }
+    }
+
+    option = {
+        name = "CDS_REV1859_A"
+        prestige = 2
+        upper_house = { ideology = conservative value = 0.05 }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_REV1859_B"
+        2322 = { any_pop = { militancy = -4 } }
+        set_country_flag = cds_radicals_early
+        upper_house = { ideology = liberal value = 0.1 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# The Mapuche and the war of 1859 (Ngulumapu)
+country_event = {
+    id = 7711622
+    title = "CDS_MAPUCHE1859_TITLE"
+    desc = "CDS_MAPUCHE1859_DESC"
+    picture = "battle_pavon"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_MAPUCHE1859_A"
+        prestige = 5
+        set_global_flag = cds_mapuche_raids_1859
+        CHL = { relation = { who = NGL value = -100 } }
+        ai_chance = { factor = 50 }
+    }
+    option = {
+        name = "CDS_MAPUCHE1859_B"
+        relation = { who = CHL value = 50 }
+        ai_chance = { factor = 50 }
+    }
+}
+
+# The Spanish squadron (1864-1865)
+country_event = {
+    id = 7711640
+    title = "CDS_SPAIN_SQUADRON_TITLE"
+    desc = "CDS_SPAIN_SQUADRON_DESC"
+    picture = "crimean_war_ships"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1863
+        war = no
+        OR = {
+            SPA = { war_with = PEU }
+            SPC = { war_with = PEU }
+        }
+    }
+    mean_time_to_happen = { months = 3 }
+
+    option = {
+        name = "CDS_SPAIN_SQUADRON_A"
+        set_country_flag = cds_war_with_spain
+        any_pop = { dominant_issue = { factor = 0.1 value = jingoism } }
+        create_alliance = PEU
+        relation = { who = PEU value = 100 }
+        random_country = {
+            limit = { tag = SPA war_with = PEU }
+            CHL = {
+                casus_belli = { target = SPA type = humiliate months = 12 }
+                war = { target = SPA attacker_goal = { casus_belli = humiliate } }
+            }
+        }
+        random_country = {
+            limit = { tag = SPC war_with = PEU }
+            CHL = {
+                casus_belli = { target = SPC type = humiliate months = 12 }
+                war = { target = SPC attacker_goal = { casus_belli = humiliate } }
+            }
+        }
+        ai_chance = { factor = 80 }
+    }
+    option = {
+        name = "CDS_SPAIN_SQUADRON_B"
+        prestige = -5
+        relation = { who = PEU value = -50 }
+        ai_chance = { factor = 20 }
+    }
+}
+
+# Papudo (26 November 1865)
+country_event = {
+    id = 7711641
+    title = "CDS_PAPUDO_TITLE"
+    desc = "CDS_PAPUDO_DESC"
+    picture = "ironclad_warship"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        OR = { war_with = SPA war_with = SPC }
+    }
+    mean_time_to_happen = { months = 3 }
+
+    option = {
+        name = "CDS_PAPUDO_A"
+        prestige = 5
+        add_country_modifier = { name = cds_papudo duration = 1825 }
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Abtao (7 February 1866)
+country_event = {
+    id = 7711642
+    title = "CDS_ABTAO_TITLE"
+    desc = "CDS_ABTAO_DESC"
+    picture = "crimean_war_ships"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_war_with_spain
+        OR = { war_with = SPA war_with = SPC }
+        PEU = { OR = { war_with = SPA war_with = SPC } }
+    }
+    mean_time_to_happen = { months = 5 }
+
+    option = {
+        name = "CDS_ABTAO_A"
+        prestige = 2
+        relation = { who = PEU value = 50 }
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Bombardment of Valparaiso (31 March 1866)
+country_event = {
+    id = 7711643
+    title = "CDS_VALPARAISO_TITLE"
+    desc = "CDS_VALPARAISO_DESC"
+    picture = "crimean_war_ships"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2325
+        OR = { war_with = SPA war_with = SPC }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    immediate = {
+        treasury = -3000
+        2325 = { add_province_modifier = { name = cds_valparaiso_bombarded duration = 1825 } }
+    }
+
+    option = {
+        name = "CDS_VALPARAISO_A"
+        treasury = -2000
+        set_country_flag = cds_valparaiso_lesson
+        add_country_modifier = { name = cds_naval_lesson duration = 7300 }
+        ai_chance = { factor = 80 }
+    }
+    option = {
+        name = "CDS_VALPARAISO_B"
+        prestige = -3
+        ai_chance = { factor = 20 }
+    }
+}
+
+# Banking panic and inconvertibility (1878)
+country_event = {
+    id = 7711650
+    title = "CDS_INCONVERTIBILITY_TITLE"
+    desc = "CDS_INCONVERTIBILITY_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1878
+        NOT = { year = 1881 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_INCONVERTIBILITY_A"
+        treasury = 3000
+        set_country_flag = cds_papeleros
+        add_country_modifier = { name = cds_paper_money duration = 6205 }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_INCONVERTIBILITY_B"
+        treasury = -4000
+        prestige = 3
+        set_country_flag = cds_oreros
+        ai_chance = { factor = 30 }
+    }
+}

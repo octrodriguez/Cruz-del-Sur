@@ -173,7 +173,7 @@ A chain of **historical crossroads** whose consequences are delayed:
   1848). Mining boom in Atacama: immediate money; choose where to reinvest.
   Silver declined from the 1850s and ended as a big business in the 1870s.
 
-### 3.2 Export boom and tensions (1848–1878)
+### 3.2 Export boom and tensions (1848–1878) — implemented (0.12.0); ironclad purchases are covered by the Fomento arms channel
 
 - **Wheat cycle.** California (1848–53) and Australia (1850–57). Exports to
   California peaked in 1850; by 1855 California fed itself and from 1858
@@ -330,7 +330,7 @@ breaks balance.
    all of Latin America).
 2. **Save analyser** — measure (1) before going further.
 3. **Nitrate crossroads** (§2) with the expanded War of the Pacific.
-4. Period content, starting with 1836–1850 — 1836–1850 **implemented (0.11.0)**.
+4. Period content, starting with 1836–1850 — 1836–1850 **implemented (0.11.0)**, 1848–1878 **implemented (0.12.0)**.
 5. Mapuche nation and frontier rework — see `patagonia.md` §8.
 
 ---

@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.12.0 — Chile 1848–1878
+
+New events (`events/CDS_Chile1848.txt`, IDs 7711600–7711650). Descriptions
+carry the historical dates, people and figures.
+
+- **Wheat cycle:** California and Australia (1848–57) — sell everything or
+  build mills; the bust hits harder if the money was spent.
+- **Lota coal** (Cousiño, 1852): concession, optionally a naval coaling station.
+- **Copper of the world** (Tamaya, Guayacán): export ore or smelt at home.
+- **Santiago–Valparaíso railway** (Meiggs, 1863): railway level in both provinces.
+- **Revolution of 1851** (Sociedad de la Igualdad, Loncomilla): militancy in
+  La Serena and Concepción, worse after the Portalian hard line; crush it
+  (Decade of Montt) or concede.
+- **Question of the Sacristan** (1856): Church or state; Liberal-Conservative Fusion.
+- **Revolution of 1859** (Pedro León Gallo, Los Loros, Cerro Grande): repress
+  or negotiate; Ngulumapu may raid the frontier as in 1859.
+- **War with Spain:** join Peru (alliance and war), Papudo and the
+  *Covadonga*, Abtao, bombardment of Valparaíso and its naval lesson.
+- **Banking panic of 1878:** inconvertibility (papeleros) or gold (oreros).
+- 1836–1850 descriptions expanded: Freire's expedition, Cerro Barón,
+  Paucarpata, Casma, the *Ancud* and *Phaéton* dates, Philippi and the 1845
+  law, Godoy and Tres Puntas.
+
 ## 0.11.0 — Chile 1836–1850
 
 New events and decisions (`events/CDS_Chile1836.txt`, IDs 7711500–7711530):
