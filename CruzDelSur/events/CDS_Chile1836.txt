@@ -1,0 +1,276 @@
+# Cruz del Sur - Chile 1836-1850: consolidation
+# Design: docs/design/chile.md section 3.1
+
+# Quillota mutiny and the death of Portales (June 1837)
+country_event = {
+    id = 7711500
+    title = "CDS_QUILLOTA_TITLE"
+    desc = "CDS_QUILLOTA_DESC"
+    picture = "Assassination"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = fight_the_PBC
+        war_with = PBC
+        NOT = { year = 1840 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_QUILLOTA_A"
+        prestige = 2
+        add_country_modifier = { name = cds_portales_martyr duration = 730 }
+        any_pop = { dominant_issue = { factor = 0.05 value = jingoism } }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_QUILLOTA_B"
+        set_country_flag = cds_portalian_hardline
+        add_country_modifier = { name = cds_portalian_order duration = 3650 }
+        ai_chance = { factor = 30 }
+    }
+}
+
+# Restoration army in Lima (1838)
+country_event = {
+    id = 7711501
+    title = "CDS_RESTORATION_LIMA_TITLE"
+    desc = "CDS_RESTORATION_LIMA_DESC"
+    picture = "chile_peru_bolivia_treaty"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        war_with = PBC
+        controls = 2295
+    }
+    mean_time_to_happen = { months = 1 }
+
+    option = {
+        name = "CDS_RESTORATION_LIMA_A"
+        prestige = 3
+        relation = { who = PEU value = 50 }
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Yungay (20 January 1839)
+country_event = {
+    id = 7711502
+    title = "CDS_YUNGAY_TITLE"
+    desc = "CDS_YUNGAY_DESC"
+    picture = "battle_pavon"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        war_with = PBC
+        controls = 2298
+    }
+    mean_time_to_happen = { months = 1 }
+
+    option = {
+        name = "CDS_YUNGAY_A"
+        prestige = 10
+        set_country_flag = cds_bulnes_hero
+        add_country_modifier = { name = cds_yungay duration = 1825 }
+        define_general = {
+            name = "Manuel Bulnes"
+            personality = resolute
+            background = natural_born_leader
+        }
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Victory over the Confederation
+country_event = {
+    id = 7711503
+    title = "CDS_CONFED_VICTORY_TITLE"
+    desc = "CDS_CONFED_VICTORY_DESC"
+    picture = "chile_peru_bolivia_treaty"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = fight_the_PBC
+        war = no
+        NOT = { exists = PBC }
+        NOT = { year = 1850 }
+    }
+    mean_time_to_happen = { months = 2 }
+
+    option = {
+        name = "CDS_CONFED_VICTORY_A"
+        prestige = 10
+        add_country_modifier = { name = cds_pacific_hegemony duration = 3650 }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_CONFED_VICTORY_B"
+        prestige = 5
+        random_country = { limit = { tag = PEU exists = yes } relation = { who = CHL value = 100 } }
+        random_country = { limit = { tag = BOL exists = yes } relation = { who = CHL value = 100 } }
+        random_country = { limit = { tag = ECU exists = yes } relation = { who = CHL value = 75 } }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# The schooner Ancud and the Strait of Magellan (1843)
+country_event = {
+    id = 7711510
+    title = "CDS_ANCUD_TITLE"
+    desc = "CDS_ANCUD_DESC"
+    picture = "crimean_war_ships"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1843
+        NOT = { year = 1850 }
+        war = no
+        2334 = { empty = yes }
+    }
+    mean_time_to_happen = { months = 3 }
+
+    option = {
+        name = "CDS_ANCUD_A"
+        treasury = -1500
+        prestige = 3
+        change_variable = { which = cds_pat_claim value = 2 }
+        set_country_flag = cds_strait_taken
+        2334 = { secede_province = CHL }
+        ai_chance = { factor = 90 }
+    }
+    option = {
+        name = "CDS_ANCUD_B"
+        set_country_flag = cds_strait_ignored
+        ai_chance = { factor = 10 }
+    }
+}
+
+# The French Phaeton reaches the Strait
+country_event = {
+    id = 7711511
+    title = "CDS_PHAETON_TITLE"
+    desc = "CDS_PHAETON_DESC"
+    picture = "crimean_war_ships"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_strait_ignored
+        2334 = { empty = yes }
+        war = no
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_PHAETON_A"
+        treasury = -3000
+        change_variable = { which = cds_pat_claim value = 1 }
+        2334 = { secede_province = CHL }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_PHAETON_B"
+        prestige = -3
+        change_variable = { which = cds_pat_claim value = -1 }
+        ai_chance = { factor = 30 }
+    }
+}
+
+# Law of selective colonisation (1845): where to settle
+country_event = {
+    id = 7711520
+    title = "CDS_GERMAN_COLONISTS_TITLE"
+    desc = "CDS_GERMAN_COLONISTS_DESC"
+    picture = "croatian_settlement"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_GERMAN_COLONISTS_A"
+        2328 = { add_province_modifier = { name = cds_german_colonists duration = 9125 } }
+        ai_chance = { factor = 40 }
+    }
+    option = {
+        name = "CDS_GERMAN_COLONISTS_B"
+        2332 = { add_province_modifier = { name = cds_german_colonists duration = 9125 } }
+        ai_chance = { factor = 40 }
+    }
+    option = {
+        name = "CDS_GERMAN_COLONISTS_C"
+        treasury = -2000
+        2328 = { add_province_modifier = { name = cds_german_colonists duration = 9125 } }
+        2332 = { add_province_modifier = { name = cds_german_colonists duration = 9125 } }
+        ai_chance = { factor = 20 }
+    }
+}
+
+# Perez Rosales and Llanquihue (1850-53)
+country_event = {
+    id = 7711521
+    title = "CDS_LLANQUIHUE_TITLE"
+    desc = "CDS_LLANQUIHUE_DESC"
+    picture = "croatian_settlement"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_german_colonisation
+        year = 1850
+        owns = 2332
+        war = no
+    }
+    mean_time_to_happen = { months = 24 }
+
+    option = {
+        name = "CDS_LLANQUIHUE_A"
+        treasury = -1500
+        prestige = 2
+        2332 = {
+            remove_province_modifier = cds_german_colonists
+            add_province_modifier = { name = cds_german_colonists duration = 9125 }
+        }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_LLANQUIHUE_B"
+        ai_chance = { factor = 30 }
+    }
+}
+
+# Chanarcillo silver
+country_event = {
+    id = 7711530
+    title = "CDS_CHANARCILLO_TITLE"
+    desc = "CDS_CHANARCILLO_DESC"
+    picture = "chilean_silver_rush"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2322
+        NOT = { year = 1845 }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_CHANARCILLO_A"
+        treasury = 3000
+        ai_chance = { factor = 30 }
+    }
+    option = {
+        name = "CDS_CHANARCILLO_B"
+        2322 = { add_province_modifier = { name = cds_chanarcillo duration = 14600 } }
+        ai_chance = { factor = 50 }
+    }
+    option = {
+        name = "CDS_CHANARCILLO_C"
+        treasury = -500
+        add_country_modifier = { name = cds_mining_school duration = 3650 }
+        ai_chance = { factor = 20 }
+    }
+}

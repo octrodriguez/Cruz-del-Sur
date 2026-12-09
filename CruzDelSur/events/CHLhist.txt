@@ -209,8 +209,8 @@ country_event = {
         picture = "chilean_silver_rush"
 
         trigger = {
-            year = 1880
-            2323 = { owned_by = THIS trade_goods = precious_metal }
+            year = 1875
+            2322 = { owned_by = THIS trade_goods = precious_metal }
         }
 
         fire_only_once = yes
@@ -238,8 +238,7 @@ country_event = {
         option = {
             name = "EVT97081OPTA"
             #2322 = { trade_goods = iron remove_province_modifier = silver_mine }
-            2323 = { trade_goods = iron remove_province_modifier = silver_mine }
-            2329 = { trade_goods = coal }
+            2322 = { trade_goods = iron remove_province_modifier = silver_mine remove_province_modifier = cds_chanarcillo }
         }
 }
 

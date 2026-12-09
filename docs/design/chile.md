@@ -150,7 +150,7 @@ A chain of **historical crossroads** whose consequences are delayed:
 
 ## 3. Period-by-period content
 
-### 3.1 Consolidation (1836–1850)
+### 3.1 Consolidation (1836–1850) — implemented (0.11.0)
 
 - **War of the Confederation, expanded.**
   - *Quillota mutiny*: on 3 Jun 1837 Col. Vidaurre seized Portales while he
@@ -330,7 +330,7 @@ breaks balance.
    all of Latin America).
 2. **Save analyser** — measure (1) before going further.
 3. **Nitrate crossroads** (§2) with the expanded War of the Pacific.
-4. Period content, starting with 1836–1850.
+4. Period content, starting with 1836–1850 — 1836–1850 **implemented (0.11.0)**.
 5. Mapuche nation and frontier rework — see `patagonia.md` §8.
 
 ---

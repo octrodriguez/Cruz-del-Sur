@@ -3015,3 +3015,54 @@ cds_prussian_reform = {
 }
 
 #### CDS_FOMENTO_END
+
+
+
+#### Cruz del Sur - Chile 1836-1850
+cds_portales_martyr = {
+    war_exhaustion = -0.1
+    land_organisation = 0.05
+    global_pop_militancy_modifier = -0.01
+    icon = 3
+}
+
+cds_portalian_order = {
+    global_pop_militancy_modifier = -0.02
+    global_pop_consciousness_modifier = -0.02
+    research_points_modifier = -0.05
+    icon = 3
+}
+
+cds_yungay = {
+    land_organisation = 0.05
+    land_unit_start_experience = 5
+    icon = 3
+}
+
+cds_pacific_hegemony = {
+    prestige = 0.05
+    tax_efficiency = 0.05
+    icon = 3
+}
+
+cds_german_colonists = {
+    immigrant_attract = 0.5
+    local_RGO_output = 0.1
+    icon = 3
+}
+
+cds_colonisation_agency = {
+    global_immigrant_attract = 0.05
+    icon = 3
+}
+
+cds_chanarcillo = {
+    local_RGO_output = 0.25
+    icon = 3
+}
+
+cds_mining_school = {
+    research_points_modifier = 0.05
+    icon = 3
+}
+#### Cruz del Sur - Chile 1836-1850 end

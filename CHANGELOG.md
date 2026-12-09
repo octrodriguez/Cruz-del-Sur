@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.11.0 — Chile 1836–1850
+
+New events and decisions (`events/CDS_Chile1836.txt`, IDs 7711500–7711530):
+
+- **Quillota mutiny** (1837, during the war with the Confederation): make
+  Portales a martyr for the war, or harden the Portalian order for ten years.
+- **Restoration Army in Lima** (on taking Lima) and **Yungay** (on taking
+  Huaraz): prestige, veterans modifier and General Manuel Bulnes.
+- **End of the Confederation:** South Pacific Hegemony, or friendship with
+  Peru, Bolivia and Ecuador.
+- **Strait of Magellan race:** the *Ancud* (1843) founds Fuerte Bulnes cheaply;
+  ignoring it brings the French *Phaéton* — pay a lot to settle or lose
+  Patagonian claim.
+- **Law of selective colonisation** (decision, 1845+): colonists in Valdivia,
+  Osorno/Llanquihue or both; Pérez Rosales follow-up around 1850.
+- **Chañarcillo silver:** treasury windfall, deeper mines (+25 % RGO in
+  Copiapó) or a school of mines.
+- HPMP's *End of the Silver Rush* now targets Copiapó (it pointed at La Serena
+  and turned Temuco into coal) and can fire from 1875.
+
 ## 0.10.0 — Chilean, Peruvian and Bolivian cultures
 
 - HPMP's shared `south_andean` culture is split into `chilean`, `peruvian`

@@ -1,0 +1,24 @@
+# Cruz del Sur - Chile 1836-1850
+political_decisions = {
+
+    cds_german_colonisation = {
+        picture = new_life
+        potential = {
+            tag = CHL
+            year = 1845
+            owns = 2328
+            NOT = { has_country_flag = cds_german_colonisation }
+        }
+        allow = {
+            war = no
+            money = 3000
+        }
+        effect = {
+            treasury = -2000
+            set_country_flag = cds_german_colonisation
+            add_country_modifier = { name = cds_colonisation_agency duration = 7300 }
+            country_event = 7711520
+        }
+        ai_will_do = { factor = 1 }
+    }
+}
