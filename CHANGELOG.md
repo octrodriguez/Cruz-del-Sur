@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.13.0 — War of the Pacific, nitrates and the Chincha crisis
+
+**Chincha Islands War** (`events/CDS_Chincha.txt`, 7711660–7711663, plus
+patches to HPMP's Talambo events 97150–97152):
+- Spain decides in 1862 whether to send the **Pacific Scientific Commission**.
+  Only then can the Talambo incident happen (HPMP required Spain to be a Great
+  Power with a monarchy, so it almost never fired).
+- After a Peruvian refusal Spain may **occupy the Chincha Islands**. Peru then
+  pays the indemnity (Vivanco–Pareja, with Prado's revolution later able to
+  restart the war) or fights.
+- Alternatives by relations: at 150+ Peru apologises, Spain accepts and the AI
+  never picks war; a stronger Peru also makes Spain hesitate.
+
+**Chile 1879–1891** (`events/CDS_Chile1879.txt`, 7711700–7711760):
+- Prelude: Peru–Bolivia **secret treaty** (1873); Bolivia's **ten-cent tax**
+  (or respecting the 1874 treaty); the CSFA auction — occupy Antofagasta or
+  seek arbitration. HPMP's war event 97082 now starts from this crisis
+  (fallback in 1884).
+- Naval war: **Iquique** (Prat; Grau's chivalry for Peru), **Angamos** (faster
+  with the naval lesson of 1866 or the Lota coaling station).
+- Land war: **Topáter** (Abaroa), **Tarapacá**, **Tacna and Arica**
+  (Bolognesi) with Bolivia's option of a separate peace, **Lima**
+  (Chorrillos, Miraflores) and Peru's **La Breña** resistance under Cáceres.
+- Nitrate era: decision **Nitrate Export Duty** (low/moderate/high, every five
+  years), **John Thomas North**, and the **crossroads** on nitrate rents
+  (Balmaceda's programme, oligarchic republic, or a middle way).
+- **Civil War of 1891** as the consequence: Congress (Parliamentary Republic
+  until 1925) or the president; the oligarchic path avoids it but leaves the
+  country nitrate-dependent.
+- **Laic laws** (1883–84) and a historical text for the Easter Island decision
+  (Policarpo Toro, 9 Sep 1888).
+
 ## 0.12.0 — Chile 1848–1878
 
 New events (`events/CDS_Chile1848.txt`, IDs 7711600–7711650). Descriptions

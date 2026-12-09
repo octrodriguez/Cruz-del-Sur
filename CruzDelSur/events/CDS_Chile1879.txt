@@ -1,0 +1,567 @@
+# Cruz del Sur - Chile 1879-1891: War of the Pacific and the nitrate era
+# Design: docs/design/chile.md sections 2 and 3.3
+# The war itself starts with HPMP's event 97082 (CHLhist.txt).
+
+# ---------------------------------------------------------------- prelude
+
+# Peru: the secret treaty with Bolivia (6 February 1873)
+country_event = {
+    id = 7711700
+    title = "CDS_SECRET_TREATY_TITLE"
+    desc = "CDS_SECRET_TREATY_DESC"
+    picture = "chile_peru_bolivia_treaty"
+
+    fire_only_once = yes
+    trigger = {
+        tag = PEU
+        year = 1873
+        NOT = { year = 1879 }
+        war = no
+        BOL = { exists = yes war = no }
+        CHL = { exists = yes }
+        NOT = { alliance_with = BOL }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_SECRET_TREATY_A"
+        set_country_flag = cds_secret_treaty
+        create_alliance = BOL
+        relation = { who = BOL value = 50 }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_SECRET_TREATY_B"
+        ai_chance = {
+            factor = 30
+            modifier = { factor = 3 relation = { who = CHL value = 150 } }
+        }
+    }
+}
+
+# Bolivia: the ten-cent tax (February 1878)
+country_event = {
+    id = 7711701
+    title = "CDS_TEN_CENTS_TITLE"
+    desc = "CDS_TEN_CENTS_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        owns = 2305
+        NOT = { tag = CHL }
+        year = 1878
+        NOT = { year = 1885 }
+        war = no
+        CHL = { exists = yes war = no }
+        NOT = { has_global_flag = war_of_the_pacific }
+    }
+    mean_time_to_happen = { months = 4 }
+
+    option = {
+        name = "CDS_TEN_CENTS_A"
+        treasury = 1500
+        CHL = { country_event = 7711702 }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_TEN_CENTS_B"
+        relation = { who = CHL value = 50 }
+        CHL = { set_country_flag = cds_treaty_respected }
+        ai_chance = {
+            factor = 30
+            modifier = { factor = 5 relation = { who = CHL value = 150 } }
+            modifier = { factor = 2 CHL = { military_score = THIS } }
+        }
+    }
+}
+
+# Chile: the CSFA is seized and auctioned (14 February 1879)
+country_event = {
+    id = 7711702
+    title = "CDS_CSFA_TITLE"
+    desc = "CDS_CSFA_DESC"
+    picture = "sinking_of_the_esmeralda"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_CSFA_A"
+        set_country_flag = cds_ten_cents_crisis
+        any_pop = { dominant_issue = { factor = 0.05 value = jingoism } }
+        ai_chance = {
+            factor = 80
+            modifier = { factor = 0.2 relation = { who = FROM value = 150 } }
+        }
+    }
+    option = {
+        name = "CDS_CSFA_B"
+        prestige = -3
+        set_country_flag = cds_arbitration_sought
+        relation = { who = FROM value = 50 }
+        ai_chance = { factor = 20 }
+    }
+}
+
+# ------------------------------------------------------------ naval war
+
+# Iquique (21 May 1879)
+country_event = {
+    id = 7711710
+    title = "CDS_IQUIQUE_TITLE"
+    desc = "CDS_IQUIQUE_DESC"
+    picture = "sinking_of_the_esmeralda"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_global_flag = war_of_the_pacific
+        war_with = PEU
+    }
+    mean_time_to_happen = { months = 2 }
+
+    immediate = { PEU = { country_event = 7711711 } }
+
+    option = {
+        name = "CDS_IQUIQUE_A"
+        prestige = 5
+        set_country_flag = cds_iquique_done
+        add_country_modifier = { name = cds_spirit_of_prat duration = 1825 }
+        any_pop = { dominant_issue = { factor = 0.1 value = jingoism } }
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Peru: the Knight of the Seas
+country_event = {
+    id = 7711711
+    title = "CDS_GRAU_TITLE"
+    desc = "CDS_GRAU_DESC"
+    picture = "sinking_of_the_esmeralda"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_GRAU_A"
+        prestige = 3
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Angamos (8 October 1879)
+country_event = {
+    id = 7711712
+    title = "CDS_ANGAMOS_TITLE"
+    desc = "CDS_ANGAMOS_DESC"
+    picture = "ironclad_warship"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_iquique_done
+        war_with = PEU
+    }
+    mean_time_to_happen = {
+        months = 5
+        modifier = { factor = 0.6 has_country_modifier = cds_naval_lesson }
+        modifier = { factor = 0.8 has_country_modifier = cds_coaling_station }
+    }
+
+    immediate = { PEU = { country_event = 7711713 } }
+
+    option = {
+        name = "CDS_ANGAMOS_A"
+        prestige = 5
+        set_country_flag = cds_sea_control
+        add_country_modifier = { name = cds_sea_control duration = 1460 }
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Peru: the death of Grau
+country_event = {
+    id = 7711713
+    title = "CDS_GRAU_DEATH_TITLE"
+    desc = "CDS_GRAU_DEATH_DESC"
+    picture = "sinking_of_the_esmeralda"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_GRAU_DEATH_A"
+        prestige = -3
+        any_pop = { dominant_issue = { factor = 0.1 value = jingoism } }
+        ai_chance = { factor = 100 }
+    }
+}
+
+# ------------------------------------------------------------- land war
+
+# Bolivia: Topater (23 March 1879)
+country_event = {
+    id = 7711715
+    title = "CDS_TOPATER_TITLE"
+    desc = "CDS_TOPATER_DESC"
+    picture = "battle_pavon"
+
+    fire_only_once = yes
+    trigger = {
+        tag = BOL
+        war_with = CHL
+        2309 = { controlled_by = CHL }
+    }
+    mean_time_to_happen = { months = 1 }
+
+    option = {
+        name = "CDS_TOPATER_A"
+        prestige = 2
+        any_pop = { dominant_issue = { factor = 0.05 value = jingoism } }
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Tarapaca campaign (November 1879)
+country_event = {
+    id = 7711720
+    title = "CDS_TARAPACA_TITLE"
+    desc = "CDS_TARAPACA_DESC"
+    picture = "battle_pavon"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_global_flag = war_of_the_pacific
+        war_with = PEU
+        controls = 2307
+    }
+    mean_time_to_happen = { months = 1 }
+
+    option = {
+        name = "CDS_TARAPACA_A"
+        prestige = 3
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Tacna and Arica (May-June 1880)
+country_event = {
+    id = 7711721
+    title = "CDS_ARICA_TITLE"
+    desc = "CDS_ARICA_DESC"
+    picture = "battle_pavon"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_global_flag = war_of_the_pacific
+        war_with = PEU
+        controls = 2578
+        controls = 2308
+    }
+    mean_time_to_happen = { months = 1 }
+
+    immediate = {
+        random_country = {
+            limit = { tag = BOL war_with = CHL }
+            country_event = 7711722
+        }
+    }
+
+    option = {
+        name = "CDS_ARICA_A"
+        prestige = 3
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Bolivia leaves the war?
+country_event = {
+    id = 7711722
+    title = "CDS_BOLIVIA_WITHDRAWS_TITLE"
+    desc = "CDS_BOLIVIA_WITHDRAWS_DESC"
+    picture = "chile_peru_bolivia_treaty"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_BOLIVIA_WITHDRAWS_A"
+        prestige = -5
+        any_owned = {
+            limit = { OR = { province_id = 2305 province_id = 2309 } }
+            secede_province = CHL
+        }
+        end_war = CHL
+        ai_chance = {
+            factor = 60
+            modifier = { factor = 0.3 CHL = { NOT = { military_score = THIS } } }
+        }
+    }
+    option = {
+        name = "CDS_BOLIVIA_WITHDRAWS_B"
+        any_pop = { limit = { is_primary_culture = yes } militancy = 1 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# Chorrillos, Miraflores and Lima (January 1881)
+country_event = {
+    id = 7711723
+    title = "CDS_LIMA_TITLE"
+    desc = "CDS_LIMA_DESC"
+    picture = "battle_pavon"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_global_flag = war_of_the_pacific
+        war_with = PEU
+        controls = 2295
+    }
+    mean_time_to_happen = { months = 1 }
+
+    immediate = { PEU = { country_event = 7711724 } }
+
+    option = {
+        name = "CDS_LIMA_A"
+        prestige = 5
+        add_country_modifier = { name = cds_occupation_of_peru duration = 1095 }
+        ai_chance = { factor = 100 }
+    }
+}
+
+# Peru: the campaign of La Brena
+country_event = {
+    id = 7711724
+    title = "CDS_BRENA_TITLE"
+    desc = "CDS_BRENA_DESC"
+    picture = "ambush_army"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_BRENA_A"
+        add_country_modifier = { name = cds_brena_resistance duration = 1095 }
+        define_general = {
+            name = "Andres Avelino Caceres"
+            personality = relentless
+            background = nationalist
+        }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_BRENA_B"
+        prestige = -5
+        any_pop = { limit = { is_primary_culture = yes } militancy = 2 }
+        ai_chance = { factor = 30 }
+    }
+}
+
+# ------------------------------------------------------------ nitrate era
+
+# Nitrate export duty (fired by decision cds_nitrate_policy)
+country_event = {
+    id = 7711730
+    title = "CDS_NITRATE_DUTY_TITLE"
+    desc = "CDS_NITRATE_DUTY_DESC"
+    picture = "chilean_silver_rush"
+
+    is_triggered_only = yes
+
+    immediate = {
+        remove_country_modifier = cds_nitrate_duty_low
+        remove_country_modifier = cds_nitrate_duty_medium
+        remove_country_modifier = cds_nitrate_duty_high
+        add_country_modifier = { name = cds_nitrate_cooldown duration = 1825 }
+    }
+
+    option = {
+        name = "CDS_NITRATE_DUTY_A"
+        add_country_modifier = { name = cds_nitrate_duty_low duration = -1 }
+        ai_chance = { factor = 25 }
+    }
+    option = {
+        name = "CDS_NITRATE_DUTY_B"
+        add_country_modifier = { name = cds_nitrate_duty_medium duration = -1 }
+        ai_chance = { factor = 50 }
+    }
+    option = {
+        name = "CDS_NITRATE_DUTY_C"
+        add_country_modifier = { name = cds_nitrate_duty_high duration = -1 }
+        random_country = { limit = { tag = ENG exists = yes } relation = { who = CHL value = -25 } }
+        ai_chance = { factor = 25 }
+    }
+}
+
+# John Thomas North, the Nitrate King (1886-1890)
+country_event = {
+    id = 7711731
+    title = "CDS_NORTH_TITLE"
+    desc = "CDS_NORTH_DESC"
+    picture = "chilean_silver_rush"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2307
+        year = 1886
+        NOT = { year = 1892 }
+        war = no
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_NORTH_A"
+        treasury = 1000
+        set_country_flag = cds_north_monopoly
+        random_country = { limit = { tag = ENG exists = yes } relation = { who = CHL value = 50 } }
+        ai_chance = { factor = 50 }
+    }
+    option = {
+        name = "CDS_NORTH_B"
+        set_country_flag = cds_broke_north
+        random_country = { limit = { tag = ENG exists = yes } relation = { who = CHL value = -50 } }
+        ai_chance = { factor = 50 }
+    }
+}
+
+# Crossroads: what to do with the nitrate rents (1886-1888)
+country_event = {
+    id = 7711740
+    title = "CDS_NITRATE_ROAD_TITLE"
+    desc = "CDS_NITRATE_ROAD_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1886
+        NOT = { year = 1895 }
+        war = no
+        OR = { owns = 2307 owns = 2305 }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_NITRATE_ROAD_A"
+        treasury = -3000
+        set_country_flag = cds_development_state
+        add_country_modifier = { name = cds_balmaceda_program duration = 5475 }
+        ai_chance = { factor = 35 }
+    }
+    option = {
+        name = "CDS_NITRATE_ROAD_B"
+        set_country_flag = cds_laissez_faire
+        add_country_modifier = { name = cds_oligarchic_republic duration = 5475 }
+        ai_chance = { factor = 35 }
+    }
+    option = {
+        name = "CDS_NITRATE_ROAD_C"
+        treasury = -1000
+        set_country_flag = cds_mixed_model
+        add_country_modifier = { name = cds_moderate_program duration = 5475 }
+        ai_chance = { factor = 30 }
+    }
+}
+
+# Civil War of 1891
+country_event = {
+    id = 7711750
+    title = "CDS_CIVIL_WAR_1891_TITLE"
+    desc = "CDS_CIVIL_WAR_1891_DESC"
+    picture = "demonstration"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1890
+        NOT = { year = 1896 }
+        war = no
+        OR = {
+            has_country_flag = cds_development_state
+            has_country_flag = cds_broke_north
+            has_country_flag = cds_mixed_model
+        }
+    }
+    mean_time_to_happen = {
+        months = 9
+        modifier = { factor = 0.5 has_country_flag = cds_broke_north }
+        modifier = { factor = 3 NOT = { has_country_flag = cds_development_state } }
+    }
+
+    immediate = {
+        treasury = -3000
+        any_pop = { militancy = 2 }
+    }
+
+    option = {
+        name = "CDS_CIVIL_WAR_1891_A"
+        set_country_flag = cds_parliamentary_republic
+        remove_country_modifier = cds_balmaceda_program
+        add_country_modifier = { name = cds_parliamentary_republic duration = 12410 }
+        upper_house = { ideology = conservative value = 0.1 }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_CIVIL_WAR_1891_B"
+        set_country_flag = cds_strong_presidency
+        add_country_modifier = { name = cds_strong_presidency duration = 12410 }
+        add_country_modifier = { name = cds_navy_purged duration = 1825 }
+        upper_house = { ideology = liberal value = 0.05 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# Oligarchic calm: no civil war, but nitrate dependence
+country_event = {
+    id = 7711751
+    title = "CDS_OLIGARCHIC_CALM_TITLE"
+    desc = "CDS_OLIGARCHIC_CALM_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_laissez_faire
+        NOT = { has_country_flag = cds_broke_north }
+        year = 1891
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_OLIGARCHIC_CALM_A"
+        set_country_flag = cds_nitrate_dependent
+        set_country_flag = cds_parliamentary_republic
+        ai_chance = { factor = 100 }
+    }
+}
+
+# ------------------------------------------------------------- reforms
+
+# Laic laws (1883-1884)
+country_event = {
+    id = 7711760
+    title = "CDS_LAIC_LAWS_TITLE"
+    desc = "CDS_LAIC_LAWS_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1883
+        NOT = { year = 1890 }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_LAIC_LAWS_A"
+        upper_house = { ideology = liberal value = 0.1 }
+        any_pop = { limit = { type = clergymen } militancy = 3 }
+        any_pop = { consciousness = 1 }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_LAIC_LAWS_B"
+        upper_house = { ideology = conservative value = 0.05 }
+        ai_chance = { factor = 40 }
+    }
+}

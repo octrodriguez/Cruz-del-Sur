@@ -268,11 +268,16 @@ country_event = {
                 owned_by = THIS
             }
         }
+        # CDS: the ten-cent crisis (CDS_Chile1879) or a later fallback
         OR = {
-            year = 1878
+            has_country_flag = cds_ten_cents_crisis
+            year = 1884
             AND = {
+                year = 1878
                 invention = ironclads
                 nationalism_n_imperialism = 1
+                NOT = { has_country_flag = cds_treaty_respected }
+                NOT = { has_country_flag = cds_arbitration_sought }
             }
         }
     }
@@ -281,6 +286,7 @@ country_event = {
 
     mean_time_to_happen = {
         months = 12
+        modifier = { factor = 0.05 has_country_flag = cds_ten_cents_crisis }
     }
 
     immediate = { set_global_flag = war_of_the_pacific }

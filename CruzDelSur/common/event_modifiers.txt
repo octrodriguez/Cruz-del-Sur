@@ -3136,3 +3136,89 @@ cds_paper_money = {
     icon = 3
 }
 #### Cruz del Sur - Chile 1848-1878 end
+
+#### Cruz del Sur - Chile 1879-1891
+cds_spirit_of_prat = {
+    land_organisation = 0.05
+    naval_organisation = 0.05
+    global_pop_militancy_modifier = -0.02
+    icon = 3
+}
+
+cds_sea_control = {
+    naval_organisation = 0.1
+    supply_consumption = -0.1
+    icon = 3
+}
+
+cds_occupation_of_peru = {
+    war_exhaustion = 0.05
+    supply_consumption = 0.1
+    icon = 3
+}
+
+cds_brena_resistance = {
+    land_organisation = 0.1
+    mobilisation_size = 0.02
+    icon = 3
+}
+
+cds_nitrate_cooldown = {
+    icon = 3
+}
+
+cds_nitrate_duty_low = {
+    mine_rgo_eff = 0.15
+    tax_efficiency = -0.03
+    icon = 3
+}
+
+cds_nitrate_duty_medium = {
+    mine_rgo_eff = 0.05
+    tax_efficiency = 0.03
+    icon = 3
+}
+
+cds_nitrate_duty_high = {
+    mine_rgo_eff = -0.1
+    tax_efficiency = 0.08
+    icon = 3
+}
+
+cds_balmaceda_program = {
+    research_points_modifier = 0.1
+    factory_throughput = 0.05
+    education_efficiency_modifier = 0.1
+    icon = 3
+}
+
+cds_oligarchic_republic = {
+    global_pop_militancy_modifier = -0.01
+    tax_efficiency = -0.03
+    icon = 3
+}
+
+cds_moderate_program = {
+    research_points_modifier = 0.05
+    factory_throughput = 0.02
+    icon = 3
+}
+
+cds_parliamentary_republic = {
+    administrative_efficiency = -0.05
+    ruling_party_support = -0.05
+    global_pop_militancy_modifier = -0.01
+    icon = 3
+}
+
+cds_strong_presidency = {
+    administrative_efficiency = 0.05
+    global_pop_militancy_modifier = 0.01
+    icon = 3
+}
+
+cds_navy_purged = {
+    naval_organisation = -0.1
+    icon = 3
+}
+#### Cruz del Sur - Chile 1879-1891 end

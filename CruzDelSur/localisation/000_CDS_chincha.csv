@@ -1,0 +1,13 @@
+CDS_PACIFIC_COMMISSION_TITLE;The Pacific Scientific Commission;;;;;;;;;;;;;
+CDS_PACIFIC_COMMISSION_DESC;Naturalists propose a scientific expedition to the Pacific coast of America, escorted by a naval squadron. In 1862 Spain sent exactly that, under Admiral Luis Hernández Pinzón. Madrid had still not recognised the independence of Peru, and old debts from the colonial era remained unpaid. A squadron showing the flag off Callao could serve science, or something more.;;;;;;;;;;;;;
+CDS_PACIFIC_COMMISSION_A;Send the squadron and the scientists.;;;;;;;;;;;;;
+CDS_PACIFIC_COMMISSION_B;America is no longer our business.;;;;;;;;;;;;;
+CDS_CHINCHA_OPTION;Occupy the Chincha Islands and demand an indemnity.;;;;;;;;;;;;;
+CDS_CHINCHAS_SEIZED_TITLE;The Chincha Islands Seized;;;;;;;;;;;;;
+CDS_CHINCHAS_SEIZED_DESC;On 14 April 1864 the Spanish squadron occupied the Chincha Islands, whose guano pays for most of our state. The envoy Eusebio de Salazar y Mazaredo arrived as 'Royal Commissary', a colonial title, and Spain demands an indemnity. Historically President Pezet accepted the Vivanco-Pareja treaty on 27 January 1865 and paid three million pesos. The humiliation sparked a revolution led by Mariano Ignacio Prado, and Peru declared war on 14 January 1866.;;;;;;;;;;;;;
+CDS_CHINCHAS_SEIZED_A;Pay and recover the islands.;;;;;;;;;;;;;
+CDS_CHINCHAS_SEIZED_B;Never! War with Spain.;;;;;;;;;;;;;
+CDS_PRADO_TITLE;Prado's Revolution;;;;;;;;;;;;;
+CDS_PRADO_DESC;The Vivanco-Pareja treaty is seen as a national humiliation. Colonel Mariano Ignacio Prado has risen in Arequipa, and the crowds demand war with Spain and alliance with Chile, which is already at odds with the Spanish squadron.;;;;;;;;;;;;;
+CDS_PRADO_A;Prado takes power. War with Spain!;;;;;;;;;;;;;
+CDS_PRADO_B;Keep the treaty and the peace.;;;;;;;;;;;;;

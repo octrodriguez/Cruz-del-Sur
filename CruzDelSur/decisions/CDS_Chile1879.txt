@@ -1,0 +1,23 @@
+# Cruz del Sur - Chile 1879-1891
+political_decisions = {
+
+    cds_nitrate_policy = {
+        picture = new_life
+        potential = {
+            tag = CHL
+            year = 1880
+            OR = { owns = 2307 owns = 2305 }
+            NOT = { has_country_modifier = cds_nitrate_cooldown }
+        }
+        allow = {
+            war = no
+        }
+        effect = {
+            country_event = 7711730
+        }
+        ai_will_do = {
+            factor = 1
+            modifier = { factor = 0 has_country_modifier = cds_nitrate_duty_medium }
+        }
+    }
+}

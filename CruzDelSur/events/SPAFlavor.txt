@@ -3390,34 +3390,8 @@ country_event = {
         NOT = { has_global_flag = talambo_incident_happened }
         capital_scope = { continent = south_america }
         is_disarmed = no
-        SPA = {
-            OR = {
-                exists = no
-                AND = {
-                    war = no
-                    is_greater_power = yes
-                    OR = {
-                        government = absolute_monarchy
-                        government = prussian_constitutionalism
-                        government = hms_government
-                    }
-                }
-            }
-        }
-        SPC = {
-            OR = {
-                exists = no
-                AND = {
-                    war = no
-                    is_greater_power = yes
-                    OR = {
-                        government = absolute_monarchy
-                        government = prussian_constitutionalism
-                        government = hms_government
-                    }
-                }
-            }
-        }
+        # CDS: Spanish squadron in the Pacific (CDS_Chincha 7711660)
+        has_global_flag = cds_pacific_squadron
     }
 
     mean_time_to_happen = {
@@ -3446,6 +3420,8 @@ country_event = {
         }
         ai_chance = {
             factor = 5
+            modifier = { factor = 20 relation = { who = SPA value = 150 } }
+            modifier = { factor = 20 relation = { who = SPC value = 150 } }
         }
     }
 
@@ -3471,6 +3447,8 @@ country_event = {
         }
         ai_chance = {
             factor = 95
+            modifier = { factor = 0.1 relation = { who = SPA value = 150 } }
+            modifier = { factor = 0.1 relation = { who = SPC value = 150 } }
         }
     }
 }
@@ -3535,6 +3513,7 @@ country_event = {
         }
         ai_chance = {
             factor = 0.05
+            modifier = { factor = 0 relation = { who = FROM value = 150 } }
         }
     }
 }
@@ -3565,6 +3544,7 @@ country_event = {
         }
         ai_chance = {
             factor = 40
+            modifier = { factor = 5 relation = { who = FROM value = 150 } }
             modifier = {
                 factor = 0.1
                 tag = SPC
@@ -3605,7 +3585,36 @@ country_event = {
             type = make_puppet
             months = 30
         }
-        ai_chance = { factor = 60 }
+        ai_chance = {
+            factor = 20
+            modifier = { factor = 0 relation = { who = FROM value = 150 } }
+        }
+    }
+
+    option = {
+        name = "CDS_CHINCHA_OPTION"
+        set_country_flag = cds_chincha_aggressor
+        prestige = 5
+        FROM = { set_country_flag = resisting_spanish_rule country_event = 7711662 }
+        any_country = {
+            limit = {
+                OR = {
+                    primary_culture = north_andean
+                    primary_culture = chilean
+                    primary_culture = peruvian
+                    primary_culture = bolivian
+                    primary_culture = platinean
+                }
+            }
+            set_country_flag = resisting_spanish_rule
+            relation = { who = THIS value = -50 }
+        }
+        ai_chance = {
+            factor = 60
+            modifier = { factor = 0 relation = { who = FROM value = 150 } }
+            modifier = { factor = 0.3 FROM = { military_score = THIS } }
+            modifier = { factor = 0 war = yes }
+        }
     }
 }
 

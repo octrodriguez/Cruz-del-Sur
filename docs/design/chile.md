@@ -196,7 +196,10 @@ A chain of **historical crossroads** whose consequences are delayed:
   consciousness) or negotiate (reforms, Radical party unlocked earlier).
 - **Church and state.** Question of the Sacristan (1856–57) → Conservative party
   (1857) and Liberal-Conservative fusion, which broke in 1873.
-- **War with Spain (1865–66).** War declared 24 Sep 1865; *Esmeralda* captured
+- **War with Spain (1865–66)** — Spanish motive added in 0.13.0: the Pacific
+  Scientific Commission (1862) enables HPMP's Talambo chain; Spain may seize
+  the Chincha Islands; Peru pays (Vivanco–Pareja, then Prado's revolution) or
+  fights. Relations of 150+ steer both AIs towards a peaceful settlement. War declared 24 Sep 1865; *Esmeralda* captured
   *Covadonga* at Papudo (26 Nov 1865); combined Chilean-Peruvian fleet at Abtao;
   **Valparaíso bombarded 31 Mar 1866** (~33 ships sunk, warehouses burned).
   Province economic damage, alliance with Peru, CB vs Spain. Lesson-learned
@@ -207,7 +210,7 @@ A chain of **historical crossroads** whose consequences are delayed:
   that seeds the "oreros vs papeleros" debate (convertibility restored 1895,
   abandoned again 1898–1925).
 
-### 3.3 War of the Pacific and nitrates (1879–1891)
+### 3.3 War of the Pacific and nitrates (1879–1891) — implemented (0.13.0); the Prussian reform is covered by the Fomento Körner flavour
 
 - **Phased War of the Pacific.**
   1. *Ten-cent tax* (Feb 1878) breaking the 1874 treaty; seizure and auction of
@@ -330,7 +333,7 @@ breaks balance.
    all of Latin America).
 2. **Save analyser** — measure (1) before going further.
 3. **Nitrate crossroads** (§2) with the expanded War of the Pacific.
-4. Period content, starting with 1836–1850 — 1836–1850 **implemented (0.11.0)**, 1848–1878 **implemented (0.12.0)**.
+4. Period content, starting with 1836–1850 — 1836–1850 **implemented (0.11.0)**, 1848–1878 **implemented (0.12.0)**, 1879–1891 and the nitrate crossroads **implemented (0.13.0)**.
 5. Mapuche nation and frontier rework — see `patagonia.md` §8.
 
 ---

@@ -1,0 +1,125 @@
+# Cruz del Sur - The Chincha Islands War (1862-1866)
+# Spanish motive for HPMP's Talambo chain (SPAFlavor 97150-97152) and the
+# Peruvian side of the crisis. Friendly relations (150+) steer the AI away
+# from war.
+
+# The Pacific Scientific Commission (1862)
+country_event = {
+    id = 7711660
+    title = "CDS_PACIFIC_COMMISSION_TITLE"
+    desc = "CDS_PACIFIC_COMMISSION_DESC"
+    picture = "crimean_war_ships"
+
+    fire_only_once = yes
+    trigger = {
+        OR = { tag = SPA tag = SPC }
+        year = 1862
+        NOT = { year = 1868 }
+        war = no
+        is_vassal = no
+        NOT = { has_global_flag = cds_pacific_squadron }
+        any_country = {
+            owns = 2297
+            capital_scope = { continent = south_america }
+        }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_PACIFIC_COMMISSION_A"
+        set_global_flag = cds_pacific_squadron
+        prestige = 2
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_PACIFIC_COMMISSION_B"
+        ai_chance = { factor = 30 }
+    }
+}
+
+# Peru: the Spanish seize the Chincha Islands (April 1864)
+country_event = {
+    id = 7711662
+    title = "CDS_CHINCHAS_SEIZED_TITLE"
+    desc = "CDS_CHINCHAS_SEIZED_DESC"
+    picture = "crimean_war_ships"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "CDS_CHINCHAS_SEIZED_A"
+        treasury = -4000
+        prestige = -10
+        FROM = { treasury = 4000 }
+        set_country_flag = cds_vivanco_pareja
+        any_pop = { limit = { is_primary_culture = yes } militancy = 3 }
+        ai_chance = {
+            factor = 40
+            modifier = { factor = 2 FROM = { military_score = THIS } }
+        }
+    }
+    option = {
+        name = "CDS_CHINCHAS_SEIZED_B"
+        any_pop = { dominant_issue = { factor = 0.1 value = jingoism } }
+        random_owned = {
+            limit = { owner = { SPA = { has_country_flag = cds_chincha_aggressor } } }
+            owner = {
+                casus_belli = { target = SPA type = humiliate months = 12 }
+                war = { target = SPA attacker_goal = { casus_belli = humiliate } call_ally = yes }
+            }
+        }
+        random_owned = {
+            limit = { owner = { SPC = { has_country_flag = cds_chincha_aggressor } } }
+            owner = {
+                casus_belli = { target = SPC type = humiliate months = 12 }
+                war = { target = SPC attacker_goal = { casus_belli = humiliate } call_ally = yes }
+            }
+        }
+        ai_chance = { factor = 60 }
+    }
+}
+
+# Peru: Prado's revolution against the Vivanco-Pareja treaty (1865)
+country_event = {
+    id = 7711663
+    title = "CDS_PRADO_TITLE"
+    desc = "CDS_PRADO_DESC"
+    picture = "demonstration"
+
+    fire_only_once = yes
+    trigger = {
+        has_country_flag = cds_vivanco_pareja
+        war = no
+        OR = {
+            SPA = { has_country_flag = cds_chincha_aggressor }
+            SPC = { has_country_flag = cds_chincha_aggressor }
+        }
+    }
+    mean_time_to_happen = { months = 10 }
+
+    option = {
+        name = "CDS_PRADO_A"
+        any_pop = { limit = { is_primary_culture = yes } militancy = -3 }
+        random_owned = {
+            limit = { owner = { SPA = { has_country_flag = cds_chincha_aggressor } } }
+            owner = {
+                casus_belli = { target = SPA type = humiliate months = 12 }
+                war = { target = SPA attacker_goal = { casus_belli = humiliate } call_ally = yes }
+            }
+        }
+        random_owned = {
+            limit = { owner = { SPC = { has_country_flag = cds_chincha_aggressor } } }
+            owner = {
+                casus_belli = { target = SPC type = humiliate months = 12 }
+                war = { target = SPC attacker_goal = { casus_belli = humiliate } call_ally = yes }
+            }
+        }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_PRADO_B"
+        prestige = -5
+        any_pop = { limit = { is_primary_culture = yes } militancy = 2 }
+        ai_chance = { factor = 30 }
+    }
+}
