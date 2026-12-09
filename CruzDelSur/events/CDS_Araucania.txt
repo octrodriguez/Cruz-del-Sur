@@ -303,6 +303,8 @@ country_event = {
     option = {
         name = "CDS_INTEGRATED_A"
         add_country_modifier = { name = cds_generous_radicacion duration = 7300 }
+        set_variable = { which = cds_land_tension value = 2 }
+        random_owned = { limit = { owner = { has_country_flag = cds_scorched_earth } } owner = { change_variable = { which = cds_land_tension value = 2 } } }
         random_owned = { limit = { owner = { has_country_flag = cds_scorched_earth } } owner = { add_country_modifier = { name = cds_unresolved_land_question duration = 9125 } } }
         ai_chance = {
             factor = 40
@@ -315,6 +317,8 @@ country_event = {
         2329 = { add_province_modifier = { name = cds_araucania_colonisation duration = 7300 } add_province_modifier = { name = cds_mapuche_reservations duration = 18250 } }
         3324 = { add_province_modifier = { name = cds_araucania_colonisation duration = 7300 } add_province_modifier = { name = cds_mapuche_reservations duration = 18250 } }
         add_country_modifier = { name = cds_unresolved_land_question duration = 18250 }
+        set_variable = { which = cds_land_tension value = 6 }
+        random_owned = { limit = { owner = { has_country_flag = cds_scorched_earth } } owner = { change_variable = { which = cds_land_tension value = 2 } } }
         ai_chance = {
             factor = 60
         }

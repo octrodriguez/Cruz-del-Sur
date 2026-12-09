@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.15.0 — The land question in Araucanía (pass A)
+
+New design document `docs/design/araucania_after_1883.md` (passes A–E).
+
+- Chile gets a **land tension** score, set by the radicación choice (generous
+  titles or reduced reservations, worse after scorched earth). The radicación
+  event now gives the historical totals (3,078 títulos de merced, 475,194 ha,
+  77,751 people, law of 4 Dec 1866).
+- New events (`events/CDS_LandQuestion.txt`, 7713000–7713011): colonists and
+  land auctions, the Parliament of Coz Coz (1907), the Sociedad Caupolicán
+  (1910), Manquilef vs Aburto Panguilef, the 1927 law dividing the
+  communities, the call for an Indigenous Republic (1931–32) and Ránquil
+  (1934).
+- High tension brings recurring land unrest (Mapuche militancy); keeping it
+  low earns a permanent *Peace on the Land*.
+
 ## 0.14.0 — Chile 1891–1936 and the Balmaceda what-if
 
 **What if Balmaceda had won?** (`decisions/CDS_Chile1891.txt`, events

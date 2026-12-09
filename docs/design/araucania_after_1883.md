@@ -1,0 +1,113 @@
+# Araucanía after 1883, other indigenous peoples, what-ifs and Chilean institutions — Design Document
+
+Complements `chile.md` and `patagonia.md`. Before this pass the mod covered the
+Araucanía well up to 1883 (playable Ngulumapu, factions, malones, Tapihue, the
+phased occupation, Orélie-Antoine) but had almost nothing after the
+occupation, no other indigenous peoples and little institutional or
+scientific history of Chile. Every event text states what actually happened,
+so the mod also teaches.
+
+## Roadmap
+
+| Pass | Content | Status |
+|---|---|---|
+| A | The land question in Araucanía, 1883–1936 | **implemented (0.15.0)** |
+| B | Other indigenous peoples: Huilliche, Rapa Nui, Selk'nam, Andean north | planned |
+| C | What-ifs for Araucanía and the indigenous peoples | planned |
+| D | Chilean institutions, science and culture (incl. astronomy and Beauchef) | planned |
+| E | Polish: outcomes in every text, Ngulumapu AI, docs | planned |
+
+## A. The land question (implemented)
+
+Country variable `cds_land_tension` on Chile, seeded by the radicación choice
+of event 7711012 (generous titles 2, reduced reservations 6, +2 after
+scorched earth). Events in `events/CDS_LandQuestion.txt` (7713000–7713011):
+
+- **Colonists and auctions** (1885+): push colonisation (+2) or slow auctions
+  and police frauds (−1).
+- **Parliament of Coz Coz** (18 Jan 1907, near Panguipulli; Capuchin Sigifredo
+  de Frauenhäusl, chronicle by Aurelio Díaz Meza): investigate (−2) or ignore (+1).
+- **Sociedad Caupolicán** (1910): schools and a voice (−1); Melivilu (1924) and
+  Manquilef (1926) as the first Mapuche deputies.
+- **Two roads** (1921–26): Manquilef's integration vs Aburto Panguilef's
+  Federación Araucana (communities, ngillatun).
+- **Law dividing the communities** (1927; Indian Courts 1930): divide (+2,
+  land market) or shelve (−1).
+- **Indigenous Republic** (XI Congreso Araucano, Rangintuleufu, 25 Dec 1931,
+  published Jan 1932): dismiss (+1) or open a dialogue (−1, flag for pass C).
+- **Ránquil** (Jun–Jul 1934, upper Biobío): repress (+3, Mapuche militancy) or
+  buy land (−2). Fires only if tension ≥ 3.
+- **Land unrest** (repeatable, 5-year cooldown) while tension ≥ 6; **Peace on
+  the land** (permanent bonus, removes the unresolved land question) if
+  tension stays ≤ 1 by 1915.
+
+The radicación event now quotes the historical totals: 3,078 títulos de
+merced, 475,194 ha, 77,751 people (1884–1929), under the law of 4 Dec 1866.
+
+## B. Other indigenous peoples (planned)
+
+- **Huilliche of Osorno:** the cost of the German colonisation; **Forrahue**
+  (19 Oct 1912): police evicting Huilliche farmers from land claimed by
+  Atanasio Burgos killed 15.
+- **Rapa Nui:** after the 1888 annexation, the Merlet company (1895) and the
+  Compañía Explotadora de Isla de Pascua of Williamson Balfour (1903–1953); the
+  **rebellion of María Angata** (1914), Bishop Edwards' mediation and the
+  *Temperamento Provisorio* (1917).
+- **Selk'nam and Dawson Island:** Salesian mission San Rafael (1889/1890
+  concession, closed 1911–12); the choice in `patagonia.md` §6.4, framed
+  without heroes.
+- **Andean north:** Aymara and Quechua communities of Tarapacá and Arica under
+  chilenización — needs more research before implementation.
+
+## C. What-ifs (planned)
+
+1. **Wallmapu survives:** Ngulumapu reaches 1890 with the treaty honoured →
+   own modernisation (schools, rifles, titles) → protectorate of Chile or
+   Argentina, or independence.
+2. **Wallmapu united:** Ngulumapu plus the Pampas cacicazgos (Calfucurá's idea
+   on both sides of the Andes) form a common Mapuche state.
+3. **Federal Araucanía:** if the liberals of 1851/1859 negotiate with their
+   Mapuche allies, an autonomy pact instead of occupation.
+4. **Indigenous Republic (1932):** if the Socialist Republic stands and the
+   dialogue was opened, an autonomy statute.
+5. **Angata wins:** Chile annuls the company lease early; Rapa Nui autonomy.
+6. **A real Selk'nam reserve:** protection instead of the mission; costs wool
+   income and conflict with the estancieros.
+
+## D. Chilean institutions, science and culture (planned)
+
+- 1842 Universidad de Chile (Bello) and Escuela Normal de Preceptores
+  (Sarmiento); 1852 abolition of mayorazgos; 1855 Civil Code.
+- **Astronomy:** Gilliss' US Naval Astronomical Expedition on Cerro Santa Lucía
+  (1849–52); the state buys it as the Observatorio Astronómico Nacional
+  (17 Aug 1852, decree of Montt, at Domeyko's suggestion); Ristenpart's
+  modernisation and the move to Lo Espejo (1908–13); in 1927 the observatory
+  passes to the Universidad de Chile under the Facultad de Ciencias Físicas y
+  Matemáticas. Small homage: **Beauchef 850**, the Escuela de Ingeniería
+  building inaugurated on 9 April 1922 (Minerva statue from the Instituto de
+  Ingenieros), and Justicia Espada Acuña, first Chilean woman engineer (1919).
+- Amunátegui decree (1877) and Eloísa Díaz (1886); Claudio Gay; autonomous
+  commune law (1891); first general strike (Tarapacá, 1890); compulsory
+  primary education (1920).
+- Magallanes: Cambiazo mutiny (1851), artillery mutiny (1877), Croatian
+  immigrants, the wool cycle.
+
+## Sources (pass A and research for B–D)
+
+- Memoria Chilena: *Reducciones y radicaciones de comunidades mapuche*;
+  *Tierras vacías*; *Ley de División de Comunidades Indígenas (1927)*;
+  *Matanza y destierro de la población indígena*; *Misiones católicas*;
+  *Astronomía en Chile (1849–2010)*; *Observatorio Astronómico Nacional*.
+- BCN Ley Chile: law of 4 Dec 1866 (*Fundación de poblaciones en el territorio
+  de los indíjenas*).
+- J. Pinto Rodríguez, "El Parlamento de Coz Coz y la marcación de Painemal",
+  *TEFROS* 10 (2012).
+- Revista de Historia Social y de las Mentalidades (USACH) on the 1931 call for
+  a "República de Indios"; *Cuadernos de Historia* (U. de Chile) on Aburto
+  Panguilef and the Corporación Araucana.
+- Wikipedia: *Ranquil massacre*, *Forrahue massacre*, *Angata*,
+  *Williamson-Balfour Company*, *Alexander Balfour*, *National Astronomical
+  Observatory (Chile)*.
+- R. Foerster and S. Montecino, "A 100 años de la rebelión de Angata",
+  *Chungara* 48 (2016).
+- FCFM, Universidad de Chile: history of Beauchef 850.

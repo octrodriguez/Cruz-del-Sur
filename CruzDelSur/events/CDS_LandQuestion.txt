@@ -1,0 +1,279 @@
+# Cruz del Sur - The land question in Araucania (1883-1936)
+# Design: docs/design/patagonia.md section 5.2 and docs/design/araucania_after_1883.md
+# Country variable cds_land_tension (Chile): set by the radicacion choice and
+# moved by the events below. High tension raises Mapuche militancy.
+
+# Colonists and land auctions (1885-1900)
+country_event = {
+    id = 7713000
+    title = "CDS_AUCTIONS_TITLE"
+    desc = "CDS_AUCTIONS_DESC"
+    picture = "occupation_of_araucania"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_araucania_integrated
+        year = 1885
+        NOT = { year = 1905 }
+    }
+    mean_time_to_happen = { months = 18 }
+
+    option = {
+        name = "CDS_AUCTIONS_A"
+        change_variable = { which = cds_land_tension value = 2 }
+        add_country_modifier = { name = cds_colonisation_agency duration = 5475 }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_AUCTIONS_B"
+        change_variable = { which = cds_land_tension value = -1 }
+        treasury = -1000
+        ai_chance = { factor = 40 }
+    }
+}
+
+# The Parliament of Coz Coz (18 January 1907)
+country_event = {
+    id = 7713001
+    title = "CDS_COZCOZ_TITLE"
+    desc = "CDS_COZCOZ_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_araucania_integrated
+        owns = 2328
+        year = 1907
+        NOT = { year = 1912 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_COZCOZ_A"
+        treasury = -1000
+        change_variable = { which = cds_land_tension value = -2 }
+        ai_chance = { factor = 40 }
+    }
+    option = {
+        name = "CDS_COZCOZ_B"
+        change_variable = { which = cds_land_tension value = 1 }
+        ai_chance = { factor = 60 }
+    }
+}
+
+# Sociedad Caupolican Defensora de la Araucania (1910)
+country_event = {
+    id = 7713002
+    title = "CDS_CAUPOLICAN_TITLE"
+    desc = "CDS_CAUPOLICAN_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_araucania_integrated
+        year = 1910
+        NOT = { year = 1920 }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_CAUPOLICAN_A"
+        treasury = -1000
+        set_country_flag = cds_mapuche_politics
+        change_variable = { which = cds_land_tension value = -1 }
+        add_country_modifier = { name = cds_mapuche_schools duration = 9125 }
+        ai_chance = { factor = 50 }
+    }
+    option = {
+        name = "CDS_CAUPOLICAN_B"
+        ai_chance = { factor = 50 }
+    }
+}
+
+# Two roads: Manquilef and Aburto Panguilef (1921-1926)
+country_event = {
+    id = 7713003
+    title = "CDS_TWO_ROADS_TITLE"
+    desc = "CDS_TWO_ROADS_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_araucania_integrated
+        year = 1921
+        NOT = { year = 1930 }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    option = {
+        name = "CDS_TWO_ROADS_A"
+        set_country_flag = cds_integration_road
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_TWO_ROADS_B"
+        set_country_flag = cds_community_road
+        change_variable = { which = cds_land_tension value = -1 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# The law dividing the communities (1927)
+country_event = {
+    id = 7713004
+    title = "CDS_DIVISION_LAW_TITLE"
+    desc = "CDS_DIVISION_LAW_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_araucania_integrated
+        year = 1927
+        NOT = { year = 1933 }
+    }
+    mean_time_to_happen = {
+        months = 9
+        modifier = { factor = 0.5 has_country_flag = cds_integration_road }
+    }
+
+    option = {
+        name = "CDS_DIVISION_LAW_A"
+        set_country_flag = cds_communities_divided
+        change_variable = { which = cds_land_tension value = 2 }
+        add_country_modifier = { name = cds_land_market duration = 7300 }
+        ai_chance = {
+            factor = 60
+            modifier = { factor = 0.3 has_country_flag = cds_community_road }
+        }
+    }
+    option = {
+        name = "CDS_DIVISION_LAW_B"
+        change_variable = { which = cds_land_tension value = -1 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# The call for an Indigenous Republic (December 1931)
+country_event = {
+    id = 7713005
+    title = "CDS_INDIAN_REPUBLIC_TITLE"
+    desc = "CDS_INDIAN_REPUBLIC_DESC"
+    picture = "demonstration"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_araucania_integrated
+        year = 1932
+        NOT = { year = 1936 }
+    }
+    mean_time_to_happen = { months = 4 }
+
+    option = {
+        name = "CDS_INDIAN_REPUBLIC_A"
+        change_variable = { which = cds_land_tension value = 1 }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_INDIAN_REPUBLIC_B"
+        set_country_flag = cds_indian_republic_heard
+        change_variable = { which = cds_land_tension value = -1 }
+        ai_chance = { factor = 30 }
+    }
+}
+
+# Ranquil (June-July 1934)
+country_event = {
+    id = 7713006
+    title = "CDS_RANQUIL_TITLE"
+    desc = "CDS_RANQUIL_DESC"
+    picture = "demonstration"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_araucania_integrated
+        year = 1934
+        NOT = { year = 1937 }
+        check_variable = { which = cds_land_tension value = 3 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_RANQUIL_A"
+        set_country_flag = cds_ranquil_massacre
+        change_variable = { which = cds_land_tension value = 3 }
+        any_owned = { any_pop = { limit = { culture = mapuche } militancy = 3 } }
+        any_pop = { limit = { type = labourers } consciousness = 1 }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_RANQUIL_B"
+        treasury = -2000
+        change_variable = { which = cds_land_tension value = -2 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# Land unrest while tension is high (repeatable, with cooldown)
+country_event = {
+    id = 7713010
+    title = "CDS_LAND_UNREST_TITLE"
+    desc = "CDS_LAND_UNREST_DESC"
+    picture = "demonstration"
+
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_araucania_integrated
+        check_variable = { which = cds_land_tension value = 6 }
+        NOT = { has_country_modifier = cds_land_unrest_cooldown }
+    }
+    mean_time_to_happen = {
+        months = 36
+        modifier = { factor = 0.6 check_variable = { which = cds_land_tension value = 9 } }
+    }
+
+    immediate = { add_country_modifier = { name = cds_land_unrest_cooldown duration = 1825 } }
+
+    option = {
+        name = "CDS_LAND_UNREST_A"
+        any_owned = { any_pop = { limit = { culture = mapuche } militancy = 2 } }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_LAND_UNREST_B"
+        treasury = -1500
+        change_variable = { which = cds_land_tension value = -1 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# Peace on the land: low tension pays off
+country_event = {
+    id = 7713011
+    title = "CDS_LAND_PEACE_TITLE"
+    desc = "CDS_LAND_PEACE_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_araucania_integrated
+        year = 1915
+        NOT = { check_variable = { which = cds_land_tension value = 2 } }
+    }
+    mean_time_to_happen = { months = 24 }
+
+    option = {
+        name = "CDS_LAND_PEACE_A"
+        prestige = 3
+        remove_country_modifier = cds_unresolved_land_question
+        add_country_modifier = { name = cds_land_peace duration = -1 }
+        ai_chance = { factor = 100 }
+    }
+}
