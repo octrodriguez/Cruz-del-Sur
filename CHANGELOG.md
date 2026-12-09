@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.14.0 — Chile 1891–1936 and the Balmaceda what-if
+
+**What if Balmaceda had won?** (`decisions/CDS_Chile1891.txt`, events
+7711800–7711815). Choosing the president in the 1891 civil war brings
+President Claudio Vicuña and six modernisation decisions: Ministry of Industry
+and Public Works, State Longitudinal Railway, Chileanise Nitrate, the Teaching
+State, Professional Civil Service and Industrial Protection. The oligarchy
+reacts after two reforms (confront or compromise), an officers' conspiracy may
+follow, and four reforms make a **Modern State** that weathers the nitrate
+collapse and the Depression far better.
+
+**Chile 1891–1936** (`events/CDS_Chile1891.txt`, 7711900–7711933):
+- Baltimore crisis (1891), naval race and the Pacts of May (1902).
+- Social question: early social laws or repression (1903–05); the Santa María
+  school (1907) can be avoided by legislating early.
+- Valparaíso earthquake (1906), the Centenary (1910) rewarding earlier
+  choices, Gran Minería del cobre (El Teniente, Chuquicamata).
+- Nitrate boom of the Great War and the 1919 collapse (Haber-Bosch), hitting
+  nitrate-dependent countries hardest.
+- Ruido de sables and the Constitution of 1925, Ibáñez, the Great Depression
+  (scaled by diversification) and the Socialist Republic of 1932.
+
 ## 0.13.0 — War of the Pacific, nitrates and the Chincha crisis
 
 **Chincha Islands War** (`events/CDS_Chincha.txt`, 7711660–7711663, plus

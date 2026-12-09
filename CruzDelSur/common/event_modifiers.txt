@@ -3222,3 +3222,152 @@ cds_navy_purged = {
     icon = 3
 }
 #### Cruz del Sur - Chile 1879-1891 end
+
+#### Cruz del Sur - Chile 1891-1936
+cds_ministry_public_works = {
+    administrative_efficiency = 0.05
+    factory_throughput = 0.05
+    icon = 3
+}
+
+cds_teaching_state = {
+    education_efficiency_modifier = 0.15
+    research_points_modifier = 0.05
+    icon = 3
+}
+
+cds_civil_service = {
+    administrative_efficiency = 0.1
+    tax_efficiency = 0.03
+    icon = 3
+}
+
+cds_industrial_protection = {
+    factory_throughput = 0.1
+    import_cost = 0.1
+    icon = 3
+}
+
+cds_state_nitrate_reserve = {
+    tax_efficiency = 0.05
+    mine_rgo_eff = -0.05
+    icon = 3
+}
+
+cds_chilean_nitrate_capital = {
+    mine_rgo_eff = 0.05
+    factory_throughput = 0.03
+    icon = 3
+}
+
+cds_slowed_program = {
+    administrative_efficiency = -0.03
+    icon = 3
+}
+
+cds_officer_purge = {
+    land_organisation = -0.1
+    icon = 3
+}
+
+cds_modern_state = {
+    administrative_efficiency = 0.05
+    research_points_modifier = 0.05
+    icon = 3
+}
+
+cds_pacts_of_may = {
+    naval_organisation = -0.05
+    tax_efficiency = 0.03
+    icon = 3
+}
+
+cds_naval_race = {
+    naval_organisation = 0.1
+    tax_efficiency = -0.05
+    icon = 3
+}
+
+cds_early_social_laws = {
+    global_pop_militancy_modifier = -0.02
+    tax_efficiency = -0.02
+    icon = 3
+}
+
+cds_earthquake_ruins = {
+    local_RGO_output = -0.3
+    life_rating = -0.1
+    icon = 3
+}
+
+cds_gran_mineria = {
+    local_RGO_output = 0.4
+    icon = 3
+}
+
+cds_gran_mineria_royalty = {
+    local_RGO_output = 0.2
+    icon = 3
+}
+
+cds_copper_royalty = {
+    tax_efficiency = 0.02
+    icon = 3
+}
+
+cds_nitrate_war_boom = {
+    mine_rgo_eff = 0.2
+    icon = 3
+}
+
+cds_oficinas_idle = {
+    local_RGO_output = -0.5
+    icon = 3
+}
+
+cds_nitrate_crisis = {
+    tax_efficiency = -0.05
+    global_pop_militancy_modifier = 0.02
+    icon = 3
+}
+
+cds_nitrate_crisis_severe = {
+    tax_efficiency = -0.05
+    global_pop_militancy_modifier = 0.02
+    icon = 3
+}
+
+cds_constitution_1925 = {
+    administrative_efficiency = 0.05
+    icon = 3
+}
+
+cds_ibanez_regime = {
+    administrative_efficiency = 0.05
+    global_pop_militancy_modifier = -0.02
+    global_pop_consciousness_modifier = 0.01
+    icon = 3
+}
+
+cds_depression_mild = {
+    factory_throughput = -0.05
+    tax_efficiency = -0.03
+    icon = 3
+}
+
+cds_depression = {
+    factory_throughput = -0.1
+    mine_rgo_eff = -0.15
+    tax_efficiency = -0.05
+    global_pop_militancy_modifier = 0.02
+    icon = 3
+}
+
+cds_depression_severe = {
+    factory_throughput = -0.15
+    mine_rgo_eff = -0.3
+    tax_efficiency = -0.1
+    global_pop_militancy_modifier = 0.04
+    icon = 3
+}
+#### Cruz del Sur - Chile 1891-1936 end

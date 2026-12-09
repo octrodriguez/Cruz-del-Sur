@@ -238,7 +238,7 @@ A chain of **historical crossroads** whose consequences are delayed:
   Suboficiales. Bonuses to organisation/morale; split officers between the
   French and Prussian models (event).
 
-### 3.4 Parliamentary Republic and the social question (1891–1920)
+### 3.4 Parliamentary Republic and the social question (1891–1920) — implemented (0.14.0)
 
 - **Baltimore crisis.** On 16 Oct 1891 two USS *Baltimore* sailors were killed
   in a Valparaíso brawl; Chile apologised and paid $75,000. Choose humiliation
@@ -259,7 +259,7 @@ A chain of **historical crossroads** whose consequences are delayed:
 - **WWI nitrate boom** (exports back to ~29 m quintals in 1916–18) **then 1919
   collapse** (§2.5).
 
-### 3.5 Crisis and reorganisation (1920–1936)
+### 3.5 Crisis and reorganisation (1920–1936) — implemented (0.14.0)
 
 - **Ruido de sables (Sep 1924):** young officers led by Ibáñez and Grove press
   Congress → end of the parliamentary regime, **Constitution of 1925**.
@@ -267,6 +267,19 @@ A chain of **historical crossroads** whose consequences are delayed:
 - **Great Depression** (§2.5) → fall of Ibáñez (1931) → **Socialist Republic**
   (4 Jun 1932, Grove, ~12 days of the first junta) → Alessandri re-elected
   (Dec 1932).
+
+### 3.6 What if Balmaceda had won? — implemented (0.14.0)
+
+If the president holds in 1891, Claudio Vicuña (elected in June 1891 but
+never sworn in) takes office and six decisions continue the programme:
+Ministry of Industry and Public Works, state longitudinal railway,
+chileanisation of nitrate (state reserve or Chilean capital, after the 1889
+Iquique speech), the teaching state (Instituto Pedagógico, liceos),
+a professional civil service and industrial protection. Each adds to
+`cds_modern_state`; at 2 the oligarchy reacts (confront or compromise), with a
+possible barracks conspiracy while the navy is purged; at 4 the country
+becomes a **Modern State**, which softens the 1919 nitrate collapse and the
+Great Depression.
 
 ---
 

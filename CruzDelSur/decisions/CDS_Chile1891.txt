@@ -1,0 +1,151 @@
+# Cruz del Sur - What if Balmaceda had won? (1891+)
+political_decisions = {
+
+    cds_bal_public_works = {
+        picture = new_life
+        potential = {
+            tag = CHL
+            has_country_flag = cds_balmaceda_wins
+            NOT = { has_country_flag = cds_bal_public_works }
+            NOT = { has_country_flag = cds_program_abandoned }
+        }
+        allow = {
+            war = no
+            year = 1891
+            money = 4000
+        }
+        effect = {
+            treasury = -3000
+            set_country_flag = cds_bal_public_works
+            add_country_modifier = { name = cds_ministry_public_works duration = 10950 }
+            random_owned = { limit = { province_id = 2322 } infrastructure = 1 }
+            random_owned = { limit = { province_id = 2323 } infrastructure = 1 }
+            random_owned = { limit = { province_id = 2325 } infrastructure = 1 }
+            change_variable = { which = cds_modern_state value = 1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    cds_bal_longitudinal = {
+        picture = new_life
+        potential = {
+            tag = CHL
+            has_country_flag = cds_balmaceda_wins
+            NOT = { has_country_flag = cds_bal_longitudinal }
+            NOT = { has_country_flag = cds_program_abandoned }
+        }
+        allow = {
+            war = no
+            year = 1892
+            money = 6000
+            has_country_flag = cds_bal_public_works
+        }
+        effect = {
+            treasury = -5000
+            set_country_flag = cds_bal_longitudinal
+            prestige = 3
+            random_owned = { limit = { province_id = 2307 } infrastructure = 1 }
+            random_owned = { limit = { province_id = 2305 } infrastructure = 1 }
+            random_owned = { limit = { province_id = 2327 } infrastructure = 1 }
+            random_owned = { limit = { province_id = 2328 } infrastructure = 1 }
+            random_owned = { limit = { province_id = 2330 } infrastructure = 1 }
+            random_owned = { limit = { province_id = 2331 } infrastructure = 1 }
+            random_owned = { limit = { province_id = 2332 } infrastructure = 1 }
+            random_owned = { limit = { province_id = 3323 } infrastructure = 1 }
+            random_owned = { limit = { province_id = 2329 } infrastructure = 1 }
+            change_variable = { which = cds_modern_state value = 1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    cds_bal_nitrate = {
+        picture = new_life
+        potential = {
+            tag = CHL
+            has_country_flag = cds_balmaceda_wins
+            NOT = { has_country_flag = cds_bal_nitrate }
+            NOT = { has_country_flag = cds_program_abandoned }
+        }
+        allow = {
+            war = no
+            year = 1892
+            money = 4000
+            OR = { owns = 2307 owns = 2305 }
+        }
+        effect = {
+            treasury = -3000
+            set_country_flag = cds_bal_nitrate
+            country_event = 7711805
+            change_variable = { which = cds_modern_state value = 1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    cds_bal_teaching_state = {
+        picture = new_life
+        potential = {
+            tag = CHL
+            has_country_flag = cds_balmaceda_wins
+            NOT = { has_country_flag = cds_bal_teaching_state }
+            NOT = { has_country_flag = cds_program_abandoned }
+        }
+        allow = {
+            war = no
+            year = 1891
+            money = 4000
+        }
+        effect = {
+            treasury = -3000
+            set_country_flag = cds_bal_teaching_state
+            add_country_modifier = { name = cds_teaching_state duration = 10950 }
+            change_variable = { which = cds_modern_state value = 1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    cds_bal_civil_service = {
+        picture = new_life
+        potential = {
+            tag = CHL
+            has_country_flag = cds_balmaceda_wins
+            NOT = { has_country_flag = cds_bal_civil_service }
+            NOT = { has_country_flag = cds_program_abandoned }
+        }
+        allow = {
+            war = no
+            year = 1893
+            money = 3000
+        }
+        effect = {
+            treasury = -2000
+            set_country_flag = cds_bal_civil_service
+            add_country_modifier = { name = cds_civil_service duration = -1 }
+            change_variable = { which = cds_modern_state value = 1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    cds_bal_industry = {
+        picture = new_life
+        potential = {
+            tag = CHL
+            has_country_flag = cds_balmaceda_wins
+            NOT = { has_country_flag = cds_bal_industry }
+            NOT = { has_country_flag = cds_program_abandoned }
+        }
+        allow = {
+            war = no
+            year = 1894
+            money = 4000
+            has_country_flag = cds_bal_public_works
+        }
+        effect = {
+            treasury = -3000
+            set_country_flag = cds_bal_industry
+            add_country_modifier = { name = cds_industrial_protection duration = 10950 }
+            change_variable = { which = cds_modern_state value = 1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+}
