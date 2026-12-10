@@ -16,6 +16,10 @@ Design: docs/design/chile.md section 1.
 """
 from pathlib import Path
 import re
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "content"))
+from cds_common import POLITICAL, SOCIAL  # noqa: E402
 
 MOD = Path(__file__).resolve().parent.parent / "CruzDelSur"
 ENC = "cp1252"
@@ -137,13 +141,76 @@ def event(key, title, desc, options, eid=None, pic="chilean_silver_rush"):
     return eid
 
 
+def raise_nested(issue, target):
+    """Single-line effect, valid in country scope: raise `issue` to at least `target`."""
+    kind, ladder = ("political_reform", POLITICAL[issue]) if issue in POLITICAL else ("social_reform", SOCIAL[issue])
+    return " ".join(f"random_owned = {{ limit = {{ owner = {{ {issue} = {o} }} }} owner = {{ {kind} = {target} }} }}"
+                    for o in ladder[:ladder.index(target)])
+
+
+# Permanent programme levels I-III per kind of transfer. Each use of a programme
+# raises its level; reaching a level can also pass a law. At level III the money
+# buys a smaller bonus (cap) and re-applies the level III law.
+# prefix: (name, description, [modifier lines per level 1..3], {level: law effect}, cap effect)
+TIERS = {
+    "cds_fom_army": ("Modern Army", "Imported weapons and the habit of maintaining them.",
+                     [["land_organisation = 0.02"], ["land_organisation = 0.04"], ["land_organisation = 0.06"]],
+                     {}, "prestige = 1"),
+    "cds_fom_navy": ("Modern Navy", "A fleet built abroad and crews trained to sail it.",
+                     [["naval_organisation = 0.02"], ["naval_organisation = 0.04"], ["naval_organisation = 0.06"]],
+                     {}, "prestige = 1"),
+    "cds_fom_military": ("Military Academies", "A war academy, a general staff and professional officers.",
+                         [["land_unit_start_experience = 3"], ["land_unit_start_experience = 6"],
+                          ["land_unit_start_experience = 10", "land_organisation = 0.03"]],
+                         {}, "years_of_research = 0.1"),
+    "cds_fom_engineering": ("Corps of Engineers", "National engineers who build, maintain and plan.",
+                            [["factory_throughput = 0.02"], ["factory_throughput = 0.04"], ["factory_throughput = 0.06", "rgo_output = 0.03"]],
+                            {2: raise_nested("safety_regulations", "trinket_safety")},
+                            "capital_scope = { infrastructure = 1 }"),
+    "cds_fom_science": ("Scientific Institutions", "Laboratories, a medical school and learned societies.",
+                        [["research_points_modifier = 0.02"], ["research_points_modifier = 0.04"],
+                         ["research_points_modifier = 0.06", "education_efficiency_modifier = 0.03"]],
+                        {2: raise_nested("health_care", "trinket_health_care"), 3: raise_nested("health_care", "low_health_care")},
+                        "years_of_research = 0.15"),
+    "cds_fom_capital": ("Foreign Capital", "Foreign banks and companies are at home here.",
+                        [["rgo_output = 0.03", "tax_efficiency = -0.01"], ["rgo_output = 0.06", "tax_efficiency = -0.02"],
+                         ["rgo_output = 0.09", "tax_efficiency = -0.03"]],
+                        {2: raise_nested("border_policy", "quota_immigration"), 3: raise_nested("border_policy", "open_borders")},
+                        "treasury = 2000"),
+    "cds_human_capital": ("Schools and Scholarships", "",
+                          [["research_points_modifier = 0.05", "education_efficiency_modifier = 0.05"],
+                           ["research_points_modifier = 0.1", "education_efficiency_modifier = 0.1"],
+                           ["research_points_modifier = 0.15", "education_efficiency_modifier = 0.15"]],
+                          {2: raise_nested("school_reforms", "low_schools"), 3: raise_nested("school_reforms", "acceptable_schools")},
+                          "years_of_research = 0.25 prestige = 1"),
+}
+TIER_OF = {"arms_army": "cds_fom_army", "arms_navy": "cds_fom_navy", "expert_military": "cds_fom_military",
+           "expert_engineering": "cds_fom_engineering", "expert_science": "cds_fom_science", "concession": "cds_fom_capital"}
+
+
+def tier_lines(prefix):
+    _n, _d, _mods, laws, cap = TIERS[prefix]
+    f = "cds_tier_done"
+    l2, l3 = laws.get(2, ""), laws.get(3, "")
+    return [
+        f"random_owned = {{ limit = {{ owner = {{ has_country_modifier = {prefix}_3 }} }} owner = {{ {cap} {l3} set_country_flag = {f} }} }}",
+        f"random_owned = {{ limit = {{ owner = {{ has_country_modifier = {prefix}_2 NOT = {{ has_country_flag = {f} }} }} }} owner = {{ "
+        f"add_country_modifier = {{ name = {prefix}_3 duration = -1 }} remove_country_modifier = {prefix}_2 {l3} set_country_flag = {f} }} }}",
+        f"random_owned = {{ limit = {{ owner = {{ has_country_modifier = {prefix}_1 NOT = {{ has_country_flag = {f} }} }} }} owner = {{ "
+        f"add_country_modifier = {{ name = {prefix}_2 duration = -1 }} remove_country_modifier = {prefix}_1 {l2} set_country_flag = {f} }} }}",
+        f"random_owned = {{ limit = {{ owner = {{ NOT = {{ has_country_modifier = {prefix}_1 }} NOT = {{ has_country_modifier = {prefix}_2 }} "
+        f"NOT = {{ has_country_modifier = {prefix}_3 }} NOT = {{ has_country_flag = {f} }} }} }} owner = {{ add_country_modifier = {{ name = {prefix}_1 duration = -1 }} }} }}",
+        f"clr_country_flag = {f}",
+    ]
+
+
 # result events (generic + flavour)
 def category_body(cat, extra=(), chains=None):
     c = CATEGORIES[cat]
     body = resolver(chains or c["chains"])
     if cat.startswith("expert"):
         body = absorptive(body)
-    return body + c["extra"] + list(extra)
+    return body + c["extra"] + list(extra) + tier_lines(TIER_OF[cat])
 
 
 for cat, c in CATEGORIES.items():
@@ -176,18 +243,10 @@ event("CDS_FOM_EXPERTS", "Foreign Experts", "Whom should our legations recruit a
       [("Officers to reform the army", dispatch("expert_military"), 35), ("Engineers for railways and mines", dispatch("expert_engineering"), 35),
        ("Scholars for the university", dispatch("expert_science"), 30)])
 event("CDS_FOM_HUB", "Ministerio de Fomento",
-      "The ministry presents its options to bring modern technology to the country. Imported arms work at once but leave debts. Foreign experts teach as well as build, if our people can read. Schools and scholarships take a generation. Foreign capital builds railways and banks immediately, at the price of tax exemptions and foreign influence.",
+      "The ministry presents its options to bring modern technology to the country. Imported arms work at once but leave debts. Foreign experts teach as well as build, if our people can read. Schools and scholarships take a generation. Foreign capital builds railways and banks immediately, at the price of tax exemptions and foreign influence. Every programme also builds up a permanent level, from I to III, and higher levels can bring new laws.",
       [("Buy arms abroad", [COOL, "treasury = -8000", f"country_event = {ids['CDS_FOM_ARMS']}"], 25),
        ("Hire foreign experts", [COOL, "treasury = -5000", f"country_event = {ids['CDS_FOM_EXPERTS']}"], 35),
-       ("Found schools and send scholars abroad (Schools and Scholarships I-III, then scholarships abroad)", [COOL, "treasury = -3000",
-         # level 3 is the cap: from then on the money pays for scholarships abroad
-         "random_owned = { limit = { owner = { has_country_modifier = cds_human_capital_3 } } owner = { years_of_research = 0.25 prestige = 1 set_country_flag = cds_fom_done } }",
-         "random_owned = { limit = { owner = { has_country_modifier = cds_human_capital_2 NOT = { has_country_flag = cds_fom_done } } } owner = { add_country_modifier = { name = cds_human_capital_3 duration = -1 } remove_country_modifier = cds_human_capital_2 set_country_flag = cds_fom_done } }",
-         "random_owned = { limit = { owner = { has_country_modifier = cds_human_capital_1 NOT = { has_country_flag = cds_fom_done } } } owner = { add_country_modifier = { name = cds_human_capital_2 duration = -1 } remove_country_modifier = cds_human_capital_1 set_country_flag = cds_fom_done } }",
-         "random_owned = { limit = { owner = { NOT = { has_country_modifier = cds_human_capital_3 } NOT = { has_country_flag = cds_fom_done } } } owner = { add_country_modifier = { name = cds_human_capital_1 duration = -1 } } }",
-         "random_owned = { limit = { owner = { has_country_modifier = cds_human_capital_2 school_reforms = no_schools } } owner = { social_reform = low_schools } }",
-         "random_owned = { limit = { owner = { has_country_modifier = cds_human_capital_3 OR = { school_reforms = no_schools school_reforms = low_schools } } } owner = { social_reform = acceptable_schools } }",
-         "clr_country_flag = cds_fom_done", "any_pop = { literacy = 0.01 }"], 30),
+       ("Schools and scholarships", [COOL, "treasury = -3000"] + tier_lines("cds_human_capital") + ["any_pop = { literacy = 0.01 }"], 30),
        ("Grant a concession to foreign capital", [COOL, f"country_event = {ids['CDS_FOM_CONCESSION']}"], 10)],
       eid=BASE)
 
@@ -221,11 +280,16 @@ MODS = {
     "cds_arms_debt": ("Arms Debt", "Payments for imported weapons and ships.", ["loan_interest = 0.02", "tax_efficiency = -0.02"]),
     "cds_foreign_experts": ("Foreign Experts", "Contracted foreigners teach and build.", ["research_points_modifier = 0.1", "tax_efficiency = -0.02"]),
     "cds_foreign_concession": ("Foreign Concession", "A foreign company enjoys tax exemptions and exports its profits.", ["rgo_output = 0.1", "tax_efficiency = -0.05"]),
-    "cds_human_capital_1": ("Schools and Scholarships I", "A first generation of teachers and scholars.", ["research_points_modifier = 0.05", "education_efficiency_modifier = 0.05"]),
-    "cds_human_capital_2": ("Schools and Scholarships II", "A growing class of engineers and teachers.", ["research_points_modifier = 0.1", "education_efficiency_modifier = 0.1"]),
-    "cds_human_capital_3": ("Schools and Scholarships III", "A national system of education and research.", ["research_points_modifier = 0.15", "education_efficiency_modifier = 0.15"]),
     "cds_prussian_reform": ("Prussian Reform", "German instructors drill the army.", ["land_organisation = 0.05", "land_unit_start_experience = 5"]),
 }
+
+
+HC_DESC = ["A first generation of teachers and scholars.", "A growing class of engineers and teachers.",
+           "A national system of education and research."]
+for _p, (_n, _d, _mods, _laws, _cap) in TIERS.items():
+    for _i, _m in enumerate(_mods, start=1):
+        _desc = HC_DESC[_i - 1] if _p == "cds_human_capital" else _d
+        MODS[f"{_p}_{_i}"] = (f"{_n} {'I' * _i}", _desc, _m)
 
 
 def main():

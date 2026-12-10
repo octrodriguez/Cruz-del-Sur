@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.20.1 — Fomento programme levels
+
+- Fix: the school law did not rise at Schools and Scholarships II/III (the
+  check ran against a modifier added in the same click). The law now changes
+  inside the level-up itself: II low schools, III acceptable schools; choosing
+  the programme again at III re-applies it and funds scholarships abroad.
+- Shorter option label ("Schools and scholarships").
+- Every other Fomento programme now builds a permanent level I–III too:
+  Modern Army (organisation), Modern Navy (naval organisation), Military
+  Academies (starting experience), Corps of Engineers (factory output; II
+  first safety rules; at III extra railway in the capital), Scientific
+  Institutions (research; II first health care, III low health care) and
+  Foreign Capital (RGO output for some tax efficiency; II immigration quotas,
+  III open borders).
+- Universidad de Chile: the "acceptable schools with the Escuela Normal" law no
+  longer depends on a change made in the same click.
+
 ## 0.20.0 — Laws follow history, historical parties, bug fixes
 
 **Laws change with the events** (a raise never lowers an existing reform):

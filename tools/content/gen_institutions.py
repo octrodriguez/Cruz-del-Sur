@@ -14,7 +14,9 @@ ev(7713300, 'NORMAL_SCHOOL', 'tag = CHL\n        year = 1842\n        NOT = { ye
     ('A', 'treasury = -500\n        set_country_flag = cds_escuela_normal\n        add_country_modifier = { name = cds_normal_school duration = 10950 }\n' + RR('school_reforms', 'low_schools'), 80),
     ('B', 'prestige = -1', 20)])
 ev(7713301, 'UNIVERSITY', 'tag = CHL\n        year = 1842\n        NOT = { year = 1848 }', 8, 'deliberation', [
-    ('A', 'treasury = -1000\n        set_country_flag = cds_university_of_chile\n        add_country_modifier = { name = cds_university_of_chile duration = -1 }\n' + RR('school_reforms', 'low_schools') + '\n        random_owned = { limit = { owner = { has_country_flag = cds_escuela_normal school_reforms = low_schools } } owner = { social_reform = acceptable_schools } }', 85),
+    ('A', 'treasury = -1000\n        set_country_flag = cds_university_of_chile\n        add_country_modifier = { name = cds_university_of_chile duration = -1 }\n'
+          '        random_owned = { limit = { owner = { has_country_flag = cds_escuela_normal OR = { school_reforms = no_schools school_reforms = low_schools } } } owner = { social_reform = acceptable_schools } }\n'
+          '        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_escuela_normal } school_reforms = no_schools } } owner = { social_reform = low_schools } }', 85),
     ('B', 'add_country_modifier = { name = cds_teaching_body duration = 7300 }', 15)])
 ev(7713302, 'CLAUDIO_GAY', 'tag = CHL\n        year = 1844\n        NOT = { year = 1856 }', 18, 'deliberation', [
     ('A', 'treasury = -500\n        prestige = 2\n        add_country_modifier = { name = cds_gay_survey duration = 9125 }', 70),

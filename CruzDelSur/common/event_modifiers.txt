@@ -3351,98 +3351,6 @@ cds_depression_severe = {
 }
 #### Cruz del Sur - Chile 1891-1936 end
 
-#### Cruz del Sur - Institutions
-cds_normal_school = {
-    education_efficiency_modifier = 0.05
-    icon = 3
-}
-
-cds_university_of_chile = {
-    research_points_modifier = 0.03
-    education_efficiency_modifier = 0.03
-    icon = 3
-}
-
-cds_teaching_body = {
-    education_efficiency_modifier = 0.03
-    icon = 3
-}
-
-cds_gay_survey = {
-    research_points_modifier = 0.02
-    icon = 3
-}
-
-cds_civil_code = {
-    administrative_efficiency = 0.03
-    icon = 3
-}
-
-cds_no_mayorazgos = {
-    farm_rgo_eff = 0.03
-    icon = 3
-}
-
-cds_national_observatory = {
-    research_points_modifier = 0.02
-    icon = 3
-}
-
-cds_ristenpart = {
-    research_points_modifier = 0.02
-    icon = 3
-}
-
-cds_beauchef = {
-    research_points_modifier = 0.03
-    factory_throughput = 0.02
-    icon = 3
-}
-
-cds_national_library = {
-    research_points_modifier = 0.02
-    education_efficiency_modifier = 0.02
-    icon = 3
-}
-
-cds_library_modest = {
-    education_efficiency_modifier = 0.01
-    icon = 3
-}
-
-cds_oan_university = {
-    research_points_modifier = 0.04
-    icon = 3
-}
-
-cds_women_university = {
-    research_points_modifier = 0.02
-    education_efficiency_modifier = 0.02
-    icon = 3
-}
-
-cds_compulsory_schooling = {
-    education_efficiency_modifier = 0.1
-    icon = 3
-}
-
-cds_autonomous_commune = {
-    administrative_efficiency = -0.02
-    global_pop_militancy_modifier = -0.01
-    icon = 3
-}
-
-cds_magallanes_wool = {
-    local_RGO_output = 0.3
-    immigrant_attract = 0.3
-    icon = 3
-}
-
-cds_free_port = {
-    tax_efficiency = 0.02
-    icon = 3
-}
-#### Cruz del Sur - Institutions end
 
 #### Cruz del Sur - Land question
 cds_mapuche_schools = {
@@ -3555,6 +3463,108 @@ cds_foreign_concession = {
     icon = 3
 }
 
+cds_prussian_reform = {
+    land_organisation = 0.05
+    land_unit_start_experience = 5
+    icon = 3
+}
+
+cds_fom_army_1 = {
+    land_organisation = 0.02
+    icon = 3
+}
+
+cds_fom_army_2 = {
+    land_organisation = 0.04
+    icon = 3
+}
+
+cds_fom_army_3 = {
+    land_organisation = 0.06
+    icon = 3
+}
+
+cds_fom_navy_1 = {
+    naval_organisation = 0.02
+    icon = 3
+}
+
+cds_fom_navy_2 = {
+    naval_organisation = 0.04
+    icon = 3
+}
+
+cds_fom_navy_3 = {
+    naval_organisation = 0.06
+    icon = 3
+}
+
+cds_fom_military_1 = {
+    land_unit_start_experience = 3
+    icon = 3
+}
+
+cds_fom_military_2 = {
+    land_unit_start_experience = 6
+    icon = 3
+}
+
+cds_fom_military_3 = {
+    land_unit_start_experience = 10
+    land_organisation = 0.03
+    icon = 3
+}
+
+cds_fom_engineering_1 = {
+    factory_throughput = 0.02
+    icon = 3
+}
+
+cds_fom_engineering_2 = {
+    factory_throughput = 0.04
+    icon = 3
+}
+
+cds_fom_engineering_3 = {
+    factory_throughput = 0.06
+    rgo_output = 0.03
+    icon = 3
+}
+
+cds_fom_science_1 = {
+    research_points_modifier = 0.02
+    icon = 3
+}
+
+cds_fom_science_2 = {
+    research_points_modifier = 0.04
+    icon = 3
+}
+
+cds_fom_science_3 = {
+    research_points_modifier = 0.06
+    education_efficiency_modifier = 0.03
+    icon = 3
+}
+
+cds_fom_capital_1 = {
+    rgo_output = 0.03
+    tax_efficiency = -0.01
+    icon = 3
+}
+
+cds_fom_capital_2 = {
+    rgo_output = 0.06
+    tax_efficiency = -0.02
+    icon = 3
+}
+
+cds_fom_capital_3 = {
+    rgo_output = 0.09
+    tax_efficiency = -0.03
+    icon = 3
+}
+
 cds_human_capital_1 = {
     research_points_modifier = 0.05
     education_efficiency_modifier = 0.05
@@ -3573,10 +3583,97 @@ cds_human_capital_3 = {
     icon = 3
 }
 
-cds_prussian_reform = {
-    land_organisation = 0.05
-    land_unit_start_experience = 5
+#### CDS_FOMENTO_END
+
+#### Cruz del Sur - Institutions
+cds_normal_school = {
+    education_efficiency_modifier = 0.05
     icon = 3
 }
 
-#### CDS_FOMENTO_END
+cds_university_of_chile = {
+    research_points_modifier = 0.03
+    education_efficiency_modifier = 0.03
+    icon = 3
+}
+
+cds_teaching_body = {
+    education_efficiency_modifier = 0.03
+    icon = 3
+}
+
+cds_gay_survey = {
+    research_points_modifier = 0.02
+    icon = 3
+}
+
+cds_civil_code = {
+    administrative_efficiency = 0.03
+    icon = 3
+}
+
+cds_no_mayorazgos = {
+    farm_rgo_eff = 0.03
+    icon = 3
+}
+
+cds_national_observatory = {
+    research_points_modifier = 0.02
+    icon = 3
+}
+
+cds_ristenpart = {
+    research_points_modifier = 0.02
+    icon = 3
+}
+
+cds_beauchef = {
+    research_points_modifier = 0.03
+    factory_throughput = 0.02
+    icon = 3
+}
+
+cds_national_library = {
+    research_points_modifier = 0.02
+    education_efficiency_modifier = 0.02
+    icon = 3
+}
+
+cds_library_modest = {
+    education_efficiency_modifier = 0.01
+    icon = 3
+}
+
+cds_oan_university = {
+    research_points_modifier = 0.04
+    icon = 3
+}
+
+cds_women_university = {
+    research_points_modifier = 0.02
+    education_efficiency_modifier = 0.02
+    icon = 3
+}
+
+cds_compulsory_schooling = {
+    education_efficiency_modifier = 0.1
+    icon = 3
+}
+
+cds_autonomous_commune = {
+    administrative_efficiency = -0.02
+    global_pop_militancy_modifier = -0.01
+    icon = 3
+}
+
+cds_magallanes_wool = {
+    local_RGO_output = 0.3
+    immigrant_attract = 0.3
+    icon = 3
+}
+
+cds_free_port = {
+    tax_efficiency = 0.02
+    icon = 3
+}
+#### Cruz del Sur - Institutions end

@@ -49,8 +49,8 @@ country_event = {
         treasury = -1000
         set_country_flag = cds_university_of_chile
         add_country_modifier = { name = cds_university_of_chile duration = -1 }
-        random_owned = { limit = { owner = { school_reforms = no_schools } } owner = { social_reform = low_schools } }
-        random_owned = { limit = { owner = { has_country_flag = cds_escuela_normal school_reforms = low_schools } } owner = { social_reform = acceptable_schools } }
+        random_owned = { limit = { owner = { has_country_flag = cds_escuela_normal OR = { school_reforms = no_schools school_reforms = low_schools } } } owner = { social_reform = acceptable_schools } }
+        random_owned = { limit = { owner = { NOT = { has_country_flag = cds_escuela_normal } school_reforms = no_schools } } owner = { social_reform = low_schools } }
         ai_chance = { factor = 85 }
     }
     option = {
