@@ -39,12 +39,14 @@ ev(7713312, 'RISTENPART', 'tag = CHL\n        has_country_flag = cds_oan\n      
 ev(7713315, 'NATIONAL_LIBRARY', 'tag = CHL\n        year = 1913\n        NOT = { year = 1918 }', 4, 'deliberation', [
     ('A', 'treasury = -2000\n        prestige = 3\n        set_country_flag = cds_national_library\n        add_country_modifier = { name = cds_national_library duration = -1 }', 70),
     ('B', 'treasury = -500\n        add_country_modifier = { name = cds_library_modest duration = -1 }', 30)])
-ev(7713313, 'BEAUCHEF', 'tag = CHL\n        year = 1922\n        NOT = { year = 1927 }', 4, 'deliberation', [
-    ('A', 'prestige = 2\n        set_country_flag = cds_beauchef\n        add_country_modifier = { name = cds_beauchef duration = -1 }', 100)])
+ev(7713313, 'BEAUCHEF', 'tag = CHL\n        year = 1922\n        NOT = { year = 1927 }', (4, [(0.5, 'cds_national_library')]), 'deliberation', [
+    ('A', 'prestige = 2\n        set_country_flag = cds_beauchef\n        add_country_modifier = { name = cds_beauchef duration = -1 }\n'
+          '        random_owned = { limit = { owner = { has_country_flag = cds_national_library } } owner = { prestige = 2 } }', 100)])
 ev(7713314, 'OAN_UCHILE', 'tag = CHL\n        has_country_flag = cds_oan\n        year = 1927', 4, 'deliberation', [
-    ('A', 'remove_country_modifier = cds_national_observatory\n        add_country_modifier = { name = cds_oan_university duration = -1 }', 100)])
+    ('A', 'remove_country_modifier = cds_national_observatory\n        add_country_modifier = { name = cds_oan_university duration = -1 }\n'
+          '        random_owned = { limit = { owner = { has_country_flag = cds_beauchef } } owner = { years_of_research = 0.1 } }', 100)])
 # women and education
-ev(7713320, 'AMUNATEGUI', 'tag = CHL\n        year = 1876\n        NOT = { year = 1882 }', 8, 'deliberation', [
+ev(7713320, 'AMUNATEGUI', 'tag = CHL\n        year = 1876\n        NOT = { year = 1882 }', (8, [(0.6, 'cds_university_of_chile')]), 'deliberation', [
     ('A', 'set_country_flag = cds_amunategui\n        add_country_modifier = { name = cds_women_university duration = -1 }\n        any_pop = { consciousness = 1 }', 70),
     ('B', 'upper_house = { ideology = conservative value = 0.03 }', 30)])
 ev(7713321, 'ELOISA_DIAZ', 'tag = CHL\n        has_country_flag = cds_amunategui\n        year = 1887', 3, 'deliberation', [
@@ -56,19 +58,19 @@ ev(7713332, 'ELECTORAL_1874', 'tag = CHL\n        year = 1874\n        NOT = { y
     ('A', 'upper_house = { ideology = liberal value = 0.05 }\n' + RR('vote_franschise', 'wealth_voting'), 70),
     ('B', 'upper_house = { ideology = conservative value = 0.03 }', 30)])
 # labour and local government
-ev(7713330, 'GENERAL_STRIKE', 'tag = CHL\n        owns = 2307\n        year = 1890\n        NOT = { year = 1893 }', 6, 'demonstration', [
+ev(7713330, 'GENERAL_STRIKE', 'tag = CHL\n        owns = 2307\n        year = 1890\n        NOT = { year = 1893 }', 6, 'streetriot', [
     ('A', '2307 = { any_pop = { militancy = 3 } }\n        any_pop = { limit = { type = labourers } consciousness = 1 }', 60),
     ('B', 'treasury = -1500\n        2307 = { any_pop = { militancy = -2 } }\n' + RR('wage_reform', 'trinket_wage'), 40)])
 ev(7713331, 'AUTONOMOUS_COMMUNE', 'tag = CHL\n        has_country_flag = cds_parliamentary_republic\n        year = 1891\n        NOT = { year = 1896 }', 4, 'deliberation', [
     ('A', 'add_country_modifier = { name = cds_autonomous_commune duration = 10950 }\n' + RR('political_parties', 'non_secret_ballots'), 100)])
 # Magallanes
-ev(7713340, 'CAMBIAZO', 'tag = CHL\n        owns = 2334\n        year = 1851\n        NOT = { year = 1853 }', 6, 'demonstration', [
+ev(7713340, 'CAMBIAZO', 'tag = CHL\n        owns = 2334\n        year = 1851\n        NOT = { year = 1853 }', 6, 'streetriot', [
     ('A', 'treasury = -1000\n        2334 = { any_pop = { militancy = -2 } }', 70),
     ('B', 'change_variable = { which = cds_pat_claim value = -1 }', 30)])
-ev(7713341, 'MAGALLANES_WOOL', 'tag = CHL\n        owns = 2334\n        year = 1877\n        NOT = { year = 1895 }', 12, 'deliberation', [
+ev(7713341, 'MAGALLANES_WOOL', 'tag = CHL\n        owns = 2334\n        year = 1877\n        NOT = { year = 1895 }', (12, [(0.5, 'cds_strait_taken')]), 'deliberation', [
     ('A', '2334 = { add_province_modifier = { name = cds_magallanes_wool duration = -1 } }\n        add_country_modifier = { name = cds_free_port duration = 9125 }', 70),
     ('B', '2334 = { add_province_modifier = { name = cds_magallanes_wool duration = -1 } }', 30)])
-ev(7713342, 'ARTILLERY_MUTINY', 'tag = CHL\n        owns = 2334\n        year = 1877\n        NOT = { year = 1880 }', 8, 'demonstration', [
+ev(7713342, 'ARTILLERY_MUTINY', 'tag = CHL\n        owns = 2334\n        year = 1877\n        NOT = { year = 1880 }', 8, 'streetriot', [
     ('A', 'treasury = -800\n        2334 = { any_pop = { militancy = -2 } }', 60),
     ('B', '2334 = { any_pop = { militancy = 2 } }', 40)])
 
@@ -76,6 +78,10 @@ def build_events():
     out = ['# Cruz del Sur - Chilean institutions, science and culture',
            '# Design: docs/design/araucania_after_1883.md pass D', '']
     for eid, key, trig, months, pic, opts, once in EV:
+        mtth_mod = ""
+        if isinstance(months, tuple):
+            months, mods = months
+            mtth_mod = "".join(f"\n        modifier = {{ factor = {f} has_country_flag = {fl} }}" for f, fl in mods) + "\n    "
         o = []
         for suf, eff, ai in opts:
             body = ('\n        ' + eff) if eff else ''
@@ -93,7 +99,7 @@ def build_events():
     trigger = {{
         {trig}
     }}
-    mean_time_to_happen = {{ months = {months} }}
+    mean_time_to_happen = {{ months = {months}{mtth_mod} }}
 
 {chr(10).join(o)}
 }}
@@ -133,7 +139,7 @@ cds_no_mayorazgos = {
 }
 
 cds_national_observatory = {
-    research_points_modifier = 0.02
+    research_points_modifier = 0.01
     icon = 3
 }
 
@@ -143,13 +149,13 @@ cds_ristenpart = {
 }
 
 cds_beauchef = {
-    research_points_modifier = 0.03
+    research_points_modifier = 0.02
     factory_throughput = 0.02
     icon = 3
 }
 
 cds_national_library = {
-    research_points_modifier = 0.02
+    research_points_modifier = 0.01
     education_efficiency_modifier = 0.02
     icon = 3
 }
@@ -160,12 +166,12 @@ cds_library_modest = {
 }
 
 cds_oan_university = {
-    research_points_modifier = 0.04
+    research_points_modifier = 0.02
     icon = 3
 }
 
 cds_women_university = {
-    research_points_modifier = 0.02
+    research_points_modifier = 0.01
     education_efficiency_modifier = 0.02
     icon = 3
 }

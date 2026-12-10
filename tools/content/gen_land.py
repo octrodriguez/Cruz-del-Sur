@@ -120,11 +120,13 @@ country_event = {
     option = {
         name = "CDS_TWO_ROADS_A"
         set_country_flag = cds_integration_road
+        add_country_modifier = { name = cds_integration_policy duration = 7300 }
         ai_chance = { factor = 60 }
     }
     option = {
         name = "CDS_TWO_ROADS_B"
         set_country_flag = cds_community_road
+        add_country_modifier = { name = cds_community_protection duration = 7300 }
         change_variable = { which = cds_land_tension value = -1 }
         ai_chance = { factor = 40 }
     }
@@ -171,7 +173,7 @@ country_event = {
     id = 7713005
     title = "CDS_INDIAN_REPUBLIC_TITLE"
     desc = "CDS_INDIAN_REPUBLIC_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -200,7 +202,7 @@ country_event = {
     id = 7713006
     title = "CDS_RANQUIL_TITLE"
     desc = "CDS_RANQUIL_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -210,7 +212,10 @@ country_event = {
         NOT = { year = 1937 }
         check_variable = { which = cds_land_tension value = 2.5 }
     }
-    mean_time_to_happen = { months = 6 }
+    mean_time_to_happen = {
+        months = 6
+        modifier = { factor = 0.6 has_country_flag = cds_communities_divided }
+    }
 
     option = {
         name = "CDS_RANQUIL_A"
@@ -233,7 +238,7 @@ country_event = {
     id = 7713010
     title = "CDS_LAND_UNREST_TITLE"
     desc = "CDS_LAND_UNREST_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     trigger = {
         tag = CHL
@@ -309,6 +314,17 @@ cds_land_peace = {
     farm_rgo_eff = 0.03
     icon = 3
 }
+cds_integration_policy = {
+    education_efficiency_modifier = 0.02
+    non_accepted_pop_militancy_modifier = 0.01
+    icon = 3
+}
+
+cds_community_protection = {
+    non_accepted_pop_militancy_modifier = -0.01
+    farm_rgo_eff = -0.02
+    icon = 3
+}
 #### Cruz del Sur - Land question end
 '''
 
@@ -352,6 +368,8 @@ LOC = [
  ("cds_land_market", "Land Market in the South"),
  ("cds_land_unrest_cooldown", "Recent Land Unrest"),
  ("cds_land_peace", "Peace on the Land"),
+ ("cds_integration_policy", "Integration Policy"),
+ ("cds_community_protection", "Protected Communities"),
 ]
 
 INTEGRATED_DESC = ("The whole of the Araucanía is now under the authority of the Republic. Under the law of 4 December 1866 a Radicating Commission must decide how much land the Mapuche communities will keep under títulos de merced, and how much will be auctioned or granted to colonists. Historically, between 1884 and 1929, the state granted 3,078 títulos covering 475,194 hectares to 77,751 people, about six hectares each, on a fraction of their former territory. Whatever we decide will shape the south for generations.")

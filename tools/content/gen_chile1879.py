@@ -70,7 +70,10 @@ country_event = {
         name = "CDS_TEN_CENTS_A"
         treasury = 1500
         CHL = { country_event = 7711702 }
-        ai_chance = { factor = 70 }
+        ai_chance = {
+            factor = 70
+            modifier = { factor = 1.5 has_global_flag = cds_csfa_founded }
+        }
     }
     option = {
         name = "CDS_TEN_CENTS_B"
@@ -80,6 +83,7 @@ country_event = {
             factor = 30
             modifier = { factor = 5 relation = { who = CHL value = 150 } }
             modifier = { factor = 2 CHL = { military_score = THIS } }
+            modifier = { factor = 1.5 CHL = { has_country_flag = cds_treaty_1866 } }
         }
     }
 }
@@ -427,6 +431,7 @@ country_event = {
     option = {
         name = "CDS_NORTH_B"
         set_country_flag = cds_broke_north
+        add_country_modifier = { name = cds_state_nitrate_railways duration = 5475 }
         random_country = { limit = { tag = ENG exists = yes } relation = { who = CHL value = -50 } }
         ai_chance = { factor = 50 }
     }
@@ -477,7 +482,7 @@ country_event = {
     id = 7711750
     title = "CDS_CIVIL_WAR_1891_TITLE"
     desc = "CDS_CIVIL_WAR_1891_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -565,7 +570,9 @@ country_event = {
     option = {
         name = "CDS_LAIC_LAWS_A"
         upper_house = { ideology = liberal value = 0.1 }
+        add_country_modifier = { name = cds_civil_registry duration = -1 }
         any_pop = { limit = { type = clergymen } militancy = 3 }
+        random_owned = { limit = { owner = { has_country_flag = cds_sided_with_church } } owner = { any_pop = { limit = { type = clergymen } militancy = 2 } any_pop = { limit = { type = aristocrats } militancy = 1 } } }
         any_pop = { consciousness = 1 }
         ai_chance = { factor = 60 }
     }
@@ -646,12 +653,12 @@ cds_nitrate_duty_medium = {
 
 cds_nitrate_duty_high = {
     mine_rgo_eff = -0.1
-    tax_efficiency = 0.08
+    tax_efficiency = 0.06
     icon = 3
 }
 
 cds_balmaceda_program = {
-    research_points_modifier = 0.1
+    research_points_modifier = 0.07
     factory_throughput = 0.05
     education_efficiency_modifier = 0.1
     icon = 3
@@ -684,6 +691,15 @@ cds_strong_presidency = {
 
 cds_navy_purged = {
     naval_organisation = -0.1
+    icon = 3
+}
+cds_state_nitrate_railways = {
+    mine_rgo_eff = 0.05
+    icon = 3
+}
+
+cds_civil_registry = {
+    administrative_efficiency = 0.02
     icon = 3
 }
 #### Cruz del Sur - Chile 1879-1891 end
@@ -776,6 +792,8 @@ LOC = [
  ("cds_parliamentary_republic", "Parliamentary Republic"),
  ("cds_strong_presidency", "Strong Presidency"),
  ("cds_navy_purged", "Purged Navy"),
+ ("cds_state_nitrate_railways", "Competing Nitrate Railways"),
+ ("cds_civil_registry", "Civil Registry"),
 ]
 
 

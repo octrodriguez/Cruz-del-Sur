@@ -1,0 +1,297 @@
+# Cruz del Sur - Chile: filling the quiet decades and closing threads
+
+# Bulnes elected (1841)
+country_event = {
+    id = 7711540
+    title = "CDS_BULNES_ELECTED_TITLE"
+    desc = "CDS_BULNES_ELECTED_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1841
+        NOT = { year = 1844 }
+        war = no
+    }
+    mean_time_to_happen = {
+        months = 4
+        modifier = { factor = 0.5 has_country_flag = cds_bulnes_hero }
+    }
+
+    option = {
+        name = "CDS_BULNES_ELECTED_A"
+        any_pop = { militancy = -1 }
+        upper_house = { ideology = liberal value = 0.03 }
+        add_country_modifier = { name = cds_conciliation duration = 3650 }
+        random_owned = { limit = { owner = { has_country_flag = cds_bulnes_hero } } owner = { prestige = 3 } }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_BULNES_ELECTED_B"
+        set_country_flag = cds_portalian_hardline
+        add_country_modifier = { name = cds_portalian_order duration = 3650 }
+        random_owned = { limit = { owner = { has_country_flag = cds_bulnes_hero } } owner = { prestige = 3 } }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# Perez and the amnesty (1861)
+country_event = {
+    id = 7711541
+    title = "CDS_PEREZ_TITLE"
+    desc = "CDS_PEREZ_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1861
+        NOT = { year = 1864 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_PEREZ_A"
+        any_pop = { militancy = -1 }
+        upper_house = { ideology = liberal value = 0.05 }
+        add_country_modifier = { name = cds_decade_of_perez duration = 3650 }
+        random_owned = { limit = { owner = { press_rights = state_press } } owner = { political_reform = censored_press } }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_PEREZ_B"
+        any_pop = { militancy = 1 }
+        upper_house = { ideology = conservative value = 0.03 }
+        add_country_modifier = { name = cds_monttvarista_state duration = 3650 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# The fire of La Compania (8 December 1863)
+country_event = {
+    id = 7711542
+    title = "CDS_COMPANIA_FIRE_TITLE"
+    desc = "CDS_COMPANIA_FIRE_DESC"
+    picture = "hamburg_great_fire"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2324
+        year = 1863
+        NOT = { year = 1866 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_COMPANIA_FIRE_A"
+        prestige = 2
+        add_country_modifier = { name = cds_bomberos duration = -1 }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_COMPANIA_FIRE_B"
+        treasury = -1000
+        random_owned = { limit = { owner = { safety_regulations = no_safety } } owner = { social_reform = trinket_safety } }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# The interpretive law of article 5 (27 July 1865)
+country_event = {
+    id = 7711543
+    title = "CDS_INTERPRETIVE_LAW_TITLE"
+    desc = "CDS_INTERPRETIVE_LAW_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1865
+        NOT = { year = 1869 }
+    }
+    mean_time_to_happen = { months = 8 }
+
+    option = {
+        name = "CDS_INTERPRETIVE_LAW_A"
+        upper_house = { ideology = liberal value = 0.03 }
+        add_country_modifier = { name = cds_religious_tolerance duration = -1 }
+        any_pop = { limit = { type = clergymen } militancy = 1 }
+        random_owned = { limit = { owner = { has_country_flag = cds_sided_with_church } } owner = { any_pop = { limit = { type = clergymen } militancy = 2 } } }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_INTERPRETIVE_LAW_B"
+        upper_house = { ideology = conservative value = 0.03 }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# The boundary treaty with Bolivia (10 August 1866)
+country_event = {
+    id = 7711544
+    title = "CDS_TREATY_1866_TITLE"
+    desc = "CDS_TREATY_1866_DESC"
+    picture = "chile_peru_bolivia_treaty"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        year = 1866
+        NOT = { year = 1871 }
+        owns = 2322
+        NOT = { owns = 2305 }
+        2305 = { empty = no }
+        war = no
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_TREATY_1866_A"
+        treasury = 1500
+        set_country_flag = cds_treaty_1866
+        random_country = { limit = { owns = 2305 } relation = { who = CHL value = 50 } }
+        ai_chance = { factor = 60 }
+    }
+    option = {
+        name = "CDS_TREATY_1866_B"
+        prestige = 2
+        set_country_flag = cds_litoral_claim
+        random_country = { limit = { owns = 2305 } relation = { who = CHL value = -50 } }
+        ai_chance = { factor = 40 }
+    }
+}
+
+# Nitrate at the Salar del Carmen (1866)
+country_event = {
+    id = 7711545
+    title = "CDS_SALAR_DEL_CARMEN_TITLE"
+    desc = "CDS_SALAR_DEL_CARMEN_DESC"
+    picture = "chilean_silver_rush"
+
+    fire_only_once = yes
+    trigger = {
+        owns = 2305
+        year = 1866
+        NOT = { year = 1873 }
+        NOT = { has_global_flag = cds_salar_del_carmen }
+    }
+    mean_time_to_happen = { months = 12 }
+
+    immediate = { set_global_flag = cds_salar_del_carmen }
+
+    option = {
+        name = "CDS_SALAR_DEL_CARMEN_A"
+        treasury = 1000
+        set_global_flag = cds_csfa_founded
+        2305 = { add_province_modifier = { name = cds_nitrate_pioneers duration = -1 } }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_SALAR_DEL_CARMEN_B"
+        prestige = 1
+        2305 = { add_province_modifier = { name = cds_nitrate_national duration = -1 } }
+        ai_chance = { factor = 30 }
+    }
+}
+
+# The ironclads Cochrane and Valparaiso (1872)
+country_event = {
+    id = 7711546
+    title = "CDS_IRONCLADS_TITLE"
+    desc = "CDS_IRONCLADS_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        owns = 2325
+        year = 1871
+        NOT = { year = 1876 }
+    }
+    mean_time_to_happen = {
+        months = 8
+        modifier = { factor = 0.5 has_country_flag = cds_valparaiso_lesson }
+    }
+
+    option = {
+        name = "CDS_IRONCLADS_A"
+        treasury = -5000
+        random_owned = { limit = { owner = { has_country_flag = cds_valparaiso_lesson } } owner = { treasury = 2000 } }
+        add_country_modifier = { name = cds_ironclads duration = 7300 }
+        ai_chance = { factor = 75 }
+    }
+    option = {
+        name = "CDS_IRONCLADS_B"
+        treasury = 1000
+        prestige = -1
+        ai_chance = { factor = 25 }
+    }
+}
+
+# The Lavalle mission (March 1879)
+country_event = {
+    id = 7711547
+    title = "CDS_LAVALLE_TITLE"
+    desc = "CDS_LAVALLE_DESC"
+    picture = "chile_peru_bolivia_treaty"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        war_with = BOL
+        NOT = { war_with = PEU }
+        PEU = { exists = yes has_country_flag = cds_secret_treaty }
+        year = 1879
+        NOT = { year = 1884 }
+    }
+    mean_time_to_happen = { months = 2 }
+
+    option = {
+        name = "CDS_LAVALLE_A"
+        casus_belli = { target = PEU type = acquire_state months = 12 }
+        relation = { who = PEU value = -100 }
+        add_country_modifier = { name = cds_war_unity duration = 730 }
+        ai_chance = { factor = 70 }
+    }
+    option = {
+        name = "CDS_LAVALLE_B"
+        prestige = -2
+        relation = { who = PEU value = 50 }
+        ai_chance = { factor = 30 }
+    }
+}
+
+# The conversion of 1895
+country_event = {
+    id = 7711560
+    title = "CDS_CONVERSION_TITLE"
+    desc = "CDS_CONVERSION_DESC"
+    picture = "deliberation"
+
+    fire_only_once = yes
+    trigger = {
+        tag = CHL
+        has_country_flag = cds_papeleros
+        year = 1895
+        NOT = { year = 1899 }
+    }
+    mean_time_to_happen = { months = 6 }
+
+    option = {
+        name = "CDS_CONVERSION_A"
+        treasury = -2000
+        prestige = 3
+        set_country_flag = cds_oreros
+        clr_country_flag = cds_papeleros
+        remove_country_modifier = cds_paper_money
+        add_country_modifier = { name = cds_gold_standard duration = 1095 }
+        ai_chance = { factor = 50 }
+    }
+    option = {
+        name = "CDS_CONVERSION_B"
+        add_country_modifier = { name = cds_paper_money duration = 3650 }
+        ai_chance = { factor = 50 }
+    }
+}

@@ -260,13 +260,16 @@ country_event = {
         year = 1922
         NOT = { year = 1927 }
     }
-    mean_time_to_happen = { months = 4 }
+    mean_time_to_happen = { months = 4
+        modifier = { factor = 0.5 has_country_flag = cds_national_library }
+     }
 
     option = {
         name = "CDS_BEAUCHEF_A"
         prestige = 2
         set_country_flag = cds_beauchef
         add_country_modifier = { name = cds_beauchef duration = -1 }
+        random_owned = { limit = { owner = { has_country_flag = cds_national_library } } owner = { prestige = 2 } }
         ai_chance = { factor = 100 }
     }
 }
@@ -289,6 +292,7 @@ country_event = {
         name = "CDS_OAN_UCHILE_A"
         remove_country_modifier = cds_national_observatory
         add_country_modifier = { name = cds_oan_university duration = -1 }
+        random_owned = { limit = { owner = { has_country_flag = cds_beauchef } } owner = { years_of_research = 0.1 } }
         ai_chance = { factor = 100 }
     }
 }
@@ -305,7 +309,9 @@ country_event = {
         year = 1876
         NOT = { year = 1882 }
     }
-    mean_time_to_happen = { months = 8 }
+    mean_time_to_happen = { months = 8
+        modifier = { factor = 0.6 has_country_flag = cds_university_of_chile }
+     }
 
     option = {
         name = "CDS_AMUNATEGUI_A"
@@ -406,7 +412,7 @@ country_event = {
     id = 7713330
     title = "CDS_GENERAL_STRIKE_TITLE"
     desc = "CDS_GENERAL_STRIKE_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -461,7 +467,7 @@ country_event = {
     id = 7713340
     title = "CDS_CAMBIAZO_TITLE"
     desc = "CDS_CAMBIAZO_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -498,7 +504,9 @@ country_event = {
         year = 1877
         NOT = { year = 1895 }
     }
-    mean_time_to_happen = { months = 12 }
+    mean_time_to_happen = { months = 12
+        modifier = { factor = 0.5 has_country_flag = cds_strait_taken }
+     }
 
     option = {
         name = "CDS_MAGALLANES_WOOL_A"
@@ -517,7 +525,7 @@ country_event = {
     id = 7713342
     title = "CDS_ARTILLERY_MUTINY_TITLE"
     desc = "CDS_ARTILLERY_MUTINY_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {

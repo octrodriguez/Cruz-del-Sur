@@ -90,6 +90,7 @@ country_event = {
         name = "CDS_BAL_NITRATE_A"
         add_country_modifier = { name = cds_state_nitrate_reserve duration = -1 }
         random_country = { limit = { tag = ENG exists = yes } relation = { who = CHL value = -50 } }
+        random_owned = { limit = { owner = { has_country_flag = cds_north_monopoly } } owner = { random_country = { limit = { tag = ENG exists = yes } relation = { who = CHL value = -50 } } any_pop = { limit = { type = capitalists } militancy = 2 } } }
         ai_chance = { factor = 50 }
     }
     option = {
@@ -104,7 +105,7 @@ country_event = {
     id = 7711810
     title = "CDS_BAL_BACKLASH_TITLE"
     desc = "CDS_BAL_BACKLASH_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -112,7 +113,10 @@ country_event = {
         has_country_flag = cds_balmaceda_wins
         @AT2@
     }
-    mean_time_to_happen = { months = 12 }
+    mean_time_to_happen = {
+        months = 12
+        modifier = { factor = 0.6 has_country_flag = cds_north_monopoly }
+    }
 
     option = {
         name = "CDS_BAL_BACKLASH_A"
@@ -134,7 +138,7 @@ country_event = {
     id = 7711811
     title = "CDS_BAL_COUP_TITLE"
     desc = "CDS_BAL_COUP_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -266,7 +270,7 @@ country_event = {
     id = 7711910
     title = "CDS_SOCIAL_QUESTION_TITLE"
     desc = "CDS_SOCIAL_QUESTION_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -299,7 +303,7 @@ country_event = {
     id = 7711911
     title = "CDS_QUAKE_1906_TITLE"
     desc = "CDS_QUAKE_1906_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -332,7 +336,7 @@ country_event = {
     id = 7711912
     title = "CDS_SANTA_MARIA_TITLE"
     desc = "CDS_SANTA_MARIA_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -342,7 +346,10 @@ country_event = {
         NOT = { year = 1912 }
         NOT = { has_country_flag = cds_early_social_laws }
     }
-    mean_time_to_happen = { months = 6 }
+    mean_time_to_happen = {
+        months = 6
+        modifier = { factor = 0.5 has_country_flag = cds_social_repression }
+    }
 
     option = {
         name = "CDS_SANTA_MARIA_A"
@@ -478,7 +485,7 @@ country_event = {
     id = 7711930
     title = "CDS_RUIDO_SABLES_TITLE"
     desc = "CDS_RUIDO_SABLES_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -541,7 +548,7 @@ country_event = {
     id = 7711932
     title = "CDS_DEPRESSION_TITLE"
     desc = "CDS_DEPRESSION_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -566,6 +573,14 @@ country_event = {
             owner = { add_country_modifier = { name = cds_depression duration = 1460 } }
         }
         clr_country_flag = cds_depression_done
+        random_owned = {
+            limit = { owner = { has_country_flag = cds_ibanez_regime } }
+            owner = {
+                clr_country_flag = cds_ibanez_regime
+                any_pop = { limit = { type = officers } militancy = 2 }
+                random_owned = { limit = { owner = { press_rights = censored_press } } owner = { political_reform = free_press } }
+            }
+        }
         remove_country_modifier = cds_ibanez_regime
 '''+RR('unemployment_subsidies','trinket_subsidies')+'''
         ai_chance = { factor = 100 }
@@ -577,7 +592,7 @@ country_event = {
     id = 7711933
     title = "CDS_SOCIALIST_REPUBLIC_TITLE"
     desc = "CDS_SOCIALIST_REPUBLIC_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -626,7 +641,7 @@ cds_teaching_state = {
 }
 
 cds_civil_service = {
-    administrative_efficiency = 0.1
+    administrative_efficiency = 0.06
     tax_efficiency = 0.03
     icon = 3
 }
@@ -660,8 +675,8 @@ cds_officer_purge = {
 }
 
 cds_modern_state = {
-    administrative_efficiency = 0.05
-    research_points_modifier = 0.05
+    administrative_efficiency = 0.04
+    research_points_modifier = 0.03
     icon = 3
 }
 

@@ -168,7 +168,7 @@ country_event = {
     id = 7711620
     title = "CDS_REV1851_TITLE"
     desc = "CDS_REV1851_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -231,6 +231,7 @@ country_event = {
         name = "CDS_SACRISTAN_A"
         upper_house = { ideology = conservative value = 0.1 }
         set_country_flag = cds_sided_with_church
+        add_country_modifier = { name = cds_catholic_order duration = 5840 }
         ai_chance = { factor = 40 }
     }
     option = {
@@ -246,7 +247,7 @@ country_event = {
     id = 7711621
     title = "CDS_REV1859_TITLE"
     desc = "CDS_REV1859_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -538,6 +539,11 @@ cds_paper_money = {
     import_cost = 0.1
     icon = 3
 }
+cds_catholic_order = {
+    global_pop_militancy_modifier = -0.02
+    education_efficiency_modifier = -0.03
+    icon = 3
+}
 #### Cruz del Sur - Chile 1848-1878 end
 '''
 
@@ -603,6 +609,7 @@ LOC = [
  ("cds_copper_smelters", "Copper Smelters"),
  ("cds_decade_of_montt", "The Decade of Montt"),
  ("cds_fusion", "Liberal-Conservative Fusion"),
+ ("cds_catholic_order", "Catholic Order"),
  ("cds_papudo", "Victors of Papudo"),
  ("cds_valparaiso_bombarded", "Bombarded Port"),
  ("cds_naval_lesson", "Lesson of Valparaíso"),

@@ -61,9 +61,15 @@ After updating, delete the map and gfx cache in
   duplicate event ids, missing localisation keys and modifiers, flags or
   variables that are checked but never set, and missing event targets. Run it
   before every commit.
+- `tools/audit_cds.py` is the design audit used with
+  `docs/design/review_prompt.md`: `--events` lists the tangible effects of every
+  option, `--stack --breakdown` sums the permanent bonuses one country can
+  stack, `--flags` lists flags that are set but never read, and `--pacing`
+  counts Chilean events per decade.
 - `tools/content/` holds the generators for the Chilean and indigenous content
-  (`gen_chile1836.py` ... `gen_chile1891.py`, `gen_chincha.py`, `gen_land.py`,
-  `gen_peoples.py`, `gen_whatif.py`, `gen_institutions.py`). Each one writes its
+  (`gen_chile1836.py` ... `gen_chile1891.py`, `gen_chile_gaps.py`,
+  `gen_chincha.py`, `gen_land.py`, `gen_peoples.py`, `gen_whatif.py`,
+  `gen_institutions.py`, `gen_parties.py`). Each one writes its
   event/decision file, its `000_CDS_*.csv` localisation and its own marked
   block of `common/event_modifiers.txt`; edit the generator, not the output,
   then run it. All are idempotent.

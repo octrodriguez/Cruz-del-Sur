@@ -1,5 +1,54 @@
 # Changelog
 
+## 0.21.0 — Design review: balance, quiet decades, consequences
+
+A full pass with the new self-review prompt (`docs/design/review_prompt.md`)
+and audit tool (`tools/audit_cds.py`).
+
+**Balance.** Permanent research for Chile now tops out at about +27 % (was
+about +40 %), education at about +33 %, administration at about +20 %.
+- Schools and Scholarships I–III: research 4/7/10 %, education 4/8/12 %
+  (was 5/10/15 % both). Scientific Institutions: 1/2/4 %. Foreign Experts:
+  +6 % research (was +10 %).
+- Observatory, library and women at university +1 %; Beauchef and the OAN
+  joining the university +2 %. Balmaceda's programme +7 %, the modern state
+  +3 % research and +4 % administration, the civil service +6 % administration.
+  High nitrate duty +6 % tax efficiency (was +8 %).
+
+**Choices that matter.**
+- Siding with the Church in 1856 gives a Catholic Order modifier (less unrest,
+  slower education) and makes the laic laws of the 1880s angrier.
+- The laic laws give a permanent civil registry (+2 % administration).
+- Breaking North's railway monopoly gives competing nitrate railways.
+- The land question's integration or community road now has its own modifier.
+
+**New events (1840s–1870s).** Bulnes elected (1841), the decade of Pérez and
+the amnesty (1861), the fire of La Compañía and the volunteer firefighters
+(1863), the interpretive law and private worship (1865), the boundary treaty
+with Bolivia (1866), nitrate at the Salar del Carmen (1866), the ironclads
+Cochrane and Valparaíso (1872), the Lavalle mission (1879) and the conversion
+to gold (1895).
+
+**Threads that now come back.**
+- A Yungay hero makes Bulnes's election come sooner, and a fort on the Strait
+  (1843) speeds up the Magallanes sheep boom and adds prestige to the 1881
+  treaty. The Fierro–Sarratea pact makes that treaty easier.
+- The Valparaíso bombardment makes the ironclads come sooner and cheaper.
+- Peru's secret treaty with Bolivia brings the Lavalle mission; claiming the
+  23rd parallel in 1866 brings the War of the Pacific sooner. The 1866 treaty
+  makes Bolivia likelier to respect it; the Salar del Carmen company makes
+  the ten-cent tax likelier.
+- North's monopoly speeds up the oligarchy's backlash against Balmaceda.
+- Repression in the north speeds up Santa María de Iquique; the 1927 division
+  of communities speeds up Ranquil. Ibáñez's fall in the Depression restores a
+  free press.
+- The Universidad de Chile speeds up the Amunátegui decree, and the national
+  library brings Beauchef sooner, then Beauchef boosts the observatory's move
+  to the university.
+
+**Fixes.** Event picture "demonstration" (not shipped) replaced by "streetriot"
+(and the great-fire picture for La Compañía).
+
 ## 0.20.1 — Fomento programme levels
 
 - Fix: the school law did not rise at Schools and Scholarships II/III (the

@@ -112,11 +112,13 @@ country_event = {
     option = {
         name = "CDS_TWO_ROADS_A"
         set_country_flag = cds_integration_road
+        add_country_modifier = { name = cds_integration_policy duration = 7300 }
         ai_chance = { factor = 60 }
     }
     option = {
         name = "CDS_TWO_ROADS_B"
         set_country_flag = cds_community_road
+        add_country_modifier = { name = cds_community_protection duration = 7300 }
         change_variable = { which = cds_land_tension value = -1 }
         ai_chance = { factor = 40 }
     }
@@ -163,7 +165,7 @@ country_event = {
     id = 7713005
     title = "CDS_INDIAN_REPUBLIC_TITLE"
     desc = "CDS_INDIAN_REPUBLIC_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -192,7 +194,7 @@ country_event = {
     id = 7713006
     title = "CDS_RANQUIL_TITLE"
     desc = "CDS_RANQUIL_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -202,7 +204,10 @@ country_event = {
         NOT = { year = 1937 }
         check_variable = { which = cds_land_tension value = 2.5 }
     }
-    mean_time_to_happen = { months = 6 }
+    mean_time_to_happen = {
+        months = 6
+        modifier = { factor = 0.6 has_country_flag = cds_communities_divided }
+    }
 
     option = {
         name = "CDS_RANQUIL_A"
@@ -225,7 +230,7 @@ country_event = {
     id = 7713010
     title = "CDS_LAND_UNREST_TITLE"
     desc = "CDS_LAND_UNREST_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     trigger = {
         tag = CHL

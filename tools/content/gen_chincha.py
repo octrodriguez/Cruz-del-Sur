@@ -90,7 +90,7 @@ country_event = {
     id = 7711663
     title = "CDS_PRADO_TITLE"
     desc = "CDS_PRADO_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {

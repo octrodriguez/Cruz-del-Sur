@@ -17,7 +17,7 @@ country_event = {
     id = 7713100
     title = "CDS_FORRAHUE_TITLE"
     desc = "CDS_FORRAHUE_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -249,7 +249,7 @@ country_event = {
     id = 7713131
     title = "CDS_LIGAS_TITLE"
     desc = "CDS_LIGAS_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {

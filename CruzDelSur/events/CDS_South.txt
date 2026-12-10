@@ -145,7 +145,12 @@ country_event = {
         ARG = { random_owned = { limit = { province_id = 2335 } secede_province = CHL } }
         set_country_flag = cds_patagonia_resolved
         random_country = { limit = { OR = { tag = ARG tag = ARC tag = LPL } exists = yes } relation = { who = THIS value = 50 } }
-        ai_chance = { factor = 70 }
+        random_owned = { limit = { owner = { has_country_flag = cds_strait_taken } } owner = { prestige = 3 } }
+        random_owned = { limit = { owner = { has_country_flag = cds_fierro_sarratea } } owner = { random_country = { limit = { OR = { tag = ARG tag = ARC tag = LPL } exists = yes } relation = { who = CHL value = 30 } } } }
+        ai_chance = {
+            factor = 70
+            modifier = { factor = 2 has_country_flag = cds_fierro_sarratea }
+        }
     }
 
     option = {

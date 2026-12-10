@@ -62,7 +62,10 @@ country_event = {
         name = "CDS_TEN_CENTS_A"
         treasury = 1500
         CHL = { country_event = 7711702 }
-        ai_chance = { factor = 70 }
+        ai_chance = {
+            factor = 70
+            modifier = { factor = 1.5 has_global_flag = cds_csfa_founded }
+        }
     }
     option = {
         name = "CDS_TEN_CENTS_B"
@@ -72,6 +75,7 @@ country_event = {
             factor = 30
             modifier = { factor = 5 relation = { who = CHL value = 150 } }
             modifier = { factor = 2 CHL = { military_score = THIS } }
+            modifier = { factor = 1.5 CHL = { has_country_flag = cds_treaty_1866 } }
         }
     }
 }
@@ -419,6 +423,7 @@ country_event = {
     option = {
         name = "CDS_NORTH_B"
         set_country_flag = cds_broke_north
+        add_country_modifier = { name = cds_state_nitrate_railways duration = 5475 }
         random_country = { limit = { tag = ENG exists = yes } relation = { who = CHL value = -50 } }
         ai_chance = { factor = 50 }
     }
@@ -469,7 +474,7 @@ country_event = {
     id = 7711750
     title = "CDS_CIVIL_WAR_1891_TITLE"
     desc = "CDS_CIVIL_WAR_1891_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -559,7 +564,9 @@ country_event = {
     option = {
         name = "CDS_LAIC_LAWS_A"
         upper_house = { ideology = liberal value = 0.1 }
+        add_country_modifier = { name = cds_civil_registry duration = -1 }
         any_pop = { limit = { type = clergymen } militancy = 3 }
+        random_owned = { limit = { owner = { has_country_flag = cds_sided_with_church } } owner = { any_pop = { limit = { type = clergymen } militancy = 2 } any_pop = { limit = { type = aristocrats } militancy = 1 } } }
         any_pop = { consciousness = 1 }
         ai_chance = { factor = 60 }
     }

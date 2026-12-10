@@ -164,7 +164,7 @@ country_event = {
     id = 7711620
     title = "CDS_REV1851_TITLE"
     desc = "CDS_REV1851_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {
@@ -228,6 +228,7 @@ country_event = {
         name = "CDS_SACRISTAN_A"
         upper_house = { ideology = conservative value = 0.1 }
         set_country_flag = cds_sided_with_church
+        add_country_modifier = { name = cds_catholic_order duration = 5840 }
         ai_chance = { factor = 40 }
     }
     option = {
@@ -243,7 +244,7 @@ country_event = {
     id = 7711621
     title = "CDS_REV1859_TITLE"
     desc = "CDS_REV1859_DESC"
-    picture = "demonstration"
+    picture = "streetriot"
 
     fire_only_once = yes
     trigger = {

@@ -168,8 +168,8 @@ TIERS = {
                             {2: raise_nested("safety_regulations", "trinket_safety")},
                             "capital_scope = { infrastructure = 1 }"),
     "cds_fom_science": ("Scientific Institutions", "Laboratories, a medical school and learned societies.",
-                        [["research_points_modifier = 0.02"], ["research_points_modifier = 0.04"],
-                         ["research_points_modifier = 0.06", "education_efficiency_modifier = 0.03"]],
+                        [["research_points_modifier = 0.01"], ["research_points_modifier = 0.02"],
+                         ["research_points_modifier = 0.04", "education_efficiency_modifier = 0.03"]],
                         {2: raise_nested("health_care", "trinket_health_care"), 3: raise_nested("health_care", "low_health_care")},
                         "years_of_research = 0.15"),
     "cds_fom_capital": ("Foreign Capital", "Foreign banks and companies are at home here.",
@@ -178,9 +178,9 @@ TIERS = {
                         {2: raise_nested("border_policy", "quota_immigration"), 3: raise_nested("border_policy", "open_borders")},
                         "treasury = 2000"),
     "cds_human_capital": ("Schools and Scholarships", "",
-                          [["research_points_modifier = 0.05", "education_efficiency_modifier = 0.05"],
-                           ["research_points_modifier = 0.1", "education_efficiency_modifier = 0.1"],
-                           ["research_points_modifier = 0.15", "education_efficiency_modifier = 0.15"]],
+                          [["research_points_modifier = 0.04", "education_efficiency_modifier = 0.04"],
+                           ["research_points_modifier = 0.07", "education_efficiency_modifier = 0.08"],
+                           ["research_points_modifier = 0.1", "education_efficiency_modifier = 0.12"]],
                           {2: raise_nested("school_reforms", "low_schools"), 3: raise_nested("school_reforms", "acceptable_schools")},
                           "years_of_research = 0.25 prestige = 1"),
 }
@@ -278,7 +278,7 @@ loc("cds_ministerio_de_fomento_desc", "Use the ministry to import foreign techno
 MODS = {
     "cds_fomento_cooldown": ("Fomento Programme", "The ministry is still digesting its last programme.", []),
     "cds_arms_debt": ("Arms Debt", "Payments for imported weapons and ships.", ["loan_interest = 0.02", "tax_efficiency = -0.02"]),
-    "cds_foreign_experts": ("Foreign Experts", "Contracted foreigners teach and build.", ["research_points_modifier = 0.1", "tax_efficiency = -0.02"]),
+    "cds_foreign_experts": ("Foreign Experts", "Contracted foreigners teach and build.", ["research_points_modifier = 0.06", "tax_efficiency = -0.02"]),
     "cds_foreign_concession": ("Foreign Concession", "A foreign company enjoys tax exemptions and exports its profits.", ["rgo_output = 0.1", "tax_efficiency = -0.05"]),
     "cds_prussian_reform": ("Prussian Reform", "German instructors drill the army.", ["land_organisation = 0.05", "land_unit_start_experience = 5"]),
 }
